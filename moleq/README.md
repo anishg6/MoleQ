@@ -59,6 +59,12 @@ pnpm dev                 # API on 127.0.0.1:8765 + app on http://127.0.0.1:5173
   - Each row says whether this build can calculate the molecule ("RHF") or only build it ("Build only"), with the reason. The "RHF-ready only" filter hides the rest.
   - Formal charges in charge-separated molecules (nitro groups, CO, N₂O, O₃, HNO₃) are kept and shown on atom labels (for example C⁻ and O⁺ in CO) and in the inspector.
 - **Attachable groups.** Methyl, vinyl, ethynyl and phenyl attach with an explicit target anchor and leaving atom. The preview shows torsion and bond length, collisions are warned, and the attach is one atomic command.
+- **Crystal lattices (design only; ADR 0005).** The Library's **Lattices** tab designs crystal lattices in the same 3D view.
+  - 136 templates built from lattice formulas, in 11 categories: twisted and moiré stacks (twisted bilayer and multilayer graphene, twisted h-BN and TMDs, heterobilayers), 2D materials with 1–40 layers, (n, m) nanotubes and ribbons, 23 crystal prototypes, 61 measured materials from the Crystallography Open Database, (hkl) slabs, the 14 + 5 Bravais lattices, the 11 Archimedean tilings, model lattices (Lieb, pyrochlore, kagome, honeycomb) and a custom cell. Every lattice says whether it is a measured structure (with its COD citation) or design values.
+  - Twisted bilayer graphene uses the commensurate cell for the requested angle; the magic angle 1.0501° gives 11 908 atoms. The info line states the angle actually used.
+  - **Lay out like walls.** The lattice tool (`K`) shows the lattice as a translucent first block under the pointer: a click places one block, press-and-drag lays out cells. A selected lattice has ±a₁/±a₂/±a₃ face handles; drag one to add or remove layers of cells. **Paint cells** (`P`) adds or erases single cells. Each gesture is one undo step, and `Esc` cancels.
+  - Press a lattice atom to select it, drag to move the lattice, and `Delete` to leave a vacancy. The inspector substitutes elements, rotates, regenerates with new parameters (keeping position, orientation and cells), sets the stick cutoff, duplicates and deletes.
+  - Lattices are saved in the native file (document schema 2 when a project holds lattices) and exported to XYZ as plain atoms with a loss report. Nothing is calculated for them: RHF is blocked, with the reason, while a lattice exists. Their code and data load only when the tab opens or a lattice exists.
 - **Library provenance.** Library geometries are generated reproducibly by RDKit (ETKDGv3, then MMFF94, with a fixed seed): see `scripts/generate_library.py` and `scripts/generate_catalog.py`. They are force-field conformers, not experimental structures, with one exception: 39 small molecules (water, CO₂, N₂, SO₂, HCN, …) whose bond lengths and angles are held at experimental values from NIST CCCBDB (`scripts/catalog_reference_geometries.py`).
   - Catalog structures are curated isomeric SMILES (`scripts/catalog_molecules.py`) whose identity was checked against PubChem by InChIKey and name (`scripts/verify_catalog_pubchem.py`, online, optional). The generator checks that every stored 3D structure gives the same InChIKey, stereo included.
   - Regenerate offline with `services/api/.venv/bin/python scripts/generate_catalog.py` (about 3.5 minutes; byte-for-byte reproducible with RDKit 2025.09.3).
@@ -127,11 +133,13 @@ apps/web                  React + R3F + Zustand app, Playwright e2e
 packages/kernel           pure TS: model, atomic commands, undo, geometry, validation, snapshot hash, planners
 packages/chemistry-data   element facts + molecule/fragment library (generated, with provenance)
 packages/io               native project + XYZ (loss reporting, untrusted-input parsing)
+packages/lattice          pure TS lattice generators and 136 templates (depends only on kernel; lazy-loaded)
 packages/compute-spec     JSON Schemas v1 (shared by TS ajv and Python jsonschema), examples, types
 packages/api-client       typed client; every response validated against the contract
 services/api              FastAPI + PySCF + RDKit; jobs, artifacts, Hamiltonian, tests
-scripts/                  dev launch, library generation, independent energy reconstruction
+scripts/                  dev launch, library and lattice data generation, independent energy reconstruction
 data/library              generated element table, bundled library and lazy molecule catalog (RDKit 2025.09.3, seed 20251207)
+data/lattice              61 COD crystal structures, element data Z 1–103 (RDKit 2025.09.3), lattice element colors
 docs/                     product, architecture and science specifications (the blueprint)
 ```
 
@@ -149,4 +157,6 @@ These are deliberate MVP scope limits:
 - Dense validation runs for sector dimension ≤ 5000 (up to CAS(8,8)). Larger active spaces (≤ 10 orbitals) report the CASCI oracle with validation marked "partial".
 - Job records are in memory; results and artifacts persist in `.moleq-data/`, which is gitignored. A project reopened on another machine keeps its result records, but term tables need the artifacts from the machine that computed them.
 - Resource caps (60 atoms, 300 basis functions, 10 active orbitals, 900 s per job) are conservative defaults, not benchmarks.
+- Crystal lattices are design only (ADR 0005). Nothing periodic is calculated, and RHF is blocked while a project holds a lattice. Export is XYZ only (no CIF or POSCAR), as plain atoms with a loss report. Sticks join atoms closer than a cutoff: a drawing aid, not bonds. Measured structures are as published (COD), slabs are bulk-terminated and unrelaxed, and twisted stacks are rigid layers.
+- In the lattice view, an unselected lattice shows a bounding outline instead of its cell outlines, and the placement label can be clipped at the edge of the view. The lattice inspector sits below the library list, so a long list needs scrolling.
 - No license has been selected yet; see `docs/decisions.md`. Dependency licenses: PySCF (Apache-2.0), RDKit (BSD-3), FastAPI (MIT), three.js (MIT), React (MIT).

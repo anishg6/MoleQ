@@ -142,6 +142,32 @@ Attachment markers in import sources are translated into explicit sites and neve
   - `provenance.source` records the SMILES, the PubChem CID and relation, the conformer recipe, and any experimental reference geometry (NIST CCCBDB page and primary reference).
 - `pubchem-identity.json`: per-entry PubChem lookup record (InChIKey, CID, title, name lookup, status, accepted), produced by `scripts/verify_catalog_pubchem.py`.
 
+### Crystal lattice entity (design only; ADR 0005)
+A lattice is a separate kernel entity beside the molecular graph (`packages/kernel/src/lattice.ts`), not a nullable lattice inside it. It is geometry for design: calculation snapshots never contain lattices, and RHF is blocked while a project holds one.
+```ts
+interface LatticeSite { readonly z: number; readonly f: Vec3; readonly label?: string } // atomic number, fractional coordinates
+type CellRun = readonly [i0: number, i1: number, j: number, k: number];            // cells i0 ≤ i < i1 of row j, layer k
+interface LatticeEntity {
+  readonly id: LatticeId;                                   // 'l1', 'l2', …
+  readonly name: string;
+  readonly cell: readonly [Vec3, Vec3, Vec3];               // a₁, a₂, a₃ in Å, molecular frame
+  readonly periodic: readonly [boolean, boolean, boolean];  // a 2D sheet repeats along a₁ and a₂ only
+  readonly origin: Vec3;                                    // Å, position of cell (0, 0, 0)
+  readonly sites: readonly LatticeSite[];
+  readonly cells: readonly CellRun[];                       // canonical runs (normalizeCells)
+  readonly vacancies: readonly string[];                    // site keys "i,j,k:s"
+  readonly substitutions: Readonly<Record<string, number>>; // site key → atomic number
+  readonly bondCutoff: number;                              // stick cutoff in Å, drawing only
+  readonly template: { readonly id: string; readonly generator: string; readonly params: Readonly<Record<string, number | string | boolean>> };
+  readonly provenance: Provenance;                          // generator version, source (COD citation or "design values"), license
+}
+```
+- Atoms are derived, never stored: the atom of cell (i, j, k) and site s sits at origin + (i + f₁)a₁ + (j + f₂)a₂ + (k + f₃)a₃, minus vacancies, with substitutions applied. No atom IDs are minted, so a 100 000-atom sheet is a few runs.
+- Every change is one `editLattices` command (add, update, remove): one undo step.
+- Limits: 64 lattices per project, 60 000 sites per cell, 150 000 lattice atoms per project, cell indices within ±10 000, at most 100 000 runs, cell lengths 0.05–20 000 Å, non-coplanar cell vectors, stick cutoff 0–10 Å. `latticeProblems` rejects anything else with a message.
+- **Document schema 2** (`packages/io/src/native.ts`): a document with lattices is written as `schemaVersion: 2` with a `lattices` array; without lattices it stays schema 1, byte-compatible with earlier files. Earlier builds refuse schema 2 instead of dropping lattices. The project `formatVersion` stays 1. The maintainer approved this public schema change on 2026-12-09.
+- The template reference (generator `moleq-lattice/1` and its parameters) lets Regenerate rebuild a lattice while keeping its position, orientation and cells.
+
 ## 2. Immutable compute model
 ```ts
 interface NuclearSite {
@@ -255,6 +281,7 @@ ScfResult above represents a completed result with arrays present; in actual API
 | Conformer | Exactly one finite Cartesian vector per graph atom; revision agreement; no orphan positions |
 | Electronic state | Integer charge, positive integer multiplicity, nonnegative electron count, parity/feasibility; RHF requires even electrons and singlet |
 | Fragment | Anchor and leaving IDs valid/disjoint; allowed order; usable orientation; validate attachment product |
+| Lattice | Three finite, non-coplanar cell vectors of 0.05–20 000 Å; finite origin; 1–60 000 sites with valid Z and finite fractional coordinates; canonical cell runs with indices within ±10 000 and no repeats along a non-periodic axis; vacancies and substitutions name included atoms, never both; stick cutoff 0–10 Å; at most 150 000 lattice atoms |
 | Snapshot | Fixed atom order, complete explicit nuclei, supported method, geometry units; no overlaps below documented engine safety tolerance |
 | SCF | Convergence, finite energies and dimensions, C†SC ≈ I; orbitals match MO columns and AO metadata |
 | Active space | Disjoint exhaustive partition of SCF MOs; frozen occupation=2; excluded occupation=0; nonempty active; electron count from occupations; selected IDs belong to same result |

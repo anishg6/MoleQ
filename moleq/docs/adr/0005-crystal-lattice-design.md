@@ -1,8 +1,8 @@
 # 0005 — Crystal lattice design in the Build step
 
-- **Status:** Proposed. Implemented at the maintainer's request (2026-12-08). The scope change itself was requested by the maintainer. The public-schema change, the COD data licensing and the display conventions below await approval.
+- **Status:** Accepted. Implemented at the maintainer's request (2026-12-08) and approved by the maintainer on 2026-12-09, including the scope wording in `CLAUDE.md`, the public-schema change (document schema 2), the COD data licensing (decision 5, option (a)) and the drawing and gesture conventions below.
 - **Date:** 2026-12-08
-- **Approver:** maintainer (pending)
+- **Approver:** maintainer (approved 2026-12-09)
 - **Changes:** the out-of-scope line "PBC/crystals, materials" in `CLAUDE.md` and "No PBC, lattice or fractional coordinates in MVP". Lattices become geometry-only design objects. Electronic-structure calculations stay molecular (isolated, non-periodic), and the rest of the MVP scope is unchanged.
 
 ## Context
@@ -46,7 +46,7 @@ The project had no lattice model: `CLAUDE.md` excluded crystals, PBC and fractio
    - Earlier builds refuse schema 2 with "unsupported document schema version" rather than dropping the lattices silently.
    - The project `formatVersion` stays 1.
    - Calculation snapshots never contain lattices, because calculations are blocked while lattices exist.
-   - **Needs approval:** this is a public schema change.
+   - **Approved** by the maintainer on 2026-12-09, as a public schema change.
 4. **Generators: package `@moleq/lattice`.**
    - It is pure TypeScript and depends only on `@moleq/kernel`. ESLint forbids other imports. It is lazy-loaded together with the materials file.
    - **136 templates in 11 categories:**
@@ -81,9 +81,11 @@ The project had no lattice model: `CLAUDE.md` excluded crystals, PBC and fractio
      - Sites on special positions are placed exactly on them (mean over the site-symmetry group), because published values such as 0.3333 are truncated ⅓. The largest shift per material is recorded; it is at most 2.45 × 10⁻⁴ Å (CdI₂). Free coordinates are kept as published.
      - Coordinates are stored to 12 decimals.
    - **Shown with every material:** COD ID, journal citation and the COD terms from the CIF header.
-   - **Licensing (needs approval).** 8 entries are public domain; 53 may be used "within the scientific community with attribution to the journal article". The app shows that attribution wherever the material is used. Before redistribution the maintainer chooses one of:
-     - (a) keep the 53 attribution entries and their citations (current);
+   - **Licensing (approved 2026-12-09: option (a)).** 8 entries are public domain; 53 may be used "within the scientific community with attribution to the journal article". The maintainer chose between:
+     - (a) keep the 53 attribution entries and their citations (chosen);
      - (b) regenerate with `--public-domain-only` (8 materials). Templates that need a missing material then fall back to design values or disappear.
+
+     Under option (a) each citation stays with its data. `materials.json` stores it, and every lattice that uses a material's data carries the citation and the terms in its provenance. The inspector shows them and saved projects keep them. XYZ export carries no provenance, and its loss report says so.
    - **Measured or design.** Every generated lattice says which it is.
      - **Measured structure:** cell and positions from the cited CIF.
      - **Design values:** the user's or textbook choices, for example an edited lattice constant, a model lattice, the Heusler and half-Heusler prototype defaults (a = 6 Å) or the heterobilayer interlayer distance (default: mean of the two bulk spacings).
@@ -121,7 +123,7 @@ The project had no lattice model: `CLAUDE.md` excluded crystals, PBC and fractio
 ## Consequences
 - Lattice designs can be saved and reopened, are undoable, and carry their provenance. Calculations remain molecular. A later periodic electronic-structure feature needs its own ADR (k-points, PBC integrals, a validated engine).
 - The document schema has a second version. Both versions are validated on open, and old files open unchanged.
-- The COD attribution entries are a licensing commitment until the maintainer chooses decision 5(a) or 5(b).
+- Keeping the COD attribution entries (decision 5(a)) is a licensing commitment: their citations must stay with the data wherever MoleQ shows or saves it. Moving to public-domain data only is one regeneration with `--public-domain-only`.
 
 ## Testing
 - **Generators:** `packages/lattice/test/generators.test.ts` (36 oracle tests).

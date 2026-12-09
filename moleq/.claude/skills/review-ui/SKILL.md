@@ -36,6 +36,15 @@ When reviewing viewport or editor UI, also confirm with real pointer input and s
   - a click on an atom under a ring still selects it.
 
   Details are in `viewport-display-rules`.
+- crystal lattices (maintainer, 2026-12-08; ADR 0005, approved 2026-12-09):
+  - the Lattices tab's code and data load only when it opens (no lattice requests at start-up); search, the designer's parameters and its live cell summary work, and a bad parameter is named in its error;
+  - the placement ghost follows the pointer; a click places one block and a drag lays out cells; the face handles add and remove layers and show the count; Esc cancels each gesture; each commit is one undo step;
+  - paint cells adds and erases single cells; pressing a lattice atom selects it (a molecule atom under the pointer wins); substitution, vacancy, move (0.1 Å steps), rotate and regenerate each act as one step;
+  - lattice atoms use the compact sizes and the color standard (sample rendered pixels, new elements included); sticks are described as a drawing aid; every lattice shows its "Measured structure" (with citation) or "Design values" badge;
+  - a large sheet, for example twisted bilayer graphene at the magic angle, is not clipped after Fit view, and orbiting it stays responsive;
+  - RHF is blocked with the stated reason while a lattice exists, and works again after the lattice is deleted;
+  - save/reopen keeps lattices, and XYZ export reports what it loses.
+- performance evidence: headless Chromium renders with SwiftShader (software) by default, which makes large lattices and heatmaps look slow. For frame times or interaction latency, launch it with `--use-angle=metal --enable-gpu --ignore-gpu-blocklist` (Apple GPU), record which GPU was used, and never report SwiftShader timings as app performance.
 
 Rules and rationale: `.claude/skills/add-editor-tool/SKILL.md` and `.claude/skills/viewport-display-rules/SKILL.md`. Where these conflict, the newer maintainer instruction wins.
 

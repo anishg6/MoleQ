@@ -1,8 +1,8 @@
 # 0004 — Orbital heatmap display and RHF for common main-group elements
 
-- **Status:** Proposed. Implemented at the maintainer's request (2026-12-08). The public-schema, display-convention and element-support details below await approval.
+- **Status:** Accepted. Implemented at the maintainer's request (2026-12-08) and approved by the maintainer on 2026-12-09, including the public-schema, display-convention and element-support details below (with the CCCBDB and Basis Set Exchange reference data in the tests).
 - **Date:** 2026-12-08
-- **Approver:** maintainer (pending)
+- **Approver:** maintainer (approved 2026-12-09)
 - **Supersedes:** the user-interface parts of ADR 0002: decision 3 (enclosed-probability surfaces), the bonding-picture colors in decision 5, and decision 6 (drawing styles). ADR 0002's localization method (decision 1), automatic RHF while building (decision 7) and its backend operations remain. It also updates the H/C-only statements in ADR 0003 (decision 7 and its consequences).
 
 ## Context
@@ -61,7 +61,7 @@ ADR 0002 drew each orbital as a boundary surface that encloses a fixed fraction 
 8. **Removed from the UI:** the lobe, cloud and hybrid views, the enclosed-probability slider, the molecular plane, the Build overlay, its toolbar toggle and the O shortcut.
    - Saved preferences migrate: the lobe, cloud, wavefunction and density views map to the canonical view, everything else to the bonding view, and "show cores" carries over.
    - The hybrid analysis remains in the orbital list, as each orbital's hybrid labels.
-9. **Contract changes awaiting approval** (`compute-contracts.md`):
+9. **Contract changes** (`compute-contracts.md`), approved by the maintainer on 2026-12-09:
    - request definitions `orbitalsHeatmap` and `orbitalsDensity` in `sync-ops.schema.json`;
    - responses `orbital-heatmap.schema.json` and `orbital-density.schema.json`;
    - the supported-element list;

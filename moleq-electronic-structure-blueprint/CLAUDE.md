@@ -8,7 +8,7 @@ The core user journey is **Build → Electronic structure → Active space → H
 - First vertical slice: H/C atoms, hydrocarbon molecules and attachable groups, 3D editing, RHF/STO-3G, orbital selection, fermionic and Jordan–Wigner exports.
 - Expand the MVP editor to common main-group organic elements and curated molecules/groups only after the first slice passes; see `docs/product-spec.md`. Element and method support are separate capabilities.
 - MVP electronic structure: fixed-nuclei, isolated, nonrelativistic molecular calculations; closed-shell RHF first. Add other methods only through validated adapters and approved milestones.
-- Crystal lattice design is in scope at the maintainer's request (2026-12-08; ADR 0005, details proposed): Library → Lattices generates, lays out (drag and extend), paints and edits lattices in the same view. Lattices are design-only geometry: calculations stay molecular and are blocked while a lattice exists.
+- Crystal lattice design is in scope at the maintainer's request (2026-12-08; ADR 0005, approved 2026-12-09): Library → Lattices generates, lays out (drag and extend), paints and edits lattices in the same view. Lattices are design-only geometry: calculations stay molecular and are blocked while a lattice exists.
 - Out of scope: periodic (PBC) electronic structure and materials calculations, protein/ligand docking, MD, reaction networks, distributed jobs, cloud accounts, in-app autonomous AI and quantum hardware execution. No speculative framework implementation.
 - Product priorities: correctness and reproducibility first; then exceptional molecular editing, clarity, responsiveness and extensibility.
 

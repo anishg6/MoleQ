@@ -18,6 +18,7 @@ moleq/
 │       │   ├── app/
 │       │   ├── features/
 │       │   │   ├── build/
+│       │   │   ├── lattice/      # Lattices tab, designer, inspector, 3D layer (lazy; ADR 0005)
 │       │   │   ├── orbitals/
 │       │   │   └── hamiltonian/
 │       │   ├── layouts/
@@ -36,6 +37,7 @@ moleq/
 │   ├── ui/src/               # tokens and reusable controls
 │   ├── io/src/               # native + XYZ; later SDF/MOL
 │   ├── chemistry-data/src/   # typed data loader and library indexing
+│   ├── lattice/src/          # lattice generators and templates; depends only on kernel (ADR 0005)
 │   ├── project-store/src/    # persistence, migrations and history
 │   ├── compute-spec/
 │   │   ├── schemas/          # versioned JSON Schema source of truth
@@ -62,6 +64,7 @@ moleq/
 │   ├── elements/
 │   ├── molecules/
 │   ├── fragments/
+│   ├── lattice/              # COD materials, element data Z 1–103, lattice colors (ADR 0005)
 │   └── fixtures/             # scientific references and provenance
 ├── docs/
 │   ├── product-spec.md
@@ -82,7 +85,7 @@ moleq/
 │   ├── skills/<skill>/SKILL.md
 │   ├── agents/<agent>.md
 │   └── settings.json         # only after hook commands are implemented
-├── scripts/                 # setup, fixtures, schema checks, release
+├── scripts/                 # setup, fixtures, schema checks, data generators (e.g. generate_lattice_data.py), release
 └── .github/workflows/        # CI after baseline scripts work
 ```
 

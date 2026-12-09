@@ -29,6 +29,15 @@ Keep these behaviors in every editor change and verify them in the browser:
    - multi-atom selections get an X/Y/Z ring and center-point rotation gizmo that commits one `planRotate` command.
 
    Where an older rule conflicts with these, the newer maintainer instruction wins.
+8. **Crystal lattice gestures** (maintainer request, 2026-12-08; ADR 0005, approved 2026-12-09; drawing rules in `viewport-display-rules` section 7):
+   - Every lattice gesture is transient `latticeGesture` state: the placement ghost and drag layout (tool `K`), face-handle extension, paint strokes (tool `P`) and moving a lattice by dragging one of its atoms. Pointer-up commits one `editLattices` command (one undo step); Esc cancels and leaves no history.
+   - The hover ghost is not an active gesture (`activeLatticeGesture`), so it never blocks Esc, undo or other tools.
+   - Lattice picking runs in the bubble phase, after the R3F handlers, so molecule atoms take priority over lattice atoms.
+   - The lattice and paint tools own the left drag: it does not rotate the camera (Alt still rotates), and a missed click does not clear the selection.
+   - Drags snap to 0.1 Å. Moving a lattice uses the horizontal plane through the pressed atom, or the view plane with Shift.
+   - Placement is one-shot, as for atoms: after a placement the tool returns to Select; Shift keeps it.
+   - Lattices are design only. A new tool must never put a lattice into a calculation snapshot; calculations stay blocked while a lattice exists.
+   - `apps/web/e2e/lattices.spec.ts` checks these with real pointer input.
 
 In the repo, `apps/web/e2e/viewport.spec.ts` and `apps/web/e2e/display.spec.ts` check these rules with real pointer input and rendered-pixel checks for colors and the grid; update them when a rule changes.
 

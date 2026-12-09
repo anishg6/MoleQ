@@ -14,6 +14,8 @@ flowchart TD
   V --> K
   V --> E
   IO --> K
+  W --> LG[Lattice generators]
+  LG --> K
   PS --> K
   C --> S[Versioned JSON contracts]
   PS --> S
@@ -34,6 +36,7 @@ flowchart TD
 - `ui`: design tokens, generic components, accessible controls; no chemistry computation. `apps/web`: feature composition, task flow, dependency wiring.
 - `project-store`: native manifests, revision history and export/import; storage adapter injected, not inside kernel. Use files/project bundles first; transient local preferences separate from science.
 - `compute-spec`: authoritative versioned JSON Schemas, units, request/response enums. No UI or engine. `api-client`: runtime validation, request/cancel/status, errors. Python models validated against same schemas; contract tests prevent drift.
+- `lattice`: crystal-lattice generators and templates (ADR 0005): pure functions from template parameters to a `LatticeEntity`; depends only on `kernel` (lint-enforced) and loads lazily with its data (`data/lattice`). The kernel owns the entity, its `editLattices` command and its validation.
 - `services/api`: HTTP, validation, local job lifecycle, adapters and artifact storage. RDKit chemistry functions, PySCF references, Hamiltonian generation/mapping separated from route code. No arbitrary code execution endpoints.
 
 ## Dependency guard
@@ -43,4 +46,4 @@ Enforce workspace import boundaries with lint/dependency checks. No deep imports
 Vite frontend plus FastAPI loopback service; dev proxy for same-origin API calls. Provide one documented launch workflow (pnpm script or VS Code task) after installation. Production local build may serve frontend from API. No authentication claims for a multi-user deployment; explicitly local only. Store project artifacts under user-chosen or app-controlled directories with safe path handling. Local job executor with bounded concurrency and cancellation; no Celery/Redis/cloud initially. Keep BLAS/PySCF thread and memory limits explicit. No database required initially; use atomic manifest writes and immutable binary artifacts. Add SQLite only if indexed multi-project needs justify it.
 
 ## Extensibility without overbuilding
-An engine advertises supported elements, charge/spin/reference, basis and operations; validate each request. Separate scientific snapshot representation from engine-native objects. Future PBC model should be a distinct structure variant, not a nullable lattice sprinkled through molecular code. Future ligand workflows should reuse graph/conformer primitives and add domain-specific entities only when approved. No shared generic `parameters: any` or engine calls in UI components.
+An engine advertises supported elements, charge/spin/reference, basis and operations; validate each request. Separate scientific snapshot representation from engine-native objects. Future PBC model should be a distinct structure variant, not a nullable lattice sprinkled through molecular code. Lattice design (ADR 0005) already follows this: `LatticeEntity` is a separate kernel entity beside the molecular graph, and calculation snapshots never contain it. Future ligand workflows should reuse graph/conformer primitives and add domain-specific entities only when approved. No shared generic `parameters: any` or engine calls in UI components.

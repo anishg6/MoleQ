@@ -1,11 +1,11 @@
 ---
 name: viewport-display-rules
-description: Maintainer rules for how the 3D viewport draws and manipulates molecules. Covers the MoleQ atom color standard, compact atom and bond sizes, the orbital display (a see-through |ψ|² heatmap colored by orbital type, or one canonical orbital by phase, only in the Orbitals and Hamiltonian steps, with element-symbol labels instead of atoms there; computed automatically while building; ten elements), edge scrollbars, axis-indicator styles and the selection rotation gizmo. Use when changing or reviewing the viewer, the orbital display, the orbital table, automatic calculation or editor gestures.
+description: Maintainer rules for how the 3D viewport draws and manipulates molecules. Covers the MoleQ atom color standard, compact atom and bond sizes, the orbital display (a see-through |ψ|² heatmap colored by orbital type, or one canonical orbital by phase, only in the Orbitals and Hamiltonian steps, with element-symbol labels instead of atoms there; computed automatically while building; ten elements), edge scrollbars, axis-indicator styles, the selection rotation gizmo, and how crystal lattices are drawn (sizes, colors, outlines, placement ghost, face handles, clipping). Use when changing or reviewing the viewer, the orbital display, the orbital table, automatic calculation, lattice drawing or editor gestures.
 ---
 
 # Viewport display rules
 
-These are maintainer instructions from 2026-12-07. Section 2 was replaced twice on 2026-12-08: first by the textbook bonding picture with automatic calculation, then by the heatmap (the newest instruction). They are the newest rules for the 3D view. If an older rule in another skill, doc or memory conflicts with them, these rules win: the maintainer's most recent instruction is the valid one. When the maintainer changes a rule, update it here, in `add-editor-tool` and `review-ui`, and in the blueprint copy of each.
+These are maintainer instructions from 2026-12-07. Section 2 was replaced twice on 2026-12-08: first by the textbook bonding picture with automatic calculation, then by the heatmap (the newest instruction). Section 7 (crystal lattices) follows the maintainer's lattice request of 2026-12-08 (ADR 0005, approved 2026-12-09). They are the newest rules for the 3D view. If an older rule in another skill, doc or memory conflicts with them, these rules win: the maintainer's most recent instruction is the valid one. When the maintainer changes a rule, update it here, in `add-editor-tool` and `review-ui`, and in the blueprint copy of each.
 
 Read `docs/product-spec.md` and `docs/design-system.md` first. The kernel stays the source of truth. Every rule below is view state or a transient preview, except rotation, which commits one kernel command.
 
@@ -179,6 +179,23 @@ Behavior:
 
 **Numeric alternative.** The Inspector's **Rotate selection** control takes an axis (X, Y or Z) and an angle in degrees. It rotates by the right-hand rule about the centroid.
 
+## 7. Crystal lattices
+
+On 2026-12-08 the maintainer asked for a Lattices tab to "design wide varities of advanced crystal lattices in the same drawing area", with "drag and extend, just like you do with walls in clash of clans", adding: "I simply want to be able to design lattices, I don't need to calculate anything at the moment." ADR 0005 records the design; the maintainer approved it on 2026-12-09. Lattices are drawn by `features/lattice/LatticeLayer.tsx`, which loads lazily, only when the project holds a lattice or the lattice tool is active.
+
+- **Sizes.** The compact sizes of section 3 apply.
+  - Atoms are 0.16 × the van der Waals radius, drawn as instanced spheres whose detail falls with atom count (high up to 8 000 atoms, medium up to 60 000, low above).
+  - Sticks are 0.07 Å half-cylinders colored per atom. Above 60 000 sticks they are drawn as lines (at most 600 000).
+  - A selected atom gets a 1.32× halo and a label: element, site label and cell.
+- **Sticks are not bonds.** They join atoms closer than the lattice's stick cutoff (default 1.1 × the nearest-neighbor distance; 1.15 × the flat bond length for nanotubes and ribbons; 0 hides them). Say so wherever sticks are explained.
+- **Colors.** The ten editor elements keep section 1. Every other element (Z 1–103) takes a CSS named color from the dark red / pink / maroon family, distinguishable within a material: `data/lattice/element-colors.json`, read through `@moleq/lattice` (`latticeElementColor`, `latticeElementColorName`). Never hard-code a hex value.
+- **Outlines.** A selected lattice draws its cell outlines (up to 2 048 cells) in the primary color. Other lattices draw a bounding block in `--color-lattice-outline` #7d8db0 (mirrored as `LATTICE_OUTLINE` in `viewColors.ts`).
+- **Placement ghost.** With the lattice tool, the chosen lattice follows the pointer as a translucent first block, with a label for its cells and atoms. The label turns red ("too many") when the project would exceed 150 000 lattice atoms. Above 40 000 atoms the ghost shows only its outline.
+- **Face handles.** A selected lattice shows ±a₁, ±a₂ and ±a₃ pill chips in the primary color at its faces. While dragged, a chip shows the layers added or removed (" +2", " -1").
+- **Clipping.** The camera's far plane follows the content: far = max(600 Å, distance to the content center + its radius + 50 Å), and near = far / 12 000. Fit view frames molecule atoms and lattice corners together. Do not go back to a fixed far plane: a fitted 400 Å sheet would be clipped.
+- **Steps.** Lattices are drawn in every step. They are design only: while a lattice exists, the Orbitals step shows the blocked reason instead of a calculation.
+- **Measured or design.** Every lattice shows a "Measured structure" badge (with its COD citation and terms) or a "Design values" badge. Never present design values as measured.
+
 ## Verification
 
 | Check | Where |
@@ -193,6 +210,10 @@ Behavior:
 | Browser | `apps/web/e2e/display.spec.ts`: rendered color hues, rotation gizmo drag, cancel and undo, numeric rotation, scrollbars, axis styles and the snap view |
 | Browser | `apps/web/e2e/orbitals.spec.ts`: no orbitals in Build with the heatmap prefetched, reuse after undo, heatmap colors and element-symbol labels, type toggles, cutoff, highlight, no idle rendering, canonical HOMO/LUMO and table types, water and bromomethane, preference migration |
 | Browser | `apps/web/e2e/compute.spec.ts`: automatic result in the acceptance path, canonical MO density with phase colors and ∫\|ψ\|², blocked and cancelled states |
+| Lattice generators | `packages/lattice/test/generators.test.ts`: oracle tests for coordination, distances, counts, periods, determinism and validity of every template |
+| Lattice entity, limits and document schema 2 | `packages/kernel/test/lattice.test.ts`, `packages/io/test/io.test.ts` |
+| Lattice view helpers | `apps/web/src/features/lattice/latticeView.test.ts`: placement ranges, extend limits, picking, brush cells |
+| Browser | `apps/web/e2e/lattices.spec.ts`: lazy loading, drag layout, handle extension with Esc, undo/redo, painting, atom edits, moving, save/reopen, a COD crystal, rotate and regenerate, RHF blocking |
 
 Take real screenshots and look at them.
 
