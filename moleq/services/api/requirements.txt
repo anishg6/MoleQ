@@ -1,0 +1,11 @@
+# Direct dependencies (exact pins). Full transitive lock: requirements.lock.txt
+pyscf==2.15.1
+rdkit==2025.9.3
+numpy==2.3.5
+scipy==1.17.1
+scikit-image==0.26.0
+fastapi==0.165.2
+uvicorn==0.56.0
+jsonschema==4.26.0
+pytest==9.2.0
+httpx==0.29.0

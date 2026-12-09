@@ -1,0 +1,481 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/localized-orbitals.schema.json",
+  "title": "MoleQ localized orbitals v1 (response to orbitals.localized)",
+  "description": "Intrinsic bond orbitals of one SCF result (a unitary rotation of its occupied orbitals), classified as core, lone pair, sigma or pi, with atomic hybrids and isosurfaces that each enclose a stated fraction of |psi|^2. Positions in angstrom in the snapshot frame; psi in bohr^-3/2.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "scfResultId",
+    "representation",
+    "enclosedFraction",
+    "includeCore",
+    "geometryUnit",
+    "isovalueUnit",
+    "method",
+    "grid",
+    "nOccupied",
+    "counts",
+    "orbitals",
+    "diagnostics",
+    "provenance",
+    "note"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "kind": {
+      "const": "localized-orbitals"
+    },
+    "scfResultId": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "representation": {
+      "enum": [
+        "bonds",
+        "hybrids"
+      ]
+    },
+    "enclosedFraction": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 0.95
+    },
+    "includeCore": {
+      "type": "boolean"
+    },
+    "geometryUnit": {
+      "const": "angstrom"
+    },
+    "isovalueUnit": {
+      "const": "bohr^-3/2"
+    },
+    "method": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "exponent",
+        "iaoReferenceBasis",
+        "implementation",
+        "reference",
+        "classification"
+      ],
+      "properties": {
+        "name": {
+          "const": "IBO"
+        },
+        "exponent": {
+          "enum": [
+            2,
+            4
+          ]
+        },
+        "iaoReferenceBasis": {
+          "type": "string"
+        },
+        "implementation": {
+          "type": "string"
+        },
+        "reference": {
+          "type": "string"
+        },
+        "classification": {
+          "type": "string"
+        }
+      }
+    },
+    "grid": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "spacing",
+        "requestedSpacing",
+        "shape",
+        "padding",
+        "unit"
+      ],
+      "properties": {
+        "origin": {
+          "$ref": "common.schema.json#/$defs/vec3"
+        },
+        "spacing": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "requestedSpacing": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0
+        },
+        "unit": {
+          "const": "angstrom"
+        }
+      }
+    },
+    "nOccupied": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "core",
+        "lone-pair",
+        "sigma",
+        "pi"
+      ],
+      "properties": {
+        "core": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lone-pair": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sigma": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pi": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "orbitals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/orbital"
+      }
+    },
+    "diagnostics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "densityResidual",
+        "orthonormalityResidual",
+        "iaoSpanResidual",
+        "localizationGradient",
+        "warnings"
+      ],
+      "properties": {
+        "densityResidual": {
+          "type": "number",
+          "minimum": 0
+        },
+        "orthonormalityResidual": {
+          "type": "number",
+          "minimum": 0
+        },
+        "iaoSpanResidual": {
+          "type": "number",
+          "minimum": 0
+        },
+        "localizationGradient": {
+          "type": "number",
+          "minimum": 0
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "engine",
+        "engineVersion",
+        "numpy",
+        "skimage",
+        "adapterVersion"
+      ],
+      "properties": {
+        "engine": {
+          "const": "pyscf"
+        },
+        "engineVersion": {
+          "type": "string"
+        },
+        "numpy": {
+          "type": "string"
+        },
+        "skimage": {
+          "type": "string"
+        },
+        "adapterVersion": {
+          "type": "string"
+        }
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "mesh": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vertices",
+        "normals",
+        "faces"
+      ],
+      "description": "Closed triangle mesh: vertices in angstrom (x,y,z flattened), outward unit normals, faces as vertex-index triples wound counter-clockwise seen from outside.",
+      "properties": {
+        "vertices": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "normals": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "faces": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "surface": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "atomId",
+        "isovalue",
+        "enclosedFraction",
+        "probabilityInBox",
+        "spacing",
+        "refined",
+        "positive",
+        "negative"
+      ],
+      "properties": {
+        "atomId": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "common.schema.json#/$defs/id"
+            }
+          ],
+          "description": "null for a whole orbital; the atom of an atomic hybrid"
+        },
+        "isovalue": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "|psi| on the surface, bohr^-3/2"
+        },
+        "enclosedFraction": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.05,
+          "description": "fraction of |psi|^2 inside the surface on the grid used"
+        },
+        "probabilityInBox": {
+          "type": "number",
+          "minimum": 0,
+          "description": "sum of |psi|^2 dV over the display grid"
+        },
+        "spacing": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "spacing of the grid the isovalue and mesh come from, angstrom"
+        },
+        "refined": {
+          "type": "boolean",
+          "description": "true when a fine local grid was needed (compact core orbitals)"
+        },
+        "positive": {
+          "$ref": "#/$defs/mesh"
+        },
+        "negative": {
+          "$ref": "#/$defs/mesh"
+        }
+      }
+    },
+    "hybrid": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "atomId",
+        "weight",
+        "sCharacter",
+        "pCharacter",
+        "label"
+      ],
+      "properties": {
+        "atomId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001,
+          "description": "IAO population of this atom in the orbital"
+        },
+        "sCharacter": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001
+        },
+        "pCharacter": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001
+        },
+        "label": {
+          "type": "string",
+          "description": "s, p, or sp<n> with n = p/s"
+        }
+      }
+    },
+    "orbital": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "index",
+        "type",
+        "label",
+        "centers",
+        "populations",
+        "twoCenterFraction",
+        "perpendicularPFraction",
+        "planeNormal",
+        "centroid",
+        "labelPosition",
+        "hybrids",
+        "surfaces"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "type": {
+          "enum": [
+            "core",
+            "lone-pair",
+            "sigma",
+            "pi"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "centers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "description": "atoms with IAO population >= 0.1, largest first"
+        },
+        "populations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "atomId",
+              "population"
+            ],
+            "properties": {
+              "atomId": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "population": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.000001
+              }
+            }
+          }
+        },
+        "twoCenterFraction": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001
+        },
+        "perpendicularPFraction": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.000001
+            }
+          ]
+        },
+        "planeNormal": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "common.schema.json#/$defs/vec3"
+            }
+          ],
+          "description": "pi orbitals: unit p direction (the +psi side)"
+        },
+        "centroid": {
+          "$ref": "common.schema.json#/$defs/vec3",
+          "description": "<psi|r|psi>, angstrom"
+        },
+        "labelPosition": {
+          "$ref": "common.schema.json#/$defs/vec3"
+        },
+        "hybrids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hybrid"
+          }
+        },
+        "surfaces": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/surface"
+          },
+          "description": "empty when the orbital is not drawn (cores unless includeCore)"
+        }
+      }
+    }
+  }
+}

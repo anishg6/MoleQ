@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "operation": "hamiltonian.generate",
+  "scfResultId": "scf-0123456789ab",
+  "activeSpace": {
+    "activeOrbitalIds": [
+      "x"
+    ],
+    "frozenOccupiedIds": [],
+    "excludedVirtualIds": []
+  },
+  "conventionVersion": "moleq-hamiltonian-v1",
+  "mapping": "bravyi-kitaev",
+  "coefficientThreshold": 1e-12
+}

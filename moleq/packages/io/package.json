@@ -1,0 +1,19 @@
+{
+  "name": "@moleq/io",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Native MoleQ project and XYZ import/export with loss diagnostics.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@moleq/kernel": "workspace:*"
+  },
+  "devDependencies": {
+    "@moleq/chemistry-data": "workspace:*"
+  }
+}

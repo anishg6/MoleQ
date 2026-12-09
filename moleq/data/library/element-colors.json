@@ -1,0 +1,41 @@
+{
+  "provenance": {
+    "standard": "MoleQ atom color standard (maintainer instruction, 2026-12-07)",
+    "rule": "Hydrogen white, oxygen red, chlorine green, nitrogen blue, carbon grey, sulfur yellow, phosphorus orange; every other element varies, mostly dark red, pink or maroon.",
+    "source": "Hex values for H, C, N, O, P, S, Cl and Br and the unknown-element color are the Jmol default CPK colors (array argbsCpk), which match the named colors. F (pink) and I (maroon) use the CSS named colors hotpink and maroon so that every other element stays in the dark red / pink / maroon family.",
+    "software": "Jmol",
+    "repository": "https://github.com/BobHanson/Jmol-SwingJS",
+    "file": "src/org/jmol/c/PAL.java",
+    "sourceVersion": "31d22450c621fbfe2bc3c7e447b8c8a0663d3485",
+    "retrieved": "2026-12-07",
+    "license": "Jmol is LGPL-2.1-or-later; only numeric color values are reproduced here, with attribution.",
+    "note": "Display convention for 3D molecular graphics, not a physical property. Hex sRGB. Covers every element the editor supports (data/library/elements.json)."
+  },
+  "named": [1, 6, 7, 8, 15, 16, 17],
+  "unknown": "#FF1493",
+  "unknownName": "deep pink",
+  "colors": {
+    "1": "#FFFFFF",
+    "6": "#909090",
+    "7": "#3050F8",
+    "8": "#FF0D0D",
+    "9": "#FF69B4",
+    "15": "#FF8000",
+    "16": "#FFFF30",
+    "17": "#1FF01F",
+    "35": "#A62929",
+    "53": "#800000"
+  },
+  "names": {
+    "1": "white",
+    "6": "grey",
+    "7": "blue",
+    "8": "red",
+    "9": "pink",
+    "15": "orange",
+    "16": "yellow",
+    "17": "green",
+    "35": "dark red",
+    "53": "maroon"
+  }
+}

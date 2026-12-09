@@ -1,0 +1,4267 @@
+{
+ "service": "PubChem PUG REST (https://pubchem.ncbi.nlm.nih.gov/rest/pug)",
+ "retrieved": "2026-12-08",
+ "method": "InChIKey of the curated SMILES (RDKit) looked up in PubChem, and the display name looked up by name. Accepted as 'match' when both give the same InChIKey; as 'synonym-match' when the PubChem record of our exact structure lists the name; as 'stereo-parent-match' when PubChem has only the stereo-unspecified parent (same InChIKey connectivity and protonation blocks) and the name states the stereo, which services/api/tests/test_catalog.py checks geometrically.",
+ "entries": {
+  "1-2-dichloroethane": {
+   "inchiKey": "WSLDOOZREJYCGB-UHFFFAOYSA-N",
+   "cid": 11,
+   "title": "1,2-Dichloroethane",
+   "nameQuery": "1,2-Dichloroethane",
+   "nameCid": 11,
+   "nameInchiKey": "WSLDOOZREJYCGB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "1-3-cyclohexadiene": {
+   "inchiKey": "MGNZXYYWBUKAII-UHFFFAOYSA-N",
+   "cid": 11605,
+   "title": "1,3-Cyclohexadiene",
+   "nameQuery": "1,3-Cyclohexadiene",
+   "nameCid": 11605,
+   "nameInchiKey": "MGNZXYYWBUKAII-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "1-4-cyclohexadiene": {
+   "inchiKey": "UVJHQYIOXKWHFD-UHFFFAOYSA-N",
+   "cid": 12343,
+   "title": "1,4-Cyclohexadiene",
+   "nameQuery": "1,4-Cyclohexadiene",
+   "nameCid": 12343,
+   "nameInchiKey": "UVJHQYIOXKWHFD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "1-butanol": {
+   "inchiKey": "LRHPLDYGYMQRHN-UHFFFAOYSA-N",
+   "cid": 263,
+   "title": "1-Butanol",
+   "nameQuery": "1-Butanol",
+   "nameCid": 263,
+   "nameInchiKey": "LRHPLDYGYMQRHN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "1-butene": {
+   "inchiKey": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+   "cid": 7844,
+   "title": "1-Butene",
+   "nameQuery": "1-Butene",
+   "nameCid": 7844,
+   "nameInchiKey": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "1-propanol": {
+   "inchiKey": "BDERNNFJNOPAEC-UHFFFAOYSA-N",
+   "cid": 1031,
+   "title": "1-Propanol",
+   "nameQuery": "1-Propanol",
+   "nameCid": 1031,
+   "nameInchiKey": "BDERNNFJNOPAEC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "18-crown-6": {
+   "inchiKey": "XEZNGIUYQVAUSS-UHFFFAOYSA-N",
+   "cid": 28557,
+   "title": "18-Crown-6",
+   "nameQuery": "18-Crown-6",
+   "nameCid": 28557,
+   "nameInchiKey": "XEZNGIUYQVAUSS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "2-butyne": {
+   "inchiKey": "XNMQEEKYCVKGBD-UHFFFAOYSA-N",
+   "cid": 10419,
+   "title": "Dimethylacetylene",
+   "nameQuery": "2-Butyne",
+   "nameCid": 10419,
+   "nameInchiKey": "XNMQEEKYCVKGBD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "2-pyrrolidone": {
+   "inchiKey": "HNJBEVLQSNELDL-UHFFFAOYSA-N",
+   "cid": 12025,
+   "title": "2-Pyrrolidone",
+   "nameQuery": "2-Pyrrolidone",
+   "nameCid": 12025,
+   "nameInchiKey": "HNJBEVLQSNELDL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acenaphthylene": {
+   "inchiKey": "HXGDTGSAIMULJN-UHFFFAOYSA-N",
+   "cid": 9161,
+   "title": "Acenaphthylene",
+   "nameQuery": "Acenaphthylene",
+   "nameCid": 9161,
+   "nameInchiKey": "HXGDTGSAIMULJN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetaldehyde": {
+   "inchiKey": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+   "cid": 177,
+   "title": "Acetaldehyde",
+   "nameQuery": "Acetaldehyde",
+   "nameCid": 177,
+   "nameInchiKey": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetamide": {
+   "inchiKey": "DLFVBJFMPXGRIB-UHFFFAOYSA-N",
+   "cid": 178,
+   "title": "Acetamide",
+   "nameQuery": "Acetamide",
+   "nameCid": 178,
+   "nameInchiKey": "DLFVBJFMPXGRIB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetanilide": {
+   "inchiKey": "FZERHIULMFGESH-UHFFFAOYSA-N",
+   "cid": 904,
+   "title": "Acetanilide",
+   "nameQuery": "Acetanilide",
+   "nameCid": 904,
+   "nameInchiKey": "FZERHIULMFGESH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetic-acid": {
+   "inchiKey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "cid": 176,
+   "title": "Acetic Acid",
+   "nameQuery": "Acetic acid",
+   "nameCid": 176,
+   "nameInchiKey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetone": {
+   "inchiKey": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+   "cid": 180,
+   "title": "Acetone",
+   "nameQuery": "Acetone",
+   "nameCid": 180,
+   "nameInchiKey": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetonitrile": {
+   "inchiKey": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+   "cid": 6342,
+   "title": "Acetonitrile",
+   "nameQuery": "Acetonitrile",
+   "nameCid": 6342,
+   "nameInchiKey": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetophenone": {
+   "inchiKey": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+   "cid": 7410,
+   "title": "Acetophenone",
+   "nameQuery": "Acetophenone",
+   "nameCid": 7410,
+   "nameInchiKey": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetyl-chloride": {
+   "inchiKey": "WETWJCDKMRHUPV-UHFFFAOYSA-N",
+   "cid": 6367,
+   "title": "Acetyl chloride",
+   "nameQuery": "Acetyl chloride",
+   "nameCid": 6367,
+   "nameInchiKey": "WETWJCDKMRHUPV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acetylacetone": {
+   "inchiKey": "YRKCREAYFQTBPV-UHFFFAOYSA-N",
+   "cid": 31261,
+   "title": "Acetylacetone",
+   "nameQuery": "acetylacetone",
+   "nameCid": 31261,
+   "nameInchiKey": "YRKCREAYFQTBPV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acridine": {
+   "inchiKey": "DZBUGLKDJFMEHC-UHFFFAOYSA-N",
+   "cid": 9215,
+   "title": "Acridine",
+   "nameQuery": "Acridine",
+   "nameCid": 9215,
+   "nameInchiKey": "DZBUGLKDJFMEHC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acrolein": {
+   "inchiKey": "HGINCPLSRVDWNT-UHFFFAOYSA-N",
+   "cid": 7847,
+   "title": "Acrolein",
+   "nameQuery": "Acrolein",
+   "nameCid": 7847,
+   "nameInchiKey": "HGINCPLSRVDWNT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acrylamide": {
+   "inchiKey": "HRPVXLWXLXDGHG-UHFFFAOYSA-N",
+   "cid": 6579,
+   "title": "Acrylamide",
+   "nameQuery": "Acrylamide",
+   "nameCid": 6579,
+   "nameInchiKey": "HRPVXLWXLXDGHG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acrylic-acid": {
+   "inchiKey": "NIXOWILDQLNWCW-UHFFFAOYSA-N",
+   "cid": 6581,
+   "title": "Acrylic Acid",
+   "nameQuery": "Acrylic acid",
+   "nameCid": 6581,
+   "nameInchiKey": "NIXOWILDQLNWCW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acrylonitrile": {
+   "inchiKey": "NLHHRLWOUZZQLW-UHFFFAOYSA-N",
+   "cid": 7855,
+   "title": "Acrylonitrile",
+   "nameQuery": "Acrylonitrile",
+   "nameCid": 7855,
+   "nameInchiKey": "NLHHRLWOUZZQLW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "acyclovir": {
+   "inchiKey": "MKUXAQIIEYXACX-UHFFFAOYSA-N",
+   "cid": 2022,
+   "title": null,
+   "nameQuery": "acyclovir",
+   "nameCid": 135398513,
+   "nameInchiKey": "MKUXAQIIEYXACX-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "adamantane": {
+   "inchiKey": "ORILYTVJVMAKLC-UHFFFAOYSA-N",
+   "cid": 9238,
+   "title": "Adamantane",
+   "nameQuery": "Adamantane",
+   "nameCid": 9238,
+   "nameInchiKey": "ORILYTVJVMAKLC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "adenine": {
+   "inchiKey": "GFFGJBXGBJISGV-UHFFFAOYSA-N",
+   "cid": 190,
+   "title": "Adenine",
+   "nameQuery": "adenine",
+   "nameCid": 190,
+   "nameInchiKey": "GFFGJBXGBJISGV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "adenosine": {
+   "inchiKey": "OIRDTQYFTABQOQ-KQYNXXCUSA-N",
+   "cid": 60961,
+   "title": "Adenosine",
+   "nameQuery": "Adenosine",
+   "nameCid": 60961,
+   "nameInchiKey": "OIRDTQYFTABQOQ-KQYNXXCUSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "adipic-acid": {
+   "inchiKey": "WNLRTRBMVRJNCN-UHFFFAOYSA-N",
+   "cid": 196,
+   "title": "Adipic Acid",
+   "nameQuery": "Adipic acid",
+   "nameCid": 196,
+   "nameInchiKey": "WNLRTRBMVRJNCN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "adrenaline": {
+   "inchiKey": "UCTWMZQNUQWSLP-VIFPVBQESA-N",
+   "cid": 5816,
+   "title": "Epinephrine",
+   "nameQuery": "epinephrine",
+   "nameCid": 5816,
+   "nameInchiKey": "UCTWMZQNUQWSLP-VIFPVBQESA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "allene": {
+   "inchiKey": "IYABWNGZIDDRAK-UHFFFAOYSA-N",
+   "cid": 10037,
+   "title": "Allene",
+   "nameQuery": "Allene",
+   "nameCid": 10037,
+   "nameInchiKey": "IYABWNGZIDDRAK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "allyl-alcohol": {
+   "inchiKey": "XXROGKLTLUQVRX-UHFFFAOYSA-N",
+   "cid": 7858,
+   "title": "Allyl Alcohol",
+   "nameQuery": "Allyl alcohol",
+   "nameCid": 7858,
+   "nameInchiKey": "XXROGKLTLUQVRX-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "alpha-d-glucose": {
+   "inchiKey": "WQZGKKKJIJFFOK-DVKNGEFBSA-N",
+   "cid": 79025,
+   "title": "Alpha-D-Glucose",
+   "nameQuery": "alpha-D-glucopyranose",
+   "nameCid": 79025,
+   "nameInchiKey": "WQZGKKKJIJFFOK-DVKNGEFBSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "alpha-pinene": {
+   "inchiKey": "GRWFGVWFFZKLTI-RKDXNWHRSA-N",
+   "cid": 82227,
+   "title": "alpha-Pinene, (+)-",
+   "nameQuery": "(+)-alpha-pinene",
+   "nameCid": 82227,
+   "nameInchiKey": "GRWFGVWFFZKLTI-RKDXNWHRSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "alpha-tocopherol": {
+   "inchiKey": "GVJHHUAWPYXKBD-IEOSBIPESA-N",
+   "cid": 14985,
+   "title": "alpha-Tocopherol",
+   "nameQuery": "alpha-tocopherol",
+   "nameCid": 14985,
+   "nameInchiKey": "GVJHHUAWPYXKBD-IEOSBIPESA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ammonia": {
+   "inchiKey": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+   "cid": 222,
+   "title": "Ammonia",
+   "nameQuery": "Ammonia",
+   "nameCid": 222,
+   "nameInchiKey": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "amoxicillin": {
+   "inchiKey": "LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+   "cid": 33613,
+   "title": "Amoxicillin",
+   "nameQuery": "Amoxicillin",
+   "nameCid": 33613,
+   "nameInchiKey": "LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "aniline": {
+   "inchiKey": "PAYRUJLWNCNPSJ-UHFFFAOYSA-N",
+   "cid": 6115,
+   "title": "Aniline",
+   "nameQuery": "Aniline",
+   "nameCid": 6115,
+   "nameInchiKey": "PAYRUJLWNCNPSJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "anisole": {
+   "inchiKey": "RDOXTESZEPMUJZ-UHFFFAOYSA-N",
+   "cid": 7519,
+   "title": "Anisole",
+   "nameQuery": "Anisole",
+   "nameCid": 7519,
+   "nameInchiKey": "RDOXTESZEPMUJZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "anthracene": {
+   "inchiKey": "MWPLVEDNUUSJAV-UHFFFAOYSA-N",
+   "cid": 8418,
+   "title": "Anthracene",
+   "nameQuery": "Anthracene",
+   "nameCid": 8418,
+   "nameInchiKey": "MWPLVEDNUUSJAV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "anthraquinone": {
+   "inchiKey": "RZVHIXYEVGDQDX-UHFFFAOYSA-N",
+   "cid": 6780,
+   "title": "Anthraquinone",
+   "nameQuery": "Anthraquinone",
+   "nameCid": 6780,
+   "nameInchiKey": "RZVHIXYEVGDQDX-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "artemisinin": {
+   "inchiKey": "BLUAFEHZUWYNDE-NNWCWBAJSA-N",
+   "cid": 68827,
+   "title": "Artemisinin",
+   "nameQuery": "Artemisinin",
+   "nameCid": 68827,
+   "nameInchiKey": "BLUAFEHZUWYNDE-NNWCWBAJSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ascorbic-acid": {
+   "inchiKey": "CIWBSHSKHKDKBQ-JLAZNSOCSA-N",
+   "cid": 54670067,
+   "title": "L-Ascorbic Acid",
+   "nameQuery": "ascorbic acid",
+   "nameCid": 54670067,
+   "nameInchiKey": "CIWBSHSKHKDKBQ-JLAZNSOCSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "aspirin": {
+   "inchiKey": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+   "cid": 2244,
+   "title": "Aspirin",
+   "nameQuery": "Aspirin",
+   "nameCid": 2244,
+   "nameInchiKey": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "atorvastatin": {
+   "inchiKey": "XUKUURHRXDUEBC-KAYWLYCHSA-N",
+   "cid": 60823,
+   "title": "Atorvastatin",
+   "nameQuery": "Atorvastatin",
+   "nameCid": 60823,
+   "nameInchiKey": "XUKUURHRXDUEBC-KAYWLYCHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "atp": {
+   "inchiKey": "ZKHQWZAMYRWXGA-KQYNXXCUSA-N",
+   "cid": 5957,
+   "title": "5'-Atp",
+   "nameQuery": "adenosine triphosphate",
+   "nameCid": 5957,
+   "nameInchiKey": "ZKHQWZAMYRWXGA-KQYNXXCUSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "azulene": {
+   "inchiKey": "CUFNKYGDVFVPHO-UHFFFAOYSA-N",
+   "cid": 9231,
+   "title": "Azulene",
+   "nameQuery": "Azulene",
+   "nameCid": 9231,
+   "nameInchiKey": "CUFNKYGDVFVPHO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzaldehyde": {
+   "inchiKey": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+   "cid": 240,
+   "title": "Benzaldehyde",
+   "nameQuery": "Benzaldehyde",
+   "nameCid": 240,
+   "nameInchiKey": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzamide": {
+   "inchiKey": "KXDAEFPNCMNJSK-UHFFFAOYSA-N",
+   "cid": 2331,
+   "title": "Benzamide",
+   "nameQuery": "Benzamide",
+   "nameCid": 2331,
+   "nameInchiKey": "KXDAEFPNCMNJSK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzimidazole": {
+   "inchiKey": "HYZJCKYKOHLVJF-UHFFFAOYSA-N",
+   "cid": 5798,
+   "title": "Benzimidazole",
+   "nameQuery": "Benzimidazole",
+   "nameCid": 5798,
+   "nameInchiKey": "HYZJCKYKOHLVJF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzocaine": {
+   "inchiKey": "BLFLLBZGZJTVJG-UHFFFAOYSA-N",
+   "cid": 2337,
+   "title": "Benzocaine",
+   "nameQuery": "Benzocaine",
+   "nameCid": 2337,
+   "nameInchiKey": "BLFLLBZGZJTVJG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzofuran": {
+   "inchiKey": "IANQTJSKSUMEQM-UHFFFAOYSA-N",
+   "cid": 9223,
+   "title": "Benzofuran",
+   "nameQuery": "Benzofuran",
+   "nameCid": 9223,
+   "nameInchiKey": "IANQTJSKSUMEQM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzoic-acid": {
+   "inchiKey": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+   "cid": 243,
+   "title": "Benzoic Acid",
+   "nameQuery": "Benzoic acid",
+   "nameCid": 243,
+   "nameInchiKey": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzonitrile": {
+   "inchiKey": "JFDZBHWFFUWGJE-UHFFFAOYSA-N",
+   "cid": 7505,
+   "title": "Benzonitrile",
+   "nameQuery": "Benzonitrile",
+   "nameCid": 7505,
+   "nameInchiKey": "JFDZBHWFFUWGJE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzophenone": {
+   "inchiKey": "RWCCWEUUXYIKHB-UHFFFAOYSA-N",
+   "cid": 3102,
+   "title": "Benzophenone",
+   "nameQuery": "Benzophenone",
+   "nameCid": 3102,
+   "nameInchiKey": "RWCCWEUUXYIKHB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzothiazole": {
+   "inchiKey": "IOJUPLGTWVMSFF-UHFFFAOYSA-N",
+   "cid": 7222,
+   "title": "Benzothiazole",
+   "nameQuery": "Benzothiazole",
+   "nameCid": 7222,
+   "nameInchiKey": "IOJUPLGTWVMSFF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzothiophene": {
+   "inchiKey": "FCEHBMOGCRZNNI-UHFFFAOYSA-N",
+   "cid": 7221,
+   "title": "Benzo(B)Thiophene",
+   "nameQuery": "Benzothiophene",
+   "nameCid": 7221,
+   "nameInchiKey": "FCEHBMOGCRZNNI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzoyl-chloride": {
+   "inchiKey": "PASDCCFISLVPSO-UHFFFAOYSA-N",
+   "cid": 7412,
+   "title": "Benzoyl chloride",
+   "nameQuery": "Benzoyl chloride",
+   "nameCid": 7412,
+   "nameInchiKey": "PASDCCFISLVPSO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzyl-alcohol": {
+   "inchiKey": "WVDDGKGOMKODPV-UHFFFAOYSA-N",
+   "cid": 244,
+   "title": "Benzyl Alcohol",
+   "nameQuery": "Benzyl alcohol",
+   "nameCid": 244,
+   "nameInchiKey": "WVDDGKGOMKODPV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzyl-chloride": {
+   "inchiKey": "KCXMKQUNVWSEMD-UHFFFAOYSA-N",
+   "cid": 7503,
+   "title": "Benzyl Chloride",
+   "nameQuery": "Benzyl chloride",
+   "nameCid": 7503,
+   "nameInchiKey": "KCXMKQUNVWSEMD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "benzylamine": {
+   "inchiKey": "WGQKYBSKWIADBV-UHFFFAOYSA-N",
+   "cid": 7504,
+   "title": "Benzylamine",
+   "nameQuery": "Benzylamine",
+   "nameCid": 7504,
+   "nameInchiKey": "WGQKYBSKWIADBV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "beta-carotene": {
+   "inchiKey": "OENHQHLEOONYIE-JLTXGRSLSA-N",
+   "cid": 5280489,
+   "title": "Beta-Carotene",
+   "nameQuery": "beta-carotene",
+   "nameCid": 5280489,
+   "nameInchiKey": "OENHQHLEOONYIE-JLTXGRSLSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "beta-d-fructose": {
+   "inchiKey": "RFSUNEUAIZKAJO-ARQDHWQXSA-N",
+   "cid": 439709,
+   "title": "beta-D-fructose",
+   "nameQuery": "beta-D-fructofuranose",
+   "nameCid": 439709,
+   "nameInchiKey": "RFSUNEUAIZKAJO-ARQDHWQXSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "beta-d-galactose": {
+   "inchiKey": "WQZGKKKJIJFFOK-FPRJBGLDSA-N",
+   "cid": 439353,
+   "title": "beta-D-Galactopyranose",
+   "nameQuery": "beta-D-galactopyranose",
+   "nameCid": 439353,
+   "nameInchiKey": "WQZGKKKJIJFFOK-FPRJBGLDSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "beta-d-glucose": {
+   "inchiKey": "WQZGKKKJIJFFOK-VFUOTHLCSA-N",
+   "cid": 64689,
+   "title": "Beta-D-Glucose",
+   "nameQuery": "beta-D-glucopyranose",
+   "nameCid": 64689,
+   "nameInchiKey": "WQZGKKKJIJFFOK-VFUOTHLCSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "beta-d-ribose": {
+   "inchiKey": "HMFHBZSHGGEWLO-TXICZTDVSA-N",
+   "cid": 447347,
+   "title": "beta-D-Ribose",
+   "nameQuery": "beta-D-ribofuranose",
+   "nameCid": 447347,
+   "nameInchiKey": "HMFHBZSHGGEWLO-TXICZTDVSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "beta-lactose": {
+   "inchiKey": "GUBGYTABKSRVRQ-DCSYEGIMSA-N",
+   "cid": 6134,
+   "title": "beta-Lactose",
+   "nameQuery": "beta-lactose",
+   "nameCid": 6134,
+   "nameInchiKey": "GUBGYTABKSRVRQ-DCSYEGIMSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "biotin": {
+   "inchiKey": "YBJHBAHKTGYVGT-ZKWXMUAHSA-N",
+   "cid": 171548,
+   "title": "Biotin",
+   "nameQuery": "biotin",
+   "nameCid": 171548,
+   "nameInchiKey": "YBJHBAHKTGYVGT-ZKWXMUAHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "biphenyl": {
+   "inchiKey": "ZUOUZKKEUPVFJK-UHFFFAOYSA-N",
+   "cid": 7095,
+   "title": "Biphenyl",
+   "nameQuery": "Biphenyl",
+   "nameCid": 7095,
+   "nameInchiKey": "ZUOUZKKEUPVFJK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "bipyridine": {
+   "inchiKey": "ROFVEXUMMXZLPA-UHFFFAOYSA-N",
+   "cid": 1474,
+   "title": "2,2'-Bipyridine",
+   "nameQuery": "2,2'-bipyridine",
+   "nameCid": 1474,
+   "nameInchiKey": "ROFVEXUMMXZLPA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "bisphenol-a": {
+   "inchiKey": "IISBACLAFKSPIT-UHFFFAOYSA-N",
+   "cid": 6623,
+   "title": "Bisphenol A",
+   "nameQuery": "Bisphenol A",
+   "nameCid": 6623,
+   "nameInchiKey": "IISBACLAFKSPIT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "bromine": {
+   "inchiKey": "GDTBXPJZTBHREO-UHFFFAOYSA-N",
+   "cid": 24408,
+   "title": "Bromine",
+   "nameQuery": "Bromine",
+   "nameCid": 24408,
+   "nameInchiKey": "GDTBXPJZTBHREO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "bromobenzene": {
+   "inchiKey": "QARVLSVVCXYDNA-UHFFFAOYSA-N",
+   "cid": 7961,
+   "title": "Bromobenzene",
+   "nameQuery": "Bromobenzene",
+   "nameCid": 7961,
+   "nameInchiKey": "QARVLSVVCXYDNA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "bromoform": {
+   "inchiKey": "DIKBFYAXUHHXCS-UHFFFAOYSA-N",
+   "cid": 5558,
+   "title": "Bromoform",
+   "nameQuery": "Bromoform",
+   "nameCid": 5558,
+   "nameInchiKey": "DIKBFYAXUHHXCS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "bromomethane": {
+   "inchiKey": "GZUXJHMPEANEGY-UHFFFAOYSA-N",
+   "cid": 6323,
+   "title": "Methyl Bromide",
+   "nameQuery": "Bromomethane",
+   "nameCid": 6323,
+   "nameInchiKey": "GZUXJHMPEANEGY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "butadiene": {
+   "inchiKey": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+   "cid": 7845,
+   "title": "1,3-Butadiene",
+   "nameQuery": "1,3-Butadiene",
+   "nameCid": 7845,
+   "nameInchiKey": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "butadiyne": {
+   "inchiKey": "LLCSWKVOHICRDD-UHFFFAOYSA-N",
+   "cid": 9997,
+   "title": "1,3-Butadiyne",
+   "nameQuery": "1,3-Butadiyne",
+   "nameCid": 9997,
+   "nameInchiKey": "LLCSWKVOHICRDD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "butane": {
+   "inchiKey": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+   "cid": 7843,
+   "title": "Butane",
+   "nameQuery": "Butane",
+   "nameCid": 7843,
+   "nameInchiKey": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "butanone": {
+   "inchiKey": "ZWEHNKRNPOVVGH-UHFFFAOYSA-N",
+   "cid": 6569,
+   "title": "Methyl Ethyl Ketone",
+   "nameQuery": "Butanone",
+   "nameCid": 6569,
+   "nameInchiKey": "ZWEHNKRNPOVVGH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "butyric-acid": {
+   "inchiKey": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+   "cid": 264,
+   "title": "Butyric Acid",
+   "nameQuery": "Butyric acid",
+   "nameCid": 264,
+   "nameInchiKey": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "caffeine": {
+   "inchiKey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+   "cid": 2519,
+   "title": "Caffeine",
+   "nameQuery": "Caffeine",
+   "nameCid": 2519,
+   "nameInchiKey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "camphor": {
+   "inchiKey": "DSSYKIVIOFKYAU-XCBNKYQSSA-N",
+   "cid": 159055,
+   "title": "D-Camphor",
+   "nameQuery": "(+)-camphor",
+   "nameCid": 159055,
+   "nameInchiKey": "DSSYKIVIOFKYAU-XCBNKYQSSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "caprolactam": {
+   "inchiKey": "JBKVHLHDHHXQEQ-UHFFFAOYSA-N",
+   "cid": 7768,
+   "title": "Caprolactam",
+   "nameQuery": "Caprolactam",
+   "nameCid": 7768,
+   "nameInchiKey": "JBKVHLHDHHXQEQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "capsaicin": {
+   "inchiKey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+   "cid": 1548943,
+   "title": "Capsaicin",
+   "nameQuery": "Capsaicin",
+   "nameCid": 1548943,
+   "nameInchiKey": "YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "captopril": {
+   "inchiKey": "FAKRSMQSSFJEIM-RQJHMYQMSA-N",
+   "cid": 44093,
+   "title": "Captopril",
+   "nameQuery": "Captopril",
+   "nameCid": 44093,
+   "nameInchiKey": "FAKRSMQSSFJEIM-RQJHMYQMSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "carbazole": {
+   "inchiKey": "UJOBWOGCFQCDNV-UHFFFAOYSA-N",
+   "cid": 6854,
+   "title": "Carbazole",
+   "nameQuery": "Carbazole",
+   "nameCid": 6854,
+   "nameInchiKey": "UJOBWOGCFQCDNV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "carbon-dioxide": {
+   "inchiKey": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+   "cid": 280,
+   "title": "Carbon Dioxide",
+   "nameQuery": "Carbon dioxide",
+   "nameCid": 280,
+   "nameInchiKey": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "carbon-disulfide": {
+   "inchiKey": "QGJOPFRUJISHPQ-UHFFFAOYSA-N",
+   "cid": 6348,
+   "title": "Carbon Disulfide",
+   "nameQuery": "Carbon disulfide",
+   "nameCid": 6348,
+   "nameInchiKey": "QGJOPFRUJISHPQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "carbon-monoxide": {
+   "inchiKey": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+   "cid": 281,
+   "title": "Carbon Monoxide",
+   "nameQuery": "Carbon monoxide",
+   "nameCid": 281,
+   "nameInchiKey": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "carbon-tetrachloride": {
+   "inchiKey": "VZGDMQKNWNREIO-UHFFFAOYSA-N",
+   "cid": 5943,
+   "title": "Carbon Tetrachloride",
+   "nameQuery": "Carbon tetrachloride",
+   "nameCid": 5943,
+   "nameInchiKey": "VZGDMQKNWNREIO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "carbonyl-sulfide": {
+   "inchiKey": "JJWKPURADFRFRB-UHFFFAOYSA-N",
+   "cid": 10039,
+   "title": "Carbonyl Sulfide",
+   "nameQuery": "Carbonyl sulfide",
+   "nameCid": 10039,
+   "nameInchiKey": "JJWKPURADFRFRB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "catechol": {
+   "inchiKey": "YCIMNLLNPGFGHC-UHFFFAOYSA-N",
+   "cid": 289,
+   "title": "Catechol",
+   "nameQuery": "Catechol",
+   "nameCid": 289,
+   "nameInchiKey": "YCIMNLLNPGFGHC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "celecoxib": {
+   "inchiKey": "RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+   "cid": 2662,
+   "title": "Celecoxib",
+   "nameQuery": "Celecoxib",
+   "nameCid": 2662,
+   "nameInchiKey": "RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cfc-11": {
+   "inchiKey": "CYRMSUTZVYGINF-UHFFFAOYSA-N",
+   "cid": 6389,
+   "title": "Trichlorofluoromethane",
+   "nameQuery": "Trichlorofluoromethane",
+   "nameCid": 6389,
+   "nameInchiKey": "CYRMSUTZVYGINF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cfc-12": {
+   "inchiKey": "PXBRQCKWGAHEHS-UHFFFAOYSA-N",
+   "cid": 6391,
+   "title": "Dichlorodifluoromethane",
+   "nameQuery": "Dichlorodifluoromethane",
+   "nameCid": 6391,
+   "nameInchiKey": "PXBRQCKWGAHEHS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "chloramphenicol": {
+   "inchiKey": "WIIZWVCIJKGZOK-RKDXNWHRSA-N",
+   "cid": 5959,
+   "title": "Chloramphenicol",
+   "nameQuery": "Chloramphenicol",
+   "nameCid": 5959,
+   "nameInchiKey": "WIIZWVCIJKGZOK-RKDXNWHRSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "chlorine": {
+   "inchiKey": "KZBUYRJDOAKODT-UHFFFAOYSA-N",
+   "cid": 24526,
+   "title": "Chlorine",
+   "nameQuery": "Chlorine",
+   "nameCid": 24526,
+   "nameInchiKey": "KZBUYRJDOAKODT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "chlorobenzene": {
+   "inchiKey": "MVPPADPHJFYWMZ-UHFFFAOYSA-N",
+   "cid": 7964,
+   "title": "Chlorobenzene",
+   "nameQuery": "Chlorobenzene",
+   "nameCid": 7964,
+   "nameInchiKey": "MVPPADPHJFYWMZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "chloroethane": {
+   "inchiKey": "HRYZWHHZPQKTII-UHFFFAOYSA-N",
+   "cid": 6337,
+   "title": "Chloroethane",
+   "nameQuery": "Chloroethane",
+   "nameCid": 6337,
+   "nameInchiKey": "HRYZWHHZPQKTII-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "chloroform": {
+   "inchiKey": "HEDRZPFGACZZDS-UHFFFAOYSA-N",
+   "cid": 6212,
+   "title": "Chloroform",
+   "nameQuery": "Chloroform",
+   "nameCid": 6212,
+   "nameInchiKey": "HEDRZPFGACZZDS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "chloromethane": {
+   "inchiKey": "NEHMKBQYUWJMIP-UHFFFAOYSA-N",
+   "cid": 6327,
+   "title": "Methyl Chloride",
+   "nameQuery": "Chloromethane",
+   "nameCid": 6327,
+   "nameInchiKey": "NEHMKBQYUWJMIP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cholecalciferol": {
+   "inchiKey": "QYSXJUFSXHHAJI-YRZJJWOYSA-N",
+   "cid": 5280795,
+   "title": "Vitamin D3",
+   "nameQuery": "cholecalciferol",
+   "nameCid": 5280795,
+   "nameInchiKey": "QYSXJUFSXHHAJI-YRZJJWOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cholesterol": {
+   "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N",
+   "cid": 5997,
+   "title": "Cholesterol",
+   "nameQuery": "Cholesterol",
+   "nameCid": 5997,
+   "nameInchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "chrysene": {
+   "inchiKey": "WDECIBYCCFPHNR-UHFFFAOYSA-N",
+   "cid": 9171,
+   "title": "Chrysene",
+   "nameQuery": "Chrysene",
+   "nameCid": 9171,
+   "nameInchiKey": "WDECIBYCCFPHNR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ciprofloxacin": {
+   "inchiKey": "MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+   "cid": 2764,
+   "title": "Ciprofloxacin",
+   "nameQuery": "Ciprofloxacin",
+   "nameCid": 2764,
+   "nameInchiKey": "MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "citric-acid": {
+   "inchiKey": "KRKNYBCHXYNGOX-UHFFFAOYSA-N",
+   "cid": 311,
+   "title": "Citric Acid",
+   "nameQuery": "Citric acid",
+   "nameCid": 311,
+   "nameInchiKey": "KRKNYBCHXYNGOX-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "coronene": {
+   "inchiKey": "VPUGDVKSAQVFFS-UHFFFAOYSA-N",
+   "cid": 9115,
+   "title": "Coronene",
+   "nameQuery": "Coronene",
+   "nameCid": 9115,
+   "nameInchiKey": "VPUGDVKSAQVFFS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cortisol": {
+   "inchiKey": "JYGXADMDTFJGBT-VWUMJDOOSA-N",
+   "cid": 5754,
+   "title": "Cortisol",
+   "nameQuery": "Cortisol",
+   "nameCid": 5754,
+   "nameInchiKey": "JYGXADMDTFJGBT-VWUMJDOOSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "coumarin": {
+   "inchiKey": "ZYGHJZDHTFUPRJ-UHFFFAOYSA-N",
+   "cid": 323,
+   "title": "Coumarin",
+   "nameQuery": "Coumarin",
+   "nameCid": 323,
+   "nameInchiKey": "ZYGHJZDHTFUPRJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cubane": {
+   "inchiKey": "TXWRERCHRDBNLG-UHFFFAOYSA-N",
+   "cid": 136090,
+   "title": "Cubane",
+   "nameQuery": "Cubane",
+   "nameCid": 136090,
+   "nameInchiKey": "TXWRERCHRDBNLG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cumene": {
+   "inchiKey": "RWGFKTVRMDUZSP-UHFFFAOYSA-N",
+   "cid": 7406,
+   "title": "Cumene",
+   "nameQuery": "Cumene",
+   "nameCid": 7406,
+   "nameInchiKey": "RWGFKTVRMDUZSP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "curcumin": {
+   "inchiKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+   "cid": 969516,
+   "title": "Curcumin",
+   "nameQuery": "curcumin",
+   "nameCid": 969516,
+   "nameInchiKey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyanogen": {
+   "inchiKey": "JMANVNJQNLATNU-UHFFFAOYSA-N",
+   "cid": 9999,
+   "title": "Cyanogen",
+   "nameQuery": "Cyanogen",
+   "nameCid": 9999,
+   "nameInchiKey": "JMANVNJQNLATNU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclobutane": {
+   "inchiKey": "PMPVIKIVABFJJI-UHFFFAOYSA-N",
+   "cid": 9250,
+   "title": "Cyclobutane",
+   "nameQuery": "Cyclobutane",
+   "nameCid": 9250,
+   "nameInchiKey": "PMPVIKIVABFJJI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cycloheptane": {
+   "inchiKey": "DMEGYFMYUHOHGS-UHFFFAOYSA-N",
+   "cid": 9265,
+   "title": "Cycloheptane",
+   "nameQuery": "Cycloheptane",
+   "nameCid": 9265,
+   "nameInchiKey": "DMEGYFMYUHOHGS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclohexane": {
+   "inchiKey": "XDTMQSROBMDMFD-UHFFFAOYSA-N",
+   "cid": 8078,
+   "title": "Cyclohexane",
+   "nameQuery": "Cyclohexane",
+   "nameCid": 8078,
+   "nameInchiKey": "XDTMQSROBMDMFD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclohexanol": {
+   "inchiKey": "HPXRVTGHNJAIIH-UHFFFAOYSA-N",
+   "cid": 7966,
+   "title": "Cyclohexanol",
+   "nameQuery": "Cyclohexanol",
+   "nameCid": 7966,
+   "nameInchiKey": "HPXRVTGHNJAIIH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclohexanone": {
+   "inchiKey": "JHIVVAPYMSGYDF-UHFFFAOYSA-N",
+   "cid": 7967,
+   "title": "Cyclohexanone",
+   "nameQuery": "Cyclohexanone",
+   "nameCid": 7967,
+   "nameInchiKey": "JHIVVAPYMSGYDF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclohexene": {
+   "inchiKey": "HGCIXCUEYOPUTN-UHFFFAOYSA-N",
+   "cid": 8079,
+   "title": "Cyclohexene",
+   "nameQuery": "Cyclohexene",
+   "nameCid": 8079,
+   "nameInchiKey": "HGCIXCUEYOPUTN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclohexylamine": {
+   "inchiKey": "PAFZNILMFXTMIY-UHFFFAOYSA-N",
+   "cid": 7965,
+   "title": "Cyclohexylamine",
+   "nameQuery": "Cyclohexylamine",
+   "nameCid": 7965,
+   "nameInchiKey": "PAFZNILMFXTMIY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclooctane": {
+   "inchiKey": "WJTCGQSWYFHTAC-UHFFFAOYSA-N",
+   "cid": 9266,
+   "title": "Cyclooctane",
+   "nameQuery": "Cyclooctane",
+   "nameCid": 9266,
+   "nameInchiKey": "WJTCGQSWYFHTAC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclooctatetraene": {
+   "inchiKey": "KDUIUFJBNGTBMD-UHFFFAOYSA-N",
+   "cid": 12378,
+   "title": "Cycloocta1357tetraene",
+   "nameQuery": "1,3,5,7-cyclooctatetraene",
+   "nameCid": 637866,
+   "nameInchiKey": "KDUIUFJBNGTBMD-DLMDZQPMSA-N",
+   "status": "synonym-match",
+   "accepted": true
+  },
+  "cyclopentadiene": {
+   "inchiKey": "ZSWFCLXCOIISFI-UHFFFAOYSA-N",
+   "cid": 7612,
+   "title": "Cyclopentadiene",
+   "nameQuery": "Cyclopentadiene",
+   "nameCid": 7612,
+   "nameInchiKey": "ZSWFCLXCOIISFI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclopentane": {
+   "inchiKey": "RGSFGYAAUTVSQA-UHFFFAOYSA-N",
+   "cid": 9253,
+   "title": "Cyclopentane",
+   "nameQuery": "Cyclopentane",
+   "nameCid": 9253,
+   "nameInchiKey": "RGSFGYAAUTVSQA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclopentanone": {
+   "inchiKey": "BGTOWKSIORTVQH-UHFFFAOYSA-N",
+   "cid": 8452,
+   "title": "Cyclopentanone",
+   "nameQuery": "Cyclopentanone",
+   "nameCid": 8452,
+   "nameInchiKey": "BGTOWKSIORTVQH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclopentene": {
+   "inchiKey": "LPIQUOYDBNQMRZ-UHFFFAOYSA-N",
+   "cid": 8882,
+   "title": "Cyclopentene",
+   "nameQuery": "Cyclopentene",
+   "nameCid": 8882,
+   "nameInchiKey": "LPIQUOYDBNQMRZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cyclopropane": {
+   "inchiKey": "LVZWSLJZHVFIQJ-UHFFFAOYSA-N",
+   "cid": 6351,
+   "title": "Cyclopropane",
+   "nameQuery": "Cyclopropane",
+   "nameCid": 6351,
+   "nameInchiKey": "LVZWSLJZHVFIQJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "cytosine": {
+   "inchiKey": "OPTASPLRGRRNAP-UHFFFAOYSA-N",
+   "cid": 597,
+   "title": "Cytosine",
+   "nameQuery": "cytosine",
+   "nameCid": 597,
+   "nameInchiKey": "OPTASPLRGRRNAP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "d-glucose-open": {
+   "inchiKey": "GZCGUPFRVQAUEE-SLPGGIOYSA-N",
+   "cid": 107526,
+   "title": "(2R,3S,4R,5R)-2,3,4,5,6-pentahydroxyhexanal",
+   "nameQuery": "aldehydo-D-glucose",
+   "nameCid": 107526,
+   "nameInchiKey": "GZCGUPFRVQAUEE-SLPGGIOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "d-glyceraldehyde": {
+   "inchiKey": "MNQZXJOMYWMBOU-VKHMYHEASA-N",
+   "cid": 79014,
+   "title": "(+)-Glyceraldehyde",
+   "nameQuery": "D-Glyceraldehyde",
+   "nameCid": 79014,
+   "nameInchiKey": "MNQZXJOMYWMBOU-VKHMYHEASA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dabco": {
+   "inchiKey": "IMNIMPAHZVJRPE-UHFFFAOYSA-N",
+   "cid": 9237,
+   "title": "Dabco",
+   "nameQuery": "1,4-diazabicyclo[2.2.2]octane",
+   "nameCid": 9237,
+   "nameInchiKey": "IMNIMPAHZVJRPE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "decane": {
+   "inchiKey": "DIOQZVSQGTUSAI-UHFFFAOYSA-N",
+   "cid": 15600,
+   "title": "Decane",
+   "nameQuery": "Decane",
+   "nameCid": 15600,
+   "nameInchiKey": "DIOQZVSQGTUSAI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diacetyl": {
+   "inchiKey": "QSJXEFYPDANLFS-UHFFFAOYSA-N",
+   "cid": 650,
+   "title": "Butanedione",
+   "nameQuery": "Diacetyl",
+   "nameCid": 650,
+   "nameInchiKey": "QSJXEFYPDANLFS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dichloromethane": {
+   "inchiKey": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+   "cid": 6344,
+   "title": "Dichloromethane",
+   "nameQuery": "Dichloromethane",
+   "nameCid": 6344,
+   "nameInchiKey": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diclofenac": {
+   "inchiKey": "DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+   "cid": 3033,
+   "title": "Diclofenac",
+   "nameQuery": "Diclofenac",
+   "nameCid": 3033,
+   "nameInchiKey": "DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diethyl-ether": {
+   "inchiKey": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+   "cid": 3283,
+   "title": "Diethyl Ether",
+   "nameQuery": "Diethyl ether",
+   "nameCid": 3283,
+   "nameInchiKey": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diethylamine": {
+   "inchiKey": "HPNMFZURTQLUMO-UHFFFAOYSA-N",
+   "cid": 8021,
+   "title": "Diethylamine",
+   "nameQuery": "Diethylamine",
+   "nameCid": 8021,
+   "nameInchiKey": "HPNMFZURTQLUMO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dihydroxyacetone": {
+   "inchiKey": "RXKJFZQQPQGTFL-UHFFFAOYSA-N",
+   "cid": 670,
+   "title": "Dihydroxyacetone",
+   "nameQuery": "Dihydroxyacetone",
+   "nameCid": 670,
+   "nameInchiKey": "RXKJFZQQPQGTFL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dimethoxyethane": {
+   "inchiKey": "XTHFKEDIFFGKHM-UHFFFAOYSA-N",
+   "cid": 8071,
+   "title": "1,2-Dimethoxyethane",
+   "nameQuery": "1,2-Dimethoxyethane",
+   "nameCid": 8071,
+   "nameInchiKey": "XTHFKEDIFFGKHM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dimethyl-carbonate": {
+   "inchiKey": "IEJIGPNLZYLLBP-UHFFFAOYSA-N",
+   "cid": 12021,
+   "title": "Dimethyl Carbonate",
+   "nameQuery": "Dimethyl carbonate",
+   "nameCid": 12021,
+   "nameInchiKey": "IEJIGPNLZYLLBP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dimethyl-disulfide": {
+   "inchiKey": "WQOXQRCZOLPYPM-UHFFFAOYSA-N",
+   "cid": 12232,
+   "title": "Dimethyl Disulfide",
+   "nameQuery": "Dimethyl disulfide",
+   "nameCid": 12232,
+   "nameInchiKey": "WQOXQRCZOLPYPM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dimethyl-ether": {
+   "inchiKey": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+   "cid": 8254,
+   "title": "Dimethyl Ether",
+   "nameQuery": "Dimethyl ether",
+   "nameCid": 8254,
+   "nameInchiKey": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dimethyl-sulfide": {
+   "inchiKey": "QMMFVYPAHWMCMS-UHFFFAOYSA-N",
+   "cid": 1068,
+   "title": "Dimethyl Sulfide",
+   "nameQuery": "Dimethyl sulfide",
+   "nameCid": 1068,
+   "nameInchiKey": "QMMFVYPAHWMCMS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dimethyl-sulfone": {
+   "inchiKey": "HHVIBTZHLRERCL-UHFFFAOYSA-N",
+   "cid": 6213,
+   "title": "Dimethyl Sulfone",
+   "nameQuery": "Dimethyl sulfone",
+   "nameCid": 6213,
+   "nameInchiKey": "HHVIBTZHLRERCL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dimethylamine": {
+   "inchiKey": "ROSDSFDQCJNGOL-UHFFFAOYSA-N",
+   "cid": 674,
+   "title": "Dimethylamine",
+   "nameQuery": "Dimethylamine",
+   "nameCid": 674,
+   "nameInchiKey": "ROSDSFDQCJNGOL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dioxane": {
+   "inchiKey": "RYHBNJHYFVUHQT-UHFFFAOYSA-N",
+   "cid": 31275,
+   "title": "1,4-Dioxane",
+   "nameQuery": "1,4-Dioxane",
+   "nameCid": 31275,
+   "nameInchiKey": "RYHBNJHYFVUHQT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diphenhydramine": {
+   "inchiKey": "ZZVUWRFHKOJYTH-UHFFFAOYSA-N",
+   "cid": 3100,
+   "title": "Diphenhydramine",
+   "nameQuery": "Diphenhydramine",
+   "nameCid": 3100,
+   "nameInchiKey": "ZZVUWRFHKOJYTH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diphenyl-ether": {
+   "inchiKey": "USIUVYZYUHIAEV-UHFFFAOYSA-N",
+   "cid": 7583,
+   "title": "Diphenyl Ether",
+   "nameQuery": "Diphenyl ether",
+   "nameCid": 7583,
+   "nameInchiKey": "USIUVYZYUHIAEV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diphenylamine": {
+   "inchiKey": "DMBHHRLKUKUOEG-UHFFFAOYSA-N",
+   "cid": 11487,
+   "title": "Diphenylamine",
+   "nameQuery": "Diphenylamine",
+   "nameCid": 11487,
+   "nameInchiKey": "DMBHHRLKUKUOEG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "diphenylmethane": {
+   "inchiKey": "CZZYITDELCSZES-UHFFFAOYSA-N",
+   "cid": 7580,
+   "title": "Diphenylmethane",
+   "nameQuery": "Diphenylmethane",
+   "nameCid": 7580,
+   "nameInchiKey": "CZZYITDELCSZES-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dmac": {
+   "inchiKey": "FXHOOIRPVKKKFG-UHFFFAOYSA-N",
+   "cid": 31374,
+   "title": "Dimethylacetamide",
+   "nameQuery": "N,N-Dimethylacetamide",
+   "nameCid": 31374,
+   "nameInchiKey": "FXHOOIRPVKKKFG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dmf": {
+   "inchiKey": "ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+   "cid": 6228,
+   "title": "Dimethylformamide",
+   "nameQuery": "N,N-Dimethylformamide",
+   "nameCid": 6228,
+   "nameInchiKey": "ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dmso": {
+   "inchiKey": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+   "cid": 679,
+   "title": "Dimethyl Sulfoxide",
+   "nameQuery": "Dimethyl sulfoxide",
+   "nameCid": 679,
+   "nameInchiKey": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dodecane": {
+   "inchiKey": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+   "cid": 8182,
+   "title": "Dodecane",
+   "nameQuery": "Dodecane",
+   "nameCid": 8182,
+   "nameInchiKey": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "dopamine": {
+   "inchiKey": "VYFYYTLLBUKUHU-UHFFFAOYSA-N",
+   "cid": 681,
+   "title": "Dopamine",
+   "nameQuery": "Dopamine",
+   "nameCid": 681,
+   "nameInchiKey": "VYFYYTLLBUKUHU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "e-2-butene": {
+   "inchiKey": "IAQRGUVFOMOMEM-ONEGZZNKSA-N",
+   "cid": 62695,
+   "title": "trans-2-BUTENE",
+   "nameQuery": "trans-2-butene",
+   "nameCid": 62695,
+   "nameInchiKey": "IAQRGUVFOMOMEM-ONEGZZNKSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "e-anethole": {
+   "inchiKey": "RUVINXPYWBROJD-ONEGZZNKSA-N",
+   "cid": 637563,
+   "title": "Anethole",
+   "nameQuery": "trans-anethole",
+   "nameCid": 637563,
+   "nameInchiKey": "RUVINXPYWBROJD-ONEGZZNKSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "e-azobenzene": {
+   "inchiKey": "DMLAVOWQYNRWNQ-BUHFOSPRSA-N",
+   "cid": null,
+   "title": null,
+   "nameQuery": "trans-azobenzene",
+   "nameCid": 2272,
+   "nameInchiKey": "DMLAVOWQYNRWNQ-UHFFFAOYSA-N",
+   "status": "stereo-parent-match",
+   "accepted": true
+  },
+  "e-cinnamaldehyde": {
+   "inchiKey": "KJPRLNWUNMBNBZ-QPJJXVBHSA-N",
+   "cid": 637511,
+   "title": "Cinnamaldehyde",
+   "nameQuery": "trans-cinnamaldehyde",
+   "nameCid": 637511,
+   "nameInchiKey": "KJPRLNWUNMBNBZ-QPJJXVBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "e-cinnamic-acid": {
+   "inchiKey": "WBYWAXJHAXSJNI-VOTSOKGWSA-N",
+   "cid": 444539,
+   "title": "Cinnamic Acid",
+   "nameQuery": "trans-cinnamic acid",
+   "nameCid": 444539,
+   "nameInchiKey": "WBYWAXJHAXSJNI-VOTSOKGWSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "e-crotonaldehyde": {
+   "inchiKey": "MLUCVPSAIODCQM-NSCUHMNNSA-N",
+   "cid": 447466,
+   "title": "Crotonaldehyde",
+   "nameQuery": "(E)-crotonaldehyde",
+   "nameCid": 447466,
+   "nameInchiKey": "MLUCVPSAIODCQM-NSCUHMNNSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "e-hexatriene": {
+   "inchiKey": "AFVDZBIIBXWASR-AATRIKPKSA-N",
+   "cid": 5367417,
+   "title": "1,3,5-Hexatriene, (3E)-",
+   "nameQuery": "trans-1,3,5-hexatriene",
+   "nameCid": 5367417,
+   "nameInchiKey": "AFVDZBIIBXWASR-AATRIKPKSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "e-stilbene": {
+   "inchiKey": "PJANXHGTPQOBST-VAWYXSNFSA-N",
+   "cid": 638088,
+   "title": "trans-Stilbene",
+   "nameQuery": "trans-stilbene",
+   "nameCid": 638088,
+   "nameInchiKey": "PJANXHGTPQOBST-VAWYXSNFSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "estradiol": {
+   "inchiKey": "VOXZDWNPVJITMN-ZBRFXRBCSA-N",
+   "cid": 5757,
+   "title": "Estradiol",
+   "nameQuery": "Estradiol",
+   "nameCid": 5757,
+   "nameInchiKey": "VOXZDWNPVJITMN-ZBRFXRBCSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethanethiol": {
+   "inchiKey": "DNJIEGIFACGWOD-UHFFFAOYSA-N",
+   "cid": 6343,
+   "title": "Ethanethiol",
+   "nameQuery": "Ethanethiol",
+   "nameCid": 6343,
+   "nameInchiKey": "DNJIEGIFACGWOD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethanol": {
+   "inchiKey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+   "cid": 702,
+   "title": "Ethanol",
+   "nameQuery": "Ethanol",
+   "nameCid": 702,
+   "nameInchiKey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethyl-acetate": {
+   "inchiKey": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+   "cid": 8857,
+   "title": "Ethyl Acetate",
+   "nameQuery": "Ethyl acetate",
+   "nameCid": 8857,
+   "nameInchiKey": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethyl-butyrate": {
+   "inchiKey": "OBNCKNCVKJNDBV-UHFFFAOYSA-N",
+   "cid": 7762,
+   "title": "Ethyl butyrate",
+   "nameQuery": "Ethyl butyrate",
+   "nameCid": 7762,
+   "nameInchiKey": "OBNCKNCVKJNDBV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethylamine": {
+   "inchiKey": "QUSNBJAOOMFDIB-UHFFFAOYSA-N",
+   "cid": 6341,
+   "title": "Ethylamine",
+   "nameQuery": "Ethylamine",
+   "nameCid": 6341,
+   "nameInchiKey": "QUSNBJAOOMFDIB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethylbenzene": {
+   "inchiKey": "YNQLUTRBYVCPMQ-UHFFFAOYSA-N",
+   "cid": 7500,
+   "title": "Ethylbenzene",
+   "nameQuery": "Ethylbenzene",
+   "nameCid": 7500,
+   "nameInchiKey": "YNQLUTRBYVCPMQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethylene-carbonate": {
+   "inchiKey": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+   "cid": 7303,
+   "title": "Ethylene carbonate",
+   "nameQuery": "Ethylene carbonate",
+   "nameCid": 7303,
+   "nameInchiKey": "KMTRUDSVKNLOMY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethylene-glycol": {
+   "inchiKey": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+   "cid": 174,
+   "title": "Ethylene Glycol",
+   "nameQuery": "Ethylene glycol",
+   "nameCid": 174,
+   "nameInchiKey": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethylene-oxide": {
+   "inchiKey": "IAYPIBMASNFSPL-UHFFFAOYSA-N",
+   "cid": 6354,
+   "title": "Ethylene Oxide",
+   "nameQuery": "Ethylene oxide",
+   "nameCid": 6354,
+   "nameInchiKey": "IAYPIBMASNFSPL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ethylenediamine": {
+   "inchiKey": "PIICEJLVQHRZGT-UHFFFAOYSA-N",
+   "cid": 3301,
+   "title": "Ethylenediamine",
+   "nameQuery": "Ethylenediamine",
+   "nameCid": 3301,
+   "nameInchiKey": "PIICEJLVQHRZGT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "eucalyptol": {
+   "inchiKey": "WEEGYLXZBRQIMU-UHFFFAOYSA-N",
+   "cid": 2758,
+   "title": "1,8-Cineole",
+   "nameQuery": "Eucalyptol",
+   "nameCid": 2758,
+   "nameInchiKey": "WEEGYLXZBRQIMU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "eugenol": {
+   "inchiKey": "RRAFCDWBNXTKKO-UHFFFAOYSA-N",
+   "cid": 3314,
+   "title": "Eugenol",
+   "nameQuery": "Eugenol",
+   "nameCid": 3314,
+   "nameInchiKey": "RRAFCDWBNXTKKO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "fluconazole": {
+   "inchiKey": "RFHAOTPXVQNOHP-UHFFFAOYSA-N",
+   "cid": 3365,
+   "title": "Fluconazole",
+   "nameQuery": "Fluconazole",
+   "nameCid": 3365,
+   "nameInchiKey": "RFHAOTPXVQNOHP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "fluorene": {
+   "inchiKey": "NIHNNTQXNPWCJQ-UHFFFAOYSA-N",
+   "cid": 6853,
+   "title": "Fluorene",
+   "nameQuery": "Fluorene",
+   "nameCid": 6853,
+   "nameInchiKey": "NIHNNTQXNPWCJQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "fluorenone": {
+   "inchiKey": "YLQWCDOCJODRMT-UHFFFAOYSA-N",
+   "cid": 10241,
+   "title": "Fluorenone",
+   "nameQuery": "9-Fluorenone",
+   "nameCid": 10241,
+   "nameInchiKey": "YLQWCDOCJODRMT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "fluorine": {
+   "inchiKey": "PXGOKWXKJXAPGV-UHFFFAOYSA-N",
+   "cid": 24524,
+   "title": "Fluorine",
+   "nameQuery": "Fluorine",
+   "nameCid": 24524,
+   "nameInchiKey": "PXGOKWXKJXAPGV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "fluorobenzene": {
+   "inchiKey": "PYLWMHQQBFSUBP-UHFFFAOYSA-N",
+   "cid": 10008,
+   "title": "Fluorobenzene",
+   "nameQuery": "Fluorobenzene",
+   "nameCid": 10008,
+   "nameInchiKey": "PYLWMHQQBFSUBP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "formaldehyde": {
+   "inchiKey": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+   "cid": 712,
+   "title": "Formaldehyde",
+   "nameQuery": "Formaldehyde",
+   "nameCid": 712,
+   "nameInchiKey": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "formamide": {
+   "inchiKey": "ZHNUHDYFZUAESO-UHFFFAOYSA-N",
+   "cid": 713,
+   "title": "Formamide",
+   "nameQuery": "Formamide",
+   "nameCid": 713,
+   "nameInchiKey": "ZHNUHDYFZUAESO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "formic-acid": {
+   "inchiKey": "BDAGIHXWWSANSR-UHFFFAOYSA-N",
+   "cid": 284,
+   "title": "Formic Acid",
+   "nameQuery": "Formic acid",
+   "nameCid": 284,
+   "nameInchiKey": "BDAGIHXWWSANSR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "fumaric-acid": {
+   "inchiKey": "VZCYOOQTPOCHFL-OWOJBTEDSA-N",
+   "cid": 444972,
+   "title": "Fumaric Acid",
+   "nameQuery": "Fumaric acid",
+   "nameCid": 444972,
+   "nameInchiKey": "VZCYOOQTPOCHFL-OWOJBTEDSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "furan": {
+   "inchiKey": "YLQBMQCUIZJEEH-UHFFFAOYSA-N",
+   "cid": 8029,
+   "title": "Furan",
+   "nameQuery": "Furan",
+   "nameCid": 8029,
+   "nameInchiKey": "YLQBMQCUIZJEEH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "furfural": {
+   "inchiKey": "HYBBIBNJHNGZAN-UHFFFAOYSA-N",
+   "cid": 7362,
+   "title": "Furfural",
+   "nameQuery": "Furfural",
+   "nameCid": 7362,
+   "nameInchiKey": "HYBBIBNJHNGZAN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "gaba": {
+   "inchiKey": "BTCSSZJGUNDROE-UHFFFAOYSA-N",
+   "cid": 119,
+   "title": "Gamma-Aminobutyric Acid",
+   "nameQuery": "gamma-aminobutyric acid",
+   "nameCid": 119,
+   "nameInchiKey": "BTCSSZJGUNDROE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "geranial": {
+   "inchiKey": "WTEVQBCEXWBHNA-JXMROGBWSA-N",
+   "cid": 638011,
+   "title": "Citral",
+   "nameQuery": "Geranial",
+   "nameCid": 638011,
+   "nameInchiKey": "WTEVQBCEXWBHNA-JXMROGBWSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "geraniol": {
+   "inchiKey": "GLZPCOQZEFWAFX-JXMROGBWSA-N",
+   "cid": 637566,
+   "title": "Geraniol",
+   "nameQuery": "Geraniol",
+   "nameCid": 637566,
+   "nameInchiKey": "GLZPCOQZEFWAFX-JXMROGBWSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "glycerol": {
+   "inchiKey": "PEDCQBHIVMGVHV-UHFFFAOYSA-N",
+   "cid": 753,
+   "title": "Glycerol",
+   "nameQuery": "Glycerol",
+   "nameCid": 753,
+   "nameInchiKey": "PEDCQBHIVMGVHV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "glycine": {
+   "inchiKey": "DHMQDGOQFOQNFH-UHFFFAOYSA-N",
+   "cid": 750,
+   "title": "Glycine",
+   "nameQuery": "Glycine",
+   "nameCid": 750,
+   "nameInchiKey": "DHMQDGOQFOQNFH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "glycolic-acid": {
+   "inchiKey": "AEMRFAOFKBGASW-UHFFFAOYSA-N",
+   "cid": 757,
+   "title": "Glycolic Acid",
+   "nameQuery": "Glycolic acid",
+   "nameCid": 757,
+   "nameInchiKey": "AEMRFAOFKBGASW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "glyoxal": {
+   "inchiKey": "LEQAOMBKQFMDFZ-UHFFFAOYSA-N",
+   "cid": 7860,
+   "title": "Glyoxal",
+   "nameQuery": "Glyoxal",
+   "nameCid": 7860,
+   "nameInchiKey": "LEQAOMBKQFMDFZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "guanidine": {
+   "inchiKey": "ZRALSGWEFCBTJO-UHFFFAOYSA-N",
+   "cid": 3520,
+   "title": "Guanidine",
+   "nameQuery": "Guanidine",
+   "nameCid": 3520,
+   "nameInchiKey": "ZRALSGWEFCBTJO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "guanine": {
+   "inchiKey": "UYTPUPDQBNUYGX-UHFFFAOYSA-N",
+   "cid": 764,
+   "title": null,
+   "nameQuery": "guanine",
+   "nameCid": 135398634,
+   "nameInchiKey": "UYTPUPDQBNUYGX-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "heptane": {
+   "inchiKey": "IMNFDUFMRHMDMM-UHFFFAOYSA-N",
+   "cid": 8900,
+   "title": "Heptane",
+   "nameQuery": "Heptane",
+   "nameCid": 8900,
+   "nameInchiKey": "IMNFDUFMRHMDMM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hexadecane": {
+   "inchiKey": "DCAYPVUWAIABOU-UHFFFAOYSA-N",
+   "cid": 11006,
+   "title": "Hexadecane",
+   "nameQuery": "Hexadecane",
+   "nameCid": 11006,
+   "nameInchiKey": "DCAYPVUWAIABOU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hexafluorobenzene": {
+   "inchiKey": "ZQBFAOFFOQMSGJ-UHFFFAOYSA-N",
+   "cid": 9805,
+   "title": "Hexafluorobenzene",
+   "nameQuery": "Hexafluorobenzene",
+   "nameCid": 9805,
+   "nameInchiKey": "ZQBFAOFFOQMSGJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hexamethylbenzene": {
+   "inchiKey": "YUWFEBAXEOLKSG-UHFFFAOYSA-N",
+   "cid": 6908,
+   "title": "Hexamethylbenzene",
+   "nameQuery": "Hexamethylbenzene",
+   "nameCid": 6908,
+   "nameInchiKey": "YUWFEBAXEOLKSG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hexamethylenediamine": {
+   "inchiKey": "NAQMVNRVTILPCV-UHFFFAOYSA-N",
+   "cid": 16402,
+   "title": "Hexamethylenediamine",
+   "nameQuery": "Hexamethylenediamine",
+   "nameCid": 16402,
+   "nameInchiKey": "NAQMVNRVTILPCV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hexane": {
+   "inchiKey": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+   "cid": 8058,
+   "title": "Hexane",
+   "nameQuery": "Hexane",
+   "nameCid": 8058,
+   "nameInchiKey": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hfc-134a": {
+   "inchiKey": "LVGUZGTVOIAKKC-UHFFFAOYSA-N",
+   "cid": 13129,
+   "title": "1,1,1,2-Tetrafluoroethane",
+   "nameQuery": "1,1,1,2-Tetrafluoroethane",
+   "nameCid": 13129,
+   "nameInchiKey": "LVGUZGTVOIAKKC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "histamine": {
+   "inchiKey": "NTYJJOPFIAHURM-UHFFFAOYSA-N",
+   "cid": 774,
+   "title": "Histamine",
+   "nameQuery": "Histamine",
+   "nameCid": 774,
+   "nameInchiKey": "NTYJJOPFIAHURM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrazine": {
+   "inchiKey": "OAKJQQAXSVQMHS-UHFFFAOYSA-N",
+   "cid": 9321,
+   "title": "Hydrazine",
+   "nameQuery": "Hydrazine",
+   "nameCid": 9321,
+   "nameInchiKey": "OAKJQQAXSVQMHS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrogen-bromide": {
+   "inchiKey": "CPELXLSAUQHCOX-UHFFFAOYSA-N",
+   "cid": 260,
+   "title": "Hydrogen Bromide",
+   "nameQuery": "Hydrogen bromide",
+   "nameCid": 260,
+   "nameInchiKey": "CPELXLSAUQHCOX-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrogen-chloride": {
+   "inchiKey": "VEXZGXHMUGYJMC-UHFFFAOYSA-N",
+   "cid": 313,
+   "title": "Hydrochloric Acid",
+   "nameQuery": "Hydrogen chloride",
+   "nameCid": 313,
+   "nameInchiKey": "VEXZGXHMUGYJMC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrogen-cyanide": {
+   "inchiKey": "LELOWRISYMNNSU-UHFFFAOYSA-N",
+   "cid": 768,
+   "title": "Hydrogen Cyanide",
+   "nameQuery": "Hydrogen cyanide",
+   "nameCid": 768,
+   "nameInchiKey": "LELOWRISYMNNSU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrogen-fluoride": {
+   "inchiKey": "KRHYYFGTRYWZRS-UHFFFAOYSA-N",
+   "cid": 14917,
+   "title": "Hydrofluoric Acid",
+   "nameQuery": "Hydrogen fluoride",
+   "nameCid": 14917,
+   "nameInchiKey": "KRHYYFGTRYWZRS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrogen-iodide": {
+   "inchiKey": "XMBWDFGMSWQBCA-UHFFFAOYSA-N",
+   "cid": 24841,
+   "title": "Hydrogen iodide",
+   "nameQuery": "Hydrogen iodide",
+   "nameCid": 24841,
+   "nameInchiKey": "XMBWDFGMSWQBCA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrogen-peroxide": {
+   "inchiKey": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+   "cid": 784,
+   "title": "Hydrogen Peroxide",
+   "nameQuery": "Hydrogen peroxide",
+   "nameCid": 784,
+   "nameInchiKey": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydrogen-sulfide": {
+   "inchiKey": "RWSOTUBLDIXVET-UHFFFAOYSA-N",
+   "cid": 402,
+   "title": "Hydrogen Sulfide",
+   "nameQuery": "Hydrogen sulfide",
+   "nameCid": 402,
+   "nameInchiKey": "RWSOTUBLDIXVET-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydroquinone": {
+   "inchiKey": "QIGBRXMKCJKVMJ-UHFFFAOYSA-N",
+   "cid": 785,
+   "title": "Hydroquinone",
+   "nameQuery": "Hydroquinone",
+   "nameCid": 785,
+   "nameInchiKey": "QIGBRXMKCJKVMJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hydroxylamine": {
+   "inchiKey": "AVXURJPOCDRRFD-UHFFFAOYSA-N",
+   "cid": 787,
+   "title": "Hydroxylamine",
+   "nameQuery": "Hydroxylamine",
+   "nameCid": 787,
+   "nameInchiKey": "AVXURJPOCDRRFD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "hypochlorous-acid": {
+   "inchiKey": "QWPPOHNGKGFGJK-UHFFFAOYSA-N",
+   "cid": 24341,
+   "title": "Hypochlorous Acid",
+   "nameQuery": "Hypochlorous acid",
+   "nameCid": 24341,
+   "nameInchiKey": "QWPPOHNGKGFGJK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "imidazole": {
+   "inchiKey": "RAXXELZNTBOGNW-UHFFFAOYSA-N",
+   "cid": 795,
+   "title": "Imidazole",
+   "nameQuery": "Imidazole",
+   "nameCid": 795,
+   "nameInchiKey": "RAXXELZNTBOGNW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "indane": {
+   "inchiKey": "PQNFLJBBNBOBRQ-UHFFFAOYSA-N",
+   "cid": 10326,
+   "title": "Indane",
+   "nameQuery": "Indane",
+   "nameCid": 10326,
+   "nameInchiKey": "PQNFLJBBNBOBRQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "indene": {
+   "inchiKey": "YBYIRNPNPLQARY-UHFFFAOYSA-N",
+   "cid": 7219,
+   "title": "Indene",
+   "nameQuery": "Indene",
+   "nameCid": 7219,
+   "nameInchiKey": "YBYIRNPNPLQARY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "indole": {
+   "inchiKey": "SIKJAQJRHWYJAI-UHFFFAOYSA-N",
+   "cid": 798,
+   "title": "Indole",
+   "nameQuery": "Indole",
+   "nameCid": 798,
+   "nameInchiKey": "SIKJAQJRHWYJAI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "indomethacin": {
+   "inchiKey": "CGIGDMFJXJATDK-UHFFFAOYSA-N",
+   "cid": 3715,
+   "title": "Indomethacin",
+   "nameQuery": "Indomethacin",
+   "nameCid": 3715,
+   "nameInchiKey": "CGIGDMFJXJATDK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "iodine": {
+   "inchiKey": "PNDPGZBMCMUPRI-UHFFFAOYSA-N",
+   "cid": 807,
+   "title": "Iodine",
+   "nameQuery": "Iodine",
+   "nameCid": 807,
+   "nameInchiKey": "PNDPGZBMCMUPRI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "iodobenzene": {
+   "inchiKey": "SNHMUERNLJLMHN-UHFFFAOYSA-N",
+   "cid": 11575,
+   "title": "Iodobenzene",
+   "nameQuery": "Iodobenzene",
+   "nameCid": 11575,
+   "nameInchiKey": "SNHMUERNLJLMHN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "iodomethane": {
+   "inchiKey": "INQOMBQAUSQDDS-UHFFFAOYSA-N",
+   "cid": 6328,
+   "title": "Methyl iodide",
+   "nameQuery": "Iodomethane",
+   "nameCid": 6328,
+   "nameInchiKey": "INQOMBQAUSQDDS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isoamyl-acetate": {
+   "inchiKey": "MLFHJEHSLIIPHL-UHFFFAOYSA-N",
+   "cid": 31276,
+   "title": "Isoamyl Acetate",
+   "nameQuery": "Isoamyl acetate",
+   "nameCid": 31276,
+   "nameInchiKey": "MLFHJEHSLIIPHL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isobutane": {
+   "inchiKey": "NNPPMTNAJDCUHE-UHFFFAOYSA-N",
+   "cid": 6360,
+   "title": "Isobutane",
+   "nameQuery": "Isobutane",
+   "nameCid": 6360,
+   "nameInchiKey": "NNPPMTNAJDCUHE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isobutylene": {
+   "inchiKey": "VQTUBCCKSQIDNK-UHFFFAOYSA-N",
+   "cid": 8255,
+   "title": "Isobutylene",
+   "nameQuery": "Isobutylene",
+   "nameCid": 8255,
+   "nameInchiKey": "VQTUBCCKSQIDNK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isooctane": {
+   "inchiKey": "NHTMVDHEPJAVLT-UHFFFAOYSA-N",
+   "cid": 10907,
+   "title": "2,2,4-Trimethylpentane",
+   "nameQuery": "Isooctane",
+   "nameCid": 10907,
+   "nameInchiKey": "NHTMVDHEPJAVLT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isopentane": {
+   "inchiKey": "QWTDNUCVQCZILF-UHFFFAOYSA-N",
+   "cid": 6556,
+   "title": "Isopentane",
+   "nameQuery": "Isopentane",
+   "nameCid": 6556,
+   "nameInchiKey": "QWTDNUCVQCZILF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isoprene": {
+   "inchiKey": "RRHGJUQNOFWUDK-UHFFFAOYSA-N",
+   "cid": 6557,
+   "title": "Isoprene",
+   "nameQuery": "Isoprene",
+   "nameCid": 6557,
+   "nameInchiKey": "RRHGJUQNOFWUDK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isopropanol": {
+   "inchiKey": "KFZMGEQAYNKOFK-UHFFFAOYSA-N",
+   "cid": 3776,
+   "title": "Isopropanol",
+   "nameQuery": "Isopropanol",
+   "nameCid": 3776,
+   "nameInchiKey": "KFZMGEQAYNKOFK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "isoquinoline": {
+   "inchiKey": "AWJUIBRHMBBTKR-UHFFFAOYSA-N",
+   "cid": 8405,
+   "title": "Isoquinoline",
+   "nameQuery": "Isoquinoline",
+   "nameCid": 8405,
+   "nameInchiKey": "AWJUIBRHMBBTKR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ketene": {
+   "inchiKey": "CCGKOQOJPYTBIH-UHFFFAOYSA-N",
+   "cid": 10038,
+   "title": "Ketene",
+   "nameQuery": "Ketene",
+   "nameCid": 10038,
+   "nameInchiKey": "CCGKOQOJPYTBIH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-alanine": {
+   "inchiKey": "QNAYBMKLOCPYGJ-REOHCLBHSA-N",
+   "cid": 5950,
+   "title": "L-Alanine",
+   "nameQuery": "L-Alanine",
+   "nameCid": 5950,
+   "nameInchiKey": "QNAYBMKLOCPYGJ-REOHCLBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-arginine": {
+   "inchiKey": "ODKSFYDXXFIFQN-BYPYZUCNSA-N",
+   "cid": 6322,
+   "title": "L-Arginine",
+   "nameQuery": "L-Arginine",
+   "nameCid": 6322,
+   "nameInchiKey": "ODKSFYDXXFIFQN-BYPYZUCNSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-asparagine": {
+   "inchiKey": "DCXYFEDJOCDNAF-REOHCLBHSA-N",
+   "cid": 6267,
+   "title": "(-)-Asparagine",
+   "nameQuery": "L-Asparagine",
+   "nameCid": 6267,
+   "nameInchiKey": "DCXYFEDJOCDNAF-REOHCLBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-aspartic-acid": {
+   "inchiKey": "CKLJMWTZIZZHCS-REOHCLBHSA-N",
+   "cid": 5960,
+   "title": "L-Aspartic Acid",
+   "nameQuery": "L-Aspartic acid",
+   "nameCid": 5960,
+   "nameInchiKey": "CKLJMWTZIZZHCS-REOHCLBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-cysteine": {
+   "inchiKey": "XUJNEKJLAYXESH-REOHCLBHSA-N",
+   "cid": 5862,
+   "title": "L-(+)-Cysteine",
+   "nameQuery": "L-Cysteine",
+   "nameCid": 5862,
+   "nameInchiKey": "XUJNEKJLAYXESH-REOHCLBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-dopa": {
+   "inchiKey": "WTDRDQBEARUVNC-LURJTMIESA-N",
+   "cid": 6047,
+   "title": "Levodopa",
+   "nameQuery": "levodopa",
+   "nameCid": 6047,
+   "nameInchiKey": "WTDRDQBEARUVNC-LURJTMIESA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-glutamic-acid": {
+   "inchiKey": "WHUUTDBJXJRKMK-VKHMYHEASA-N",
+   "cid": 33032,
+   "title": "L-Glutamic Acid",
+   "nameQuery": "L-Glutamic acid",
+   "nameCid": 33032,
+   "nameInchiKey": "WHUUTDBJXJRKMK-VKHMYHEASA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-glutamine": {
+   "inchiKey": "ZDXPYRJPNDTMRX-VKHMYHEASA-N",
+   "cid": 5961,
+   "title": "L-Glutamine",
+   "nameQuery": "L-Glutamine",
+   "nameCid": 5961,
+   "nameInchiKey": "ZDXPYRJPNDTMRX-VKHMYHEASA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-histidine": {
+   "inchiKey": "HNDVDQJCIGZPNO-YFKPBYRVSA-N",
+   "cid": 6274,
+   "title": "L-Histidine",
+   "nameQuery": "L-Histidine",
+   "nameCid": 6274,
+   "nameInchiKey": "HNDVDQJCIGZPNO-YFKPBYRVSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-isoleucine": {
+   "inchiKey": "AGPKZVBTJJNPAG-WHFBIAKZSA-N",
+   "cid": 6306,
+   "title": "L-Isoleucine",
+   "nameQuery": "L-Isoleucine",
+   "nameCid": 6306,
+   "nameInchiKey": "AGPKZVBTJJNPAG-WHFBIAKZSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-lactic-acid": {
+   "inchiKey": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "cid": 107689,
+   "title": "L-Lactic Acid",
+   "nameQuery": "L-Lactic acid",
+   "nameCid": 107689,
+   "nameInchiKey": "JVTAAEKCZFNVCJ-REOHCLBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-leucine": {
+   "inchiKey": "ROHFNLRQFUQHCH-YFKPBYRVSA-N",
+   "cid": 6106,
+   "title": "L-Leucine",
+   "nameQuery": "L-Leucine",
+   "nameCid": 6106,
+   "nameInchiKey": "ROHFNLRQFUQHCH-YFKPBYRVSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-lysine": {
+   "inchiKey": "KDXKERNSBIXSRK-YFKPBYRVSA-N",
+   "cid": 5962,
+   "title": "L-Lysine",
+   "nameQuery": "L-Lysine",
+   "nameCid": 5962,
+   "nameInchiKey": "KDXKERNSBIXSRK-YFKPBYRVSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-malic-acid": {
+   "inchiKey": "BJEPYKJPYRNKOW-REOHCLBHSA-N",
+   "cid": 222656,
+   "title": "L-Malic Acid",
+   "nameQuery": "L-Malic acid",
+   "nameCid": 222656,
+   "nameInchiKey": "BJEPYKJPYRNKOW-REOHCLBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-methionine": {
+   "inchiKey": "FFEARJCKVFRZRR-BYPYZUCNSA-N",
+   "cid": 6137,
+   "title": "L-Methionine",
+   "nameQuery": "L-Methionine",
+   "nameCid": 6137,
+   "nameInchiKey": "FFEARJCKVFRZRR-BYPYZUCNSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-phenylalanine": {
+   "inchiKey": "COLNVLDHVKWLRT-QMMMGPOBSA-N",
+   "cid": 6140,
+   "title": "L-Phenylalanine",
+   "nameQuery": "L-Phenylalanine",
+   "nameCid": 6140,
+   "nameInchiKey": "COLNVLDHVKWLRT-QMMMGPOBSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-proline": {
+   "inchiKey": "ONIBWKKTOPOVIA-BYPYZUCNSA-N",
+   "cid": 145742,
+   "title": "L-Proline",
+   "nameQuery": "L-Proline",
+   "nameCid": 145742,
+   "nameInchiKey": "ONIBWKKTOPOVIA-BYPYZUCNSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-serine": {
+   "inchiKey": "MTCFGRXMJLQNBG-REOHCLBHSA-N",
+   "cid": 5951,
+   "title": "L-Serine",
+   "nameQuery": "L-Serine",
+   "nameCid": 5951,
+   "nameInchiKey": "MTCFGRXMJLQNBG-REOHCLBHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-tartaric-acid": {
+   "inchiKey": "FEWJPZIEWOKRBE-JCYAYHJZSA-N",
+   "cid": 444305,
+   "title": "L-Tartaric acid",
+   "nameQuery": "L-tartaric acid",
+   "nameCid": 444305,
+   "nameInchiKey": "FEWJPZIEWOKRBE-JCYAYHJZSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-threonine": {
+   "inchiKey": "AYFVYJQAPQTCCC-GBXIJSLDSA-N",
+   "cid": 6288,
+   "title": "L-Threonine",
+   "nameQuery": "L-Threonine",
+   "nameCid": 6288,
+   "nameInchiKey": "AYFVYJQAPQTCCC-GBXIJSLDSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-tryptophan": {
+   "inchiKey": "QIVBCDIJIAJPQS-VIFPVBQESA-N",
+   "cid": 6305,
+   "title": "L-Tryptophan",
+   "nameQuery": "L-Tryptophan",
+   "nameCid": 6305,
+   "nameInchiKey": "QIVBCDIJIAJPQS-VIFPVBQESA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-tyrosine": {
+   "inchiKey": "OUYCCCASQSFEME-QMMMGPOBSA-N",
+   "cid": 6057,
+   "title": "L-Tyrosine",
+   "nameQuery": "L-Tyrosine",
+   "nameCid": 6057,
+   "nameInchiKey": "OUYCCCASQSFEME-QMMMGPOBSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "l-valine": {
+   "inchiKey": "KZSNJWFQEVHDMF-BYPYZUCNSA-N",
+   "cid": 6287,
+   "title": "L-Valine",
+   "nameQuery": "L-Valine",
+   "nameCid": 6287,
+   "nameInchiKey": "KZSNJWFQEVHDMF-BYPYZUCNSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "levothyroxine": {
+   "inchiKey": "XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+   "cid": 5819,
+   "title": "Thyroxine",
+   "nameQuery": "levothyroxine",
+   "nameCid": 5819,
+   "nameInchiKey": "XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "lidocaine": {
+   "inchiKey": "NNJVILVZKWQKPM-UHFFFAOYSA-N",
+   "cid": 3676,
+   "title": "Lidocaine",
+   "nameQuery": "Lidocaine",
+   "nameCid": 3676,
+   "nameInchiKey": "NNJVILVZKWQKPM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "linalool": {
+   "inchiKey": "CDOSHBSSFJOMGT-JTQLQIEISA-N",
+   "cid": 443158,
+   "title": "(-)-Linalool",
+   "nameQuery": "(R)-linalool",
+   "nameCid": 443158,
+   "nameInchiKey": "CDOSHBSSFJOMGT-JTQLQIEISA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "linoleic-acid": {
+   "inchiKey": "OYHQOLUKZRVURQ-HZJYTTRNSA-N",
+   "cid": 5280450,
+   "title": "Linoleic Acid",
+   "nameQuery": "Linoleic acid",
+   "nameCid": 5280450,
+   "nameInchiKey": "OYHQOLUKZRVURQ-HZJYTTRNSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "loratadine": {
+   "inchiKey": "JCCNYMKQOSZNPW-UHFFFAOYSA-N",
+   "cid": 3957,
+   "title": "Loratadine",
+   "nameQuery": "Loratadine",
+   "nameCid": 3957,
+   "nameInchiKey": "JCCNYMKQOSZNPW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "m-xylene": {
+   "inchiKey": "IVSZLXZYQVIEFR-UHFFFAOYSA-N",
+   "cid": 7929,
+   "title": "M-Xylene",
+   "nameQuery": "m-Xylene",
+   "nameCid": 7929,
+   "nameInchiKey": "IVSZLXZYQVIEFR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "maleic-acid": {
+   "inchiKey": "VZCYOOQTPOCHFL-UPHRSURJSA-N",
+   "cid": 444266,
+   "title": "Maleic Acid",
+   "nameQuery": "Maleic acid",
+   "nameCid": 444266,
+   "nameInchiKey": "VZCYOOQTPOCHFL-UPHRSURJSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "maleic-anhydride": {
+   "inchiKey": "FPYJFEHAWHCUMM-UHFFFAOYSA-N",
+   "cid": 7923,
+   "title": "Maleic Anhydride",
+   "nameQuery": "Maleic anhydride",
+   "nameCid": 7923,
+   "nameInchiKey": "FPYJFEHAWHCUMM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "malonic-acid": {
+   "inchiKey": "OFOBLEOULBTSOW-UHFFFAOYSA-N",
+   "cid": 867,
+   "title": "Malonic Acid",
+   "nameQuery": "Malonic acid",
+   "nameCid": 867,
+   "nameInchiKey": "OFOBLEOULBTSOW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "malononitrile": {
+   "inchiKey": "CUONGYYJJVDODC-UHFFFAOYSA-N",
+   "cid": 8010,
+   "title": "Malononitrile",
+   "nameQuery": "Malononitrile",
+   "nameCid": 8010,
+   "nameInchiKey": "CUONGYYJJVDODC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "melatonin": {
+   "inchiKey": "DRLFMBDRBRZALE-UHFFFAOYSA-N",
+   "cid": 896,
+   "title": "Melatonin",
+   "nameQuery": "Melatonin",
+   "nameCid": 896,
+   "nameInchiKey": "DRLFMBDRBRZALE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "menthol": {
+   "inchiKey": "NOOLISFMXDJSKH-KXUCPTDWSA-N",
+   "cid": 16666,
+   "title": "(-)-Menthol",
+   "nameQuery": "(-)-menthol",
+   "nameCid": 16666,
+   "nameInchiKey": "NOOLISFMXDJSKH-KXUCPTDWSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "mesitylene": {
+   "inchiKey": "AUHZEENZYGFFBQ-UHFFFAOYSA-N",
+   "cid": 7947,
+   "title": "Mesitylene",
+   "nameQuery": "Mesitylene",
+   "nameCid": 7947,
+   "nameInchiKey": "AUHZEENZYGFFBQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "metformin": {
+   "inchiKey": "XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+   "cid": 4091,
+   "title": "Metformin",
+   "nameQuery": "Metformin",
+   "nameCid": 4091,
+   "nameInchiKey": "XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methanesulfonic-acid": {
+   "inchiKey": "AFVFQIVMOAPDHO-UHFFFAOYSA-N",
+   "cid": 6395,
+   "title": "Methanesulfonic Acid",
+   "nameQuery": "Methanesulfonic acid",
+   "nameCid": 6395,
+   "nameInchiKey": "AFVFQIVMOAPDHO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methanethiol": {
+   "inchiKey": "LSDPWZHWYPCBBB-UHFFFAOYSA-N",
+   "cid": 878,
+   "title": "Methanethiol",
+   "nameQuery": "Methanethiol",
+   "nameCid": 878,
+   "nameInchiKey": "LSDPWZHWYPCBBB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methanol": {
+   "inchiKey": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+   "cid": 887,
+   "title": "Methanol",
+   "nameQuery": "Methanol",
+   "nameCid": 887,
+   "nameInchiKey": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methenamine": {
+   "inchiKey": "VKYKSIONXSXAKP-UHFFFAOYSA-N",
+   "cid": 4101,
+   "title": "Hexamethylenetetramine",
+   "nameQuery": "Methenamine",
+   "nameCid": 4101,
+   "nameInchiKey": "VKYKSIONXSXAKP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methyl-acetate": {
+   "inchiKey": "KXKVLQRXCPHEJC-UHFFFAOYSA-N",
+   "cid": 6584,
+   "title": "Methyl Acetate",
+   "nameQuery": "Methyl acetate",
+   "nameCid": 6584,
+   "nameInchiKey": "KXKVLQRXCPHEJC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methyl-benzoate": {
+   "inchiKey": "QPJVMBTYPHYUOC-UHFFFAOYSA-N",
+   "cid": 7150,
+   "title": "Methyl Benzoate",
+   "nameQuery": "Methyl benzoate",
+   "nameCid": 7150,
+   "nameInchiKey": "QPJVMBTYPHYUOC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methyl-formate": {
+   "inchiKey": "TZIHFWKZFHZASV-UHFFFAOYSA-N",
+   "cid": 7865,
+   "title": "Methyl formate",
+   "nameQuery": "Methyl formate",
+   "nameCid": 7865,
+   "nameInchiKey": "TZIHFWKZFHZASV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methyl-methacrylate": {
+   "inchiKey": "VVQNEPGJFQJSBK-UHFFFAOYSA-N",
+   "cid": 6658,
+   "title": "Methyl Methacrylate",
+   "nameQuery": "Methyl methacrylate",
+   "nameCid": 6658,
+   "nameInchiKey": "VVQNEPGJFQJSBK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methyl-salicylate": {
+   "inchiKey": "OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+   "cid": 4133,
+   "title": "Methyl Salicylate",
+   "nameQuery": "Methyl salicylate",
+   "nameCid": 4133,
+   "nameInchiKey": "OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methyl-vinyl-ketone": {
+   "inchiKey": "FUSUHKVFWTUUBE-UHFFFAOYSA-N",
+   "cid": 6570,
+   "title": "Methyl vinyl ketone",
+   "nameQuery": "Methyl vinyl ketone",
+   "nameCid": 6570,
+   "nameInchiKey": "FUSUHKVFWTUUBE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methylamine": {
+   "inchiKey": "BAVYZALUXZFZLV-UHFFFAOYSA-N",
+   "cid": 6329,
+   "title": "Methylamine",
+   "nameQuery": "Methylamine",
+   "nameCid": 6329,
+   "nameInchiKey": "BAVYZALUXZFZLV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "methylcyclohexane": {
+   "inchiKey": "UAEPNZWRGJTJPN-UHFFFAOYSA-N",
+   "cid": 7962,
+   "title": "Methylcyclohexane",
+   "nameQuery": "Methylcyclohexane",
+   "nameCid": 7962,
+   "nameInchiKey": "UAEPNZWRGJTJPN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "metronidazole": {
+   "inchiKey": "VAOCPAMSLUNLGC-UHFFFAOYSA-N",
+   "cid": 4173,
+   "title": "Metronidazole",
+   "nameQuery": "Metronidazole",
+   "nameCid": 4173,
+   "nameInchiKey": "VAOCPAMSLUNLGC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "morpholine": {
+   "inchiKey": "YNAVUWVOSKDBBP-UHFFFAOYSA-N",
+   "cid": 8083,
+   "title": "Morpholine",
+   "nameQuery": "Morpholine",
+   "nameCid": 8083,
+   "nameInchiKey": "YNAVUWVOSKDBBP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "mtbe": {
+   "inchiKey": "BZLVMXJERCGZMT-UHFFFAOYSA-N",
+   "cid": 15413,
+   "title": "tert-Butyl methyl ether",
+   "nameQuery": "Methyl tert-butyl ether",
+   "nameCid": 15413,
+   "nameInchiKey": "BZLVMXJERCGZMT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "myrcene": {
+   "inchiKey": "UAHWPYUMFXYFJY-UHFFFAOYSA-N",
+   "cid": 31253,
+   "title": "Myrcene",
+   "nameQuery": "myrcene",
+   "nameCid": 31253,
+   "nameInchiKey": "UAHWPYUMFXYFJY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "n-methylacetamide": {
+   "inchiKey": "OHLUUHNLEMFGTQ-UHFFFAOYSA-N",
+   "cid": 6582,
+   "title": "N-Methylacetamide",
+   "nameQuery": "N-Methylacetamide",
+   "nameCid": 6582,
+   "nameInchiKey": "OHLUUHNLEMFGTQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "n-n-dimethylaniline": {
+   "inchiKey": "JLTDJTHDQAWBAV-UHFFFAOYSA-N",
+   "cid": 949,
+   "title": "N,N-Dimethylaniline",
+   "nameQuery": "N,N-Dimethylaniline",
+   "nameCid": 949,
+   "nameInchiKey": "JLTDJTHDQAWBAV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "naphthalene": {
+   "inchiKey": "UFWIBTONFRDIAS-UHFFFAOYSA-N",
+   "cid": 931,
+   "title": "Naphthalene",
+   "nameQuery": "Naphthalene",
+   "nameCid": 931,
+   "nameInchiKey": "UFWIBTONFRDIAS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "neopentane": {
+   "inchiKey": "CRSOQBOWXPBRES-UHFFFAOYSA-N",
+   "cid": 10041,
+   "title": "Neopentane",
+   "nameQuery": "Neopentane",
+   "nameCid": 10041,
+   "nameInchiKey": "CRSOQBOWXPBRES-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nicotinamide": {
+   "inchiKey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N",
+   "cid": 936,
+   "title": "Nicotinamide",
+   "nameQuery": "Nicotinamide",
+   "nameCid": 936,
+   "nameInchiKey": "DFPAKSUCGFBDDF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nicotinic-acid": {
+   "inchiKey": "PVNIIMVLHYAWGP-UHFFFAOYSA-N",
+   "cid": 938,
+   "title": "Nicotinic Acid",
+   "nameQuery": "nicotinic acid",
+   "nameCid": 938,
+   "nameInchiKey": "PVNIIMVLHYAWGP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nitric-acid": {
+   "inchiKey": "GRYLNZFGIOXLOG-UHFFFAOYSA-N",
+   "cid": 944,
+   "title": "Nitric Acid",
+   "nameQuery": "Nitric acid",
+   "nameCid": 944,
+   "nameInchiKey": "GRYLNZFGIOXLOG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nitrobenzene": {
+   "inchiKey": "LQNUZADURLCDLV-UHFFFAOYSA-N",
+   "cid": 7416,
+   "title": "Nitrobenzene",
+   "nameQuery": "Nitrobenzene",
+   "nameCid": 7416,
+   "nameInchiKey": "LQNUZADURLCDLV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nitrogen": {
+   "inchiKey": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+   "cid": 947,
+   "title": "Nitrogen",
+   "nameQuery": "Nitrogen",
+   "nameCid": 947,
+   "nameInchiKey": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nitromethane": {
+   "inchiKey": "LYGJENNIWJXYER-UHFFFAOYSA-N",
+   "cid": 6375,
+   "title": "Nitromethane",
+   "nameQuery": "Nitromethane",
+   "nameCid": 6375,
+   "nameInchiKey": "LYGJENNIWJXYER-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nitrous-oxide": {
+   "inchiKey": "GQPLMRYTRLFLPF-UHFFFAOYSA-N",
+   "cid": 948,
+   "title": "Nitrous Oxide",
+   "nameQuery": "Nitrous oxide",
+   "nameCid": 948,
+   "nameInchiKey": "GQPLMRYTRLFLPF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "nmp": {
+   "inchiKey": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+   "cid": 13387,
+   "title": "N-methyl-2-pyrrolidone",
+   "nameQuery": "N-Methyl-2-pyrrolidone",
+   "nameCid": 13387,
+   "nameInchiKey": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "noradrenaline": {
+   "inchiKey": "SFLSHLFXELFNJZ-QMMMGPOBSA-N",
+   "cid": 439260,
+   "title": "Norepinephrine",
+   "nameQuery": "norepinephrine",
+   "nameCid": 439260,
+   "nameInchiKey": "SFLSHLFXELFNJZ-QMMMGPOBSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "norbornadiene": {
+   "inchiKey": "SJYNFBVQFBRSIB-UHFFFAOYSA-N",
+   "cid": 8473,
+   "title": "Norbornadiene",
+   "nameQuery": "Norbornadiene",
+   "nameCid": 8473,
+   "nameInchiKey": "SJYNFBVQFBRSIB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "norbornane": {
+   "inchiKey": "UMRZSTCPUPJPOJ-UHFFFAOYSA-N",
+   "cid": 9233,
+   "title": "Bicyclo(2.2.1)heptane",
+   "nameQuery": "Norbornane",
+   "nameCid": 9233,
+   "nameInchiKey": "UMRZSTCPUPJPOJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "norbornene": {
+   "inchiKey": "JFNLZVQOOSMTJK-KNVOCYPGSA-N",
+   "cid": 638051,
+   "title": "Norbornene",
+   "nameQuery": "Norbornene",
+   "nameCid": 638051,
+   "nameInchiKey": "JFNLZVQOOSMTJK-KNVOCYPGSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "o-xylene": {
+   "inchiKey": "CTQNGGLPUBDAKN-UHFFFAOYSA-N",
+   "cid": 7237,
+   "title": "O-Xylene",
+   "nameQuery": "o-Xylene",
+   "nameCid": 7237,
+   "nameInchiKey": "CTQNGGLPUBDAKN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "octane": {
+   "inchiKey": "TVMXDCGIABBOFY-UHFFFAOYSA-N",
+   "cid": 356,
+   "title": "Octane",
+   "nameQuery": "Octane",
+   "nameCid": 356,
+   "nameInchiKey": "TVMXDCGIABBOFY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "oleic-acid": {
+   "inchiKey": "ZQPPMHVWECSIRJ-KTKRTIGZSA-N",
+   "cid": 445639,
+   "title": "Oleic Acid",
+   "nameQuery": "Oleic acid",
+   "nameCid": 445639,
+   "nameInchiKey": "ZQPPMHVWECSIRJ-KTKRTIGZSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "oseltamivir": {
+   "inchiKey": "VSZGPKBBMSAYNT-RRFJBIMHSA-N",
+   "cid": 65028,
+   "title": "Oseltamivir",
+   "nameQuery": "Oseltamivir",
+   "nameCid": 65028,
+   "nameInchiKey": "VSZGPKBBMSAYNT-RRFJBIMHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "oxalic-acid": {
+   "inchiKey": "MUBZPKHOEPUJKR-UHFFFAOYSA-N",
+   "cid": 971,
+   "title": "Oxalic Acid",
+   "nameQuery": "Oxalic acid",
+   "nameCid": 971,
+   "nameInchiKey": "MUBZPKHOEPUJKR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "oxazole": {
+   "inchiKey": "ZCQWOFVYLHDMMC-UHFFFAOYSA-N",
+   "cid": 9255,
+   "title": "Oxazole",
+   "nameQuery": "Oxazole",
+   "nameCid": 9255,
+   "nameInchiKey": "ZCQWOFVYLHDMMC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "ozone": {
+   "inchiKey": "CBENFWSGALASAD-UHFFFAOYSA-N",
+   "cid": 24823,
+   "title": "Ozone",
+   "nameQuery": "Ozone",
+   "nameCid": 24823,
+   "nameInchiKey": "CBENFWSGALASAD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "p-benzoquinone": {
+   "inchiKey": "AZQWKYJCGOJGHM-UHFFFAOYSA-N",
+   "cid": 4650,
+   "title": "Quinone",
+   "nameQuery": "1,4-Benzoquinone",
+   "nameCid": 4650,
+   "nameInchiKey": "AZQWKYJCGOJGHM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "p-cresol": {
+   "inchiKey": "IWDCLRJOBJJRNH-UHFFFAOYSA-N",
+   "cid": 2879,
+   "title": "P-Cresol",
+   "nameQuery": "p-Cresol",
+   "nameCid": 2879,
+   "nameInchiKey": "IWDCLRJOBJJRNH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "p-dichlorobenzene": {
+   "inchiKey": "OCJBOOLMMGQPQU-UHFFFAOYSA-N",
+   "cid": 4685,
+   "title": "1,4-Dichlorobenzene",
+   "nameQuery": "1,4-Dichlorobenzene",
+   "nameCid": 4685,
+   "nameInchiKey": "OCJBOOLMMGQPQU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "p-toluenesulfonic-acid": {
+   "inchiKey": "JOXIMZWYDAKGHI-UHFFFAOYSA-N",
+   "cid": 6101,
+   "title": "p-Toluenesulfonic acid",
+   "nameQuery": "p-Toluenesulfonic acid",
+   "nameCid": 6101,
+   "nameInchiKey": "JOXIMZWYDAKGHI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "p-xylene": {
+   "inchiKey": "URLKBWYHVLBVBO-UHFFFAOYSA-N",
+   "cid": 7809,
+   "title": "P-Xylene",
+   "nameQuery": "p-Xylene",
+   "nameCid": 7809,
+   "nameInchiKey": "URLKBWYHVLBVBO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "palmitic-acid": {
+   "inchiKey": "IPCSVZSSVZVIGE-UHFFFAOYSA-N",
+   "cid": 985,
+   "title": "Palmitic Acid",
+   "nameQuery": "Palmitic acid",
+   "nameCid": 985,
+   "nameInchiKey": "IPCSVZSSVZVIGE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pantothenic-acid": {
+   "inchiKey": "GHOKWGTUZJEAQD-ZETCQYMHSA-N",
+   "cid": 6613,
+   "title": "Pantothenic Acid",
+   "nameQuery": "pantothenic acid",
+   "nameCid": 6613,
+   "nameInchiKey": "GHOKWGTUZJEAQD-ZETCQYMHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "paracetamol": {
+   "inchiKey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+   "cid": 1983,
+   "title": "Acetaminophen",
+   "nameQuery": "acetaminophen",
+   "nameCid": 1983,
+   "nameInchiKey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "penicillin-g": {
+   "inchiKey": "JGSARLDLIJGVTE-MBNYWOFBSA-N",
+   "cid": 5904,
+   "title": "Penicillin G",
+   "nameQuery": "Penicillin G",
+   "nameCid": 5904,
+   "nameInchiKey": "JGSARLDLIJGVTE-MBNYWOFBSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pentaerythritol": {
+   "inchiKey": "WXZMFSXDPGVJKK-UHFFFAOYSA-N",
+   "cid": 8285,
+   "title": "Pentaerythritol",
+   "nameQuery": "Pentaerythritol",
+   "nameCid": 8285,
+   "nameInchiKey": "WXZMFSXDPGVJKK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pentane": {
+   "inchiKey": "OFBQJSOFQDEBGM-UHFFFAOYSA-N",
+   "cid": 8003,
+   "title": "Pentane",
+   "nameQuery": "Pentane",
+   "nameCid": 8003,
+   "nameInchiKey": "OFBQJSOFQDEBGM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "perylene": {
+   "inchiKey": "CSHWQDPOILHKBI-UHFFFAOYSA-N",
+   "cid": 9142,
+   "title": "Perylene",
+   "nameQuery": "Perylene",
+   "nameCid": 9142,
+   "nameInchiKey": "CSHWQDPOILHKBI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phenanthrene": {
+   "inchiKey": "YNPNZTXNASCQKK-UHFFFAOYSA-N",
+   "cid": 995,
+   "title": "Phenanthrene",
+   "nameQuery": "Phenanthrene",
+   "nameCid": 995,
+   "nameInchiKey": "YNPNZTXNASCQKK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phenanthroline": {
+   "inchiKey": "DGEZNRSVGBDHLK-UHFFFAOYSA-N",
+   "cid": 1318,
+   "title": "1,10-Phenanthroline",
+   "nameQuery": "1,10-Phenanthroline",
+   "nameCid": 1318,
+   "nameInchiKey": "DGEZNRSVGBDHLK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phenol": {
+   "inchiKey": "ISWSIDIOOBJBQZ-UHFFFAOYSA-N",
+   "cid": 996,
+   "title": "Phenol",
+   "nameQuery": "Phenol",
+   "nameCid": 996,
+   "nameInchiKey": "ISWSIDIOOBJBQZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phenylacetylene": {
+   "inchiKey": "UEXCJVNBTNXOEH-UHFFFAOYSA-N",
+   "cid": 10821,
+   "title": "Phenylacetylene",
+   "nameQuery": "Phenylacetylene",
+   "nameCid": 10821,
+   "nameInchiKey": "UEXCJVNBTNXOEH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phosphine": {
+   "inchiKey": "XYFCBTPGUUZFHI-UHFFFAOYSA-N",
+   "cid": 24404,
+   "title": "Phosphine",
+   "nameQuery": "Phosphine",
+   "nameCid": 24404,
+   "nameInchiKey": "XYFCBTPGUUZFHI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phosphoric-acid": {
+   "inchiKey": "NBIIXXVUZAFLBC-UHFFFAOYSA-N",
+   "cid": 1004,
+   "title": "Phosphoric Acid",
+   "nameQuery": "Phosphoric acid",
+   "nameCid": 1004,
+   "nameInchiKey": "NBIIXXVUZAFLBC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phosphorus-trichloride": {
+   "inchiKey": "FAIAAWCVCHQXDN-UHFFFAOYSA-N",
+   "cid": 24387,
+   "title": "Phosphorus trichloride",
+   "nameQuery": "Phosphorus trichloride",
+   "nameCid": 24387,
+   "nameInchiKey": "FAIAAWCVCHQXDN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phosphoryl-chloride": {
+   "inchiKey": "XHXFXVLFKHQFAL-UHFFFAOYSA-N",
+   "cid": 24813,
+   "title": "Phosphorus oxychloride",
+   "nameQuery": "Phosphoryl chloride",
+   "nameCid": 24813,
+   "nameInchiKey": "XHXFXVLFKHQFAL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phthalic-acid": {
+   "inchiKey": "XNGIFLGASWRNHJ-UHFFFAOYSA-N",
+   "cid": 1017,
+   "title": "Phthalic Acid",
+   "nameQuery": "Phthalic acid",
+   "nameCid": 1017,
+   "nameInchiKey": "XNGIFLGASWRNHJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "phthalic-anhydride": {
+   "inchiKey": "LGRFSURHDFAFJT-UHFFFAOYSA-N",
+   "cid": 6811,
+   "title": "Phthalic Anhydride",
+   "nameQuery": "Phthalic anhydride",
+   "nameCid": 6811,
+   "nameInchiKey": "LGRFSURHDFAFJT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "piperazine": {
+   "inchiKey": "GLUUGHFHXGJENI-UHFFFAOYSA-N",
+   "cid": 4837,
+   "title": "Piperazine",
+   "nameQuery": "Piperazine",
+   "nameCid": 4837,
+   "nameInchiKey": "GLUUGHFHXGJENI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "piperidine": {
+   "inchiKey": "NQRYJNQNLNOLGT-UHFFFAOYSA-N",
+   "cid": 8082,
+   "title": "Piperidine",
+   "nameQuery": "Piperidine",
+   "nameCid": 8082,
+   "nameInchiKey": "NQRYJNQNLNOLGT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "piperine": {
+   "inchiKey": "MXXWOMGUGJBKIW-YPCIICBESA-N",
+   "cid": 638024,
+   "title": "Piperine",
+   "nameQuery": "Piperine",
+   "nameCid": 638024,
+   "nameInchiKey": "MXXWOMGUGJBKIW-YPCIICBESA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "procaine": {
+   "inchiKey": "MFDFERRIHVXMIY-UHFFFAOYSA-N",
+   "cid": 4914,
+   "title": "Procaine",
+   "nameQuery": "Procaine",
+   "nameCid": 4914,
+   "nameInchiKey": "MFDFERRIHVXMIY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "progesterone": {
+   "inchiKey": "RJKFOVLPORLFTN-LEKSSAKUSA-N",
+   "cid": 5994,
+   "title": "Progesterone",
+   "nameQuery": "Progesterone",
+   "nameCid": 5994,
+   "nameInchiKey": "RJKFOVLPORLFTN-LEKSSAKUSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "propanal": {
+   "inchiKey": "NBBJYMSMWIIQGU-UHFFFAOYSA-N",
+   "cid": 527,
+   "title": "Propanal",
+   "nameQuery": "Propanal",
+   "nameCid": 527,
+   "nameInchiKey": "NBBJYMSMWIIQGU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "propane": {
+   "inchiKey": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+   "cid": 6334,
+   "title": "Propane",
+   "nameQuery": "Propane",
+   "nameCid": 6334,
+   "nameInchiKey": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "propene": {
+   "inchiKey": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+   "cid": 8252,
+   "title": "Propylene",
+   "nameQuery": "Propene",
+   "nameCid": 8252,
+   "nameInchiKey": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "propionic-acid": {
+   "inchiKey": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+   "cid": 1032,
+   "title": "Propionic Acid",
+   "nameQuery": "Propionic acid",
+   "nameCid": 1032,
+   "nameInchiKey": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "propyne": {
+   "inchiKey": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+   "cid": 6335,
+   "title": "Propyne",
+   "nameQuery": "Propyne",
+   "nameCid": 6335,
+   "nameInchiKey": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "purine": {
+   "inchiKey": "KDCGOANMDULRCW-UHFFFAOYSA-N",
+   "cid": 1044,
+   "title": "Purine",
+   "nameQuery": "purine",
+   "nameCid": 1044,
+   "nameInchiKey": "KDCGOANMDULRCW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyrazine": {
+   "inchiKey": "KYQCOXFCLRTKLS-UHFFFAOYSA-N",
+   "cid": 9261,
+   "title": "Pyrazine",
+   "nameQuery": "Pyrazine",
+   "nameCid": 9261,
+   "nameInchiKey": "KYQCOXFCLRTKLS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyrazole": {
+   "inchiKey": "WTKZEGDFNFYCGP-UHFFFAOYSA-N",
+   "cid": 1048,
+   "title": "Pyrazole",
+   "nameQuery": "Pyrazole",
+   "nameCid": 1048,
+   "nameInchiKey": "WTKZEGDFNFYCGP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyrene": {
+   "inchiKey": "BBEAQIROQSPTKN-UHFFFAOYSA-N",
+   "cid": 31423,
+   "title": "Pyrene",
+   "nameQuery": "Pyrene",
+   "nameCid": 31423,
+   "nameInchiKey": "BBEAQIROQSPTKN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyridazine": {
+   "inchiKey": "PBMFSQRYOILNGV-UHFFFAOYSA-N",
+   "cid": 9259,
+   "title": "Pyridazine",
+   "nameQuery": "Pyridazine",
+   "nameCid": 9259,
+   "nameInchiKey": "PBMFSQRYOILNGV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyridine": {
+   "inchiKey": "JUJWROOIHBZHMG-UHFFFAOYSA-N",
+   "cid": 1049,
+   "title": "Pyridine",
+   "nameQuery": "Pyridine",
+   "nameCid": 1049,
+   "nameInchiKey": "JUJWROOIHBZHMG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyridoxine": {
+   "inchiKey": "LXNHXLLTXMVWPM-UHFFFAOYSA-N",
+   "cid": 1054,
+   "title": "Pyridoxine",
+   "nameQuery": "pyridoxine",
+   "nameCid": 1054,
+   "nameInchiKey": "LXNHXLLTXMVWPM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyrimidine": {
+   "inchiKey": "CZPWVGJYEJSRLH-UHFFFAOYSA-N",
+   "cid": 9260,
+   "title": "Pyrimidine",
+   "nameQuery": "Pyrimidine",
+   "nameCid": 9260,
+   "nameInchiKey": "CZPWVGJYEJSRLH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyrrole": {
+   "inchiKey": "KAESVJOAVNADME-UHFFFAOYSA-N",
+   "cid": 8027,
+   "title": "Pyrrole",
+   "nameQuery": "Pyrrole",
+   "nameCid": 8027,
+   "nameInchiKey": "KAESVJOAVNADME-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyrrolidine": {
+   "inchiKey": "RWRDLPDLKQPQOW-UHFFFAOYSA-N",
+   "cid": 31268,
+   "title": "Pyrrolidine",
+   "nameQuery": "Pyrrolidine",
+   "nameCid": 31268,
+   "nameInchiKey": "RWRDLPDLKQPQOW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "pyruvic-acid": {
+   "inchiKey": "LCTONWCANYUPML-UHFFFAOYSA-N",
+   "cid": 1060,
+   "title": "Pyruvic Acid",
+   "nameQuery": "Pyruvic acid",
+   "nameCid": 1060,
+   "nameInchiKey": "LCTONWCANYUPML-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "quercetin": {
+   "inchiKey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+   "cid": 5280343,
+   "title": "Quercetin",
+   "nameQuery": "Quercetin",
+   "nameCid": 5280343,
+   "nameInchiKey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "quinine": {
+   "inchiKey": "LOUPRKONTZGTKE-WZBLMQSHSA-N",
+   "cid": 3034034,
+   "title": "Quinine",
+   "nameQuery": "Quinine",
+   "nameCid": 3034034,
+   "nameInchiKey": "LOUPRKONTZGTKE-WZBLMQSHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "quinoline": {
+   "inchiKey": "SMWDFEZZVXVKRB-UHFFFAOYSA-N",
+   "cid": 7047,
+   "title": "Quinoline",
+   "nameQuery": "Quinoline",
+   "nameCid": 7047,
+   "nameInchiKey": "SMWDFEZZVXVKRB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "r-carvone": {
+   "inchiKey": "ULDHMXUKGWMISQ-SECBINFHSA-N",
+   "cid": 439570,
+   "title": "Carvone, (-)-",
+   "nameQuery": "(R)-carvone",
+   "nameCid": 439570,
+   "nameInchiKey": "ULDHMXUKGWMISQ-SECBINFHSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "r-limonene": {
+   "inchiKey": "XMGQYMWWDOXHJM-JTQLQIEISA-N",
+   "cid": 440917,
+   "title": "(+)-Limonene",
+   "nameQuery": "D-limonene",
+   "nameCid": 440917,
+   "nameInchiKey": "XMGQYMWWDOXHJM-JTQLQIEISA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "r-salbutamol": {
+   "inchiKey": "NDAUXUAQIAJITI-LBPRGKRZSA-N",
+   "cid": 123600,
+   "title": "(-)-Salbutamol",
+   "nameQuery": "levalbuterol",
+   "nameCid": 123600,
+   "nameInchiKey": "NDAUXUAQIAJITI-LBPRGKRZSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "resorcinol": {
+   "inchiKey": "GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+   "cid": 5054,
+   "title": "Resorcinol",
+   "nameQuery": "Resorcinol",
+   "nameCid": 5054,
+   "nameInchiKey": "GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "resveratrol": {
+   "inchiKey": "LUKBXSAWLPMMSZ-OWOJBTEDSA-N",
+   "cid": 445154,
+   "title": "Resveratrol",
+   "nameQuery": "trans-resveratrol",
+   "nameCid": 445154,
+   "nameInchiKey": "LUKBXSAWLPMMSZ-OWOJBTEDSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "retinol": {
+   "inchiKey": "FPIPGXGPPPQFEQ-OVSJKPMPSA-N",
+   "cid": 445354,
+   "title": "Retinol",
+   "nameQuery": "retinol",
+   "nameCid": 445354,
+   "nameInchiKey": "FPIPGXGPPPQFEQ-OVSJKPMPSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "riboflavin": {
+   "inchiKey": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+   "cid": 493570,
+   "title": "Riboflavin",
+   "nameQuery": "riboflavin",
+   "nameCid": 493570,
+   "nameInchiKey": "AUNGANRZJHBGPY-SCRDCRAPSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "s-carvone": {
+   "inchiKey": "ULDHMXUKGWMISQ-VIFPVBQESA-N",
+   "cid": 16724,
+   "title": "Carvone, (+)-",
+   "nameQuery": "(S)-carvone",
+   "nameCid": 16724,
+   "nameInchiKey": "ULDHMXUKGWMISQ-VIFPVBQESA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "s-ibuprofen": {
+   "inchiKey": "HEFNNWSXXWATRW-JTQLQIEISA-N",
+   "cid": 39912,
+   "title": "Dexibuprofen",
+   "nameQuery": "dexibuprofen",
+   "nameCid": 39912,
+   "nameInchiKey": "HEFNNWSXXWATRW-JTQLQIEISA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "s-naproxen": {
+   "inchiKey": "CMWTZPSULFXXJA-VIFPVBQESA-N",
+   "cid": 156391,
+   "title": "Naproxen",
+   "nameQuery": "naproxen",
+   "nameCid": 156391,
+   "nameInchiKey": "CMWTZPSULFXXJA-VIFPVBQESA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "s-nicotine": {
+   "inchiKey": "SNICXCGAKADSCV-JTQLQIEISA-N",
+   "cid": 89594,
+   "title": "Nicotine",
+   "nameQuery": "nicotine",
+   "nameCid": 89594,
+   "nameInchiKey": "SNICXCGAKADSCV-JTQLQIEISA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "s-propranolol": {
+   "inchiKey": "AQHHHDLHHXJYJD-AWEZNQCLSA-N",
+   "cid": 91536,
+   "title": "Levopropranolol",
+   "nameQuery": "(S)-propranolol",
+   "nameCid": 91536,
+   "nameInchiKey": "AQHHHDLHHXJYJD-AWEZNQCLSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "s-triazine": {
+   "inchiKey": "JIHQDMXYYFUGFV-UHFFFAOYSA-N",
+   "cid": 9262,
+   "title": "1,3,5-Triazine",
+   "nameQuery": "1,3,5-Triazine",
+   "nameCid": 9262,
+   "nameInchiKey": "JIHQDMXYYFUGFV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "salicylic-acid": {
+   "inchiKey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+   "cid": 338,
+   "title": "Salicylic Acid",
+   "nameQuery": "Salicylic acid",
+   "nameCid": 338,
+   "nameInchiKey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "serotonin": {
+   "inchiKey": "QZAYGJVTTNCVMB-UHFFFAOYSA-N",
+   "cid": 5202,
+   "title": "Serotonin",
+   "nameQuery": "Serotonin",
+   "nameCid": 5202,
+   "nameInchiKey": "QZAYGJVTTNCVMB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sertraline": {
+   "inchiKey": "VGKDLMBJGBXTGI-SJCJKPOMSA-N",
+   "cid": 68617,
+   "title": "Sertraline",
+   "nameQuery": "Sertraline",
+   "nameCid": 68617,
+   "nameInchiKey": "VGKDLMBJGBXTGI-SJCJKPOMSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sevoflurane": {
+   "inchiKey": "DFEYYRMXOJXZRJ-UHFFFAOYSA-N",
+   "cid": 5206,
+   "title": "Sevoflurane",
+   "nameQuery": "Sevoflurane",
+   "nameCid": 5206,
+   "nameInchiKey": "DFEYYRMXOJXZRJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sildenafil": {
+   "inchiKey": "BNRNXUUZRGQAQC-UHFFFAOYSA-N",
+   "cid": 5212,
+   "title": null,
+   "nameQuery": "Sildenafil",
+   "nameCid": 135398744,
+   "nameInchiKey": "BNRNXUUZRGQAQC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "squalene": {
+   "inchiKey": "YYGNTYWPHWGJRM-AAJYLUCBSA-N",
+   "cid": 638072,
+   "title": "Squalene",
+   "nameQuery": "Squalene",
+   "nameCid": 638072,
+   "nameInchiKey": "YYGNTYWPHWGJRM-AAJYLUCBSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "stearic-acid": {
+   "inchiKey": "QIQXTHQIDYTFRH-UHFFFAOYSA-N",
+   "cid": 5281,
+   "title": "Stearic Acid",
+   "nameQuery": "Stearic acid",
+   "nameCid": 5281,
+   "nameInchiKey": "QIQXTHQIDYTFRH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "styrene": {
+   "inchiKey": "PPBRXRYQALVLMV-UHFFFAOYSA-N",
+   "cid": 7501,
+   "title": "Styrene",
+   "nameQuery": "Styrene",
+   "nameCid": 7501,
+   "nameInchiKey": "PPBRXRYQALVLMV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "succinic-acid": {
+   "inchiKey": "KDYFGRWQOYBRFD-UHFFFAOYSA-N",
+   "cid": 1110,
+   "title": "Succinic Acid",
+   "nameQuery": "Succinic acid",
+   "nameCid": 1110,
+   "nameInchiKey": "KDYFGRWQOYBRFD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sucrose": {
+   "inchiKey": "CZMRCDWAGMRECN-UGDNZRGBSA-N",
+   "cid": 5988,
+   "title": "Sucrose",
+   "nameQuery": "Sucrose",
+   "nameCid": 5988,
+   "nameInchiKey": "CZMRCDWAGMRECN-UGDNZRGBSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sulfamethoxazole": {
+   "inchiKey": "JLKIGFTWXXRPMT-UHFFFAOYSA-N",
+   "cid": 5329,
+   "title": "Sulfamethoxazole",
+   "nameQuery": "Sulfamethoxazole",
+   "nameCid": 5329,
+   "nameInchiKey": "JLKIGFTWXXRPMT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sulfanilamide": {
+   "inchiKey": "FDDDEECHVMSUSB-UHFFFAOYSA-N",
+   "cid": 5333,
+   "title": "Sulfanilamide",
+   "nameQuery": "Sulfanilamide",
+   "nameCid": 5333,
+   "nameInchiKey": "FDDDEECHVMSUSB-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sulfolane": {
+   "inchiKey": "HXJUTPCZVOIRIF-UHFFFAOYSA-N",
+   "cid": 31347,
+   "title": "Sulfolane",
+   "nameQuery": "Sulfolane",
+   "nameCid": 31347,
+   "nameInchiKey": "HXJUTPCZVOIRIF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sulfur-dioxide": {
+   "inchiKey": "RAHZWNYVWXNFOC-UHFFFAOYSA-N",
+   "cid": 1119,
+   "title": "Sulfur Dioxide",
+   "nameQuery": "Sulfur dioxide",
+   "nameCid": 1119,
+   "nameInchiKey": "RAHZWNYVWXNFOC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sulfur-trioxide": {
+   "inchiKey": "AKEJUJNQAAGONA-UHFFFAOYSA-N",
+   "cid": 24682,
+   "title": "Sulfur trioxide",
+   "nameQuery": "Sulfur trioxide",
+   "nameCid": 24682,
+   "nameInchiKey": "AKEJUJNQAAGONA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "sulfuric-acid": {
+   "inchiKey": "QAOWNCQODCNURD-UHFFFAOYSA-N",
+   "cid": 1118,
+   "title": "Sulfuric Acid",
+   "nameQuery": "Sulfuric acid",
+   "nameCid": 1118,
+   "nameInchiKey": "QAOWNCQODCNURD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "terephthalic-acid": {
+   "inchiKey": "KKEYFWRCBNTPAC-UHFFFAOYSA-N",
+   "cid": 7489,
+   "title": "Terephthalic Acid",
+   "nameQuery": "Terephthalic acid",
+   "nameCid": 7489,
+   "nameInchiKey": "KKEYFWRCBNTPAC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tert-butanol": {
+   "inchiKey": "DKGAVHZHDRPRBM-UHFFFAOYSA-N",
+   "cid": 6386,
+   "title": "tert-Butanol",
+   "nameQuery": "tert-Butanol",
+   "nameCid": 6386,
+   "nameInchiKey": "DKGAVHZHDRPRBM-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "testosterone": {
+   "inchiKey": "MUMGGOZAMZWBJJ-DYKIIFRCSA-N",
+   "cid": 6013,
+   "title": "Testosterone",
+   "nameQuery": "Testosterone",
+   "nameCid": 6013,
+   "nameInchiKey": "MUMGGOZAMZWBJJ-DYKIIFRCSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetracene": {
+   "inchiKey": "IFLREYGFSNHWGE-UHFFFAOYSA-N",
+   "cid": 7080,
+   "title": "Naphthacene",
+   "nameQuery": "Tetracene",
+   "nameCid": 7080,
+   "nameInchiKey": "IFLREYGFSNHWGE-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetrachloroethylene": {
+   "inchiKey": "CYTYCFOTNPOANT-UHFFFAOYSA-N",
+   "cid": 31373,
+   "title": "Tetrachloroethylene",
+   "nameQuery": "Tetrachloroethylene",
+   "nameCid": 31373,
+   "nameInchiKey": "CYTYCFOTNPOANT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetracyanoethylene": {
+   "inchiKey": "NLDYACGHTUPAQU-UHFFFAOYSA-N",
+   "cid": 12635,
+   "title": "Tetracyanoethylene",
+   "nameQuery": "Tetracyanoethylene",
+   "nameCid": 12635,
+   "nameInchiKey": "NLDYACGHTUPAQU-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetrafluoroethylene": {
+   "inchiKey": "BFKJFAAPBSQJPD-UHFFFAOYSA-N",
+   "cid": 8301,
+   "title": "Tetrafluoroethylene",
+   "nameQuery": "Tetrafluoroethylene",
+   "nameCid": 8301,
+   "nameInchiKey": "BFKJFAAPBSQJPD-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetrafluoromethane": {
+   "inchiKey": "TXEYQDLBPFQVAA-UHFFFAOYSA-N",
+   "cid": 6393,
+   "title": "Carbon tetrafluoride",
+   "nameQuery": "Tetrafluoromethane",
+   "nameCid": 6393,
+   "nameInchiKey": "TXEYQDLBPFQVAA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetrahydropyran": {
+   "inchiKey": "DHXVGJBLRPWPCS-UHFFFAOYSA-N",
+   "cid": 8894,
+   "title": "Tetrahydropyran",
+   "nameQuery": "Tetrahydropyran",
+   "nameCid": 8894,
+   "nameInchiKey": "DHXVGJBLRPWPCS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetrahydrothiophene": {
+   "inchiKey": "RAOIDOHSFRTOEL-UHFFFAOYSA-N",
+   "cid": 1127,
+   "title": "Tetrahydrothiophene",
+   "nameQuery": "Tetrahydrothiophene",
+   "nameCid": 1127,
+   "nameInchiKey": "RAOIDOHSFRTOEL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "tetralin": {
+   "inchiKey": "CXWXQJXEFPUFDZ-UHFFFAOYSA-N",
+   "cid": 8404,
+   "title": "Tetralin",
+   "nameQuery": "Tetralin",
+   "nameCid": 8404,
+   "nameInchiKey": "CXWXQJXEFPUFDZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "theobromine": {
+   "inchiKey": "YAPQBXQYLJRXSA-UHFFFAOYSA-N",
+   "cid": 5429,
+   "title": "Theobromine",
+   "nameQuery": "Theobromine",
+   "nameCid": 5429,
+   "nameInchiKey": "YAPQBXQYLJRXSA-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "theophylline": {
+   "inchiKey": "ZFXYFBGIUFBOJW-UHFFFAOYSA-N",
+   "cid": 2153,
+   "title": "Theophylline",
+   "nameQuery": "Theophylline",
+   "nameCid": 2153,
+   "nameInchiKey": "ZFXYFBGIUFBOJW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thf": {
+   "inchiKey": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+   "cid": 8028,
+   "title": "Tetrahydrofuran",
+   "nameQuery": "Tetrahydrofuran",
+   "nameCid": 8028,
+   "nameInchiKey": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thiazole": {
+   "inchiKey": "FZWLAAWBMGSTSO-UHFFFAOYSA-N",
+   "cid": 9256,
+   "title": "Thiazole",
+   "nameQuery": "Thiazole",
+   "nameCid": 9256,
+   "nameInchiKey": "FZWLAAWBMGSTSO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thionyl-chloride": {
+   "inchiKey": "FYSNRJHAOHDILO-UHFFFAOYSA-N",
+   "cid": 24386,
+   "title": "Thionyl Chloride",
+   "nameQuery": "Thionyl chloride",
+   "nameCid": 24386,
+   "nameInchiKey": "FYSNRJHAOHDILO-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thiophene": {
+   "inchiKey": "YTPLMLYBLZKORZ-UHFFFAOYSA-N",
+   "cid": 8030,
+   "title": "Thiophene",
+   "nameQuery": "Thiophene",
+   "nameCid": 8030,
+   "nameInchiKey": "YTPLMLYBLZKORZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thiophenol": {
+   "inchiKey": "RMVRSNDYEFQCLF-UHFFFAOYSA-N",
+   "cid": 7969,
+   "title": "Thiophenol",
+   "nameQuery": "Thiophenol",
+   "nameCid": 7969,
+   "nameInchiKey": "RMVRSNDYEFQCLF-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thiourea": {
+   "inchiKey": "UMGDCJDMYOKAJW-UHFFFAOYSA-N",
+   "cid": 6118,
+   "title": null,
+   "nameQuery": "Thiourea",
+   "nameCid": 2723790,
+   "nameInchiKey": "UMGDCJDMYOKAJW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thymidine": {
+   "inchiKey": "IQFYYKKMVGJFEH-XLPZGREQSA-N",
+   "cid": 5789,
+   "title": "Thymidine",
+   "nameQuery": "Thymidine",
+   "nameCid": 5789,
+   "nameInchiKey": "IQFYYKKMVGJFEH-XLPZGREQSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thymine": {
+   "inchiKey": "RWQNBRDOKXIBIV-UHFFFAOYSA-N",
+   "cid": 1135,
+   "title": "Thymine",
+   "nameQuery": "Thymine",
+   "nameCid": 1135,
+   "nameInchiKey": "RWQNBRDOKXIBIV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "thymol": {
+   "inchiKey": "MGSRCZKZVOBKFT-UHFFFAOYSA-N",
+   "cid": 6989,
+   "title": "Thymol",
+   "nameQuery": "Thymol",
+   "nameCid": 6989,
+   "nameInchiKey": "MGSRCZKZVOBKFT-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "toluene": {
+   "inchiKey": "YXFVVABEGXRONW-UHFFFAOYSA-N",
+   "cid": 1140,
+   "title": "Toluene",
+   "nameQuery": "Toluene",
+   "nameCid": 1140,
+   "nameInchiKey": "YXFVVABEGXRONW-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "trans-decalin": {
+   "inchiKey": "NNBZCPXTIHJBJL-MGCOHNPYSA-N",
+   "cid": null,
+   "title": null,
+   "nameQuery": "trans-Decalin",
+   "nameCid": 7044,
+   "nameInchiKey": "NNBZCPXTIHJBJL-UHFFFAOYSA-N",
+   "status": "stereo-parent-match",
+   "accepted": true
+  },
+  "trichloroethylene": {
+   "inchiKey": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+   "cid": 6575,
+   "title": "Trichloroethylene",
+   "nameQuery": "Trichloroethylene",
+   "nameCid": 6575,
+   "nameInchiKey": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "triethylamine": {
+   "inchiKey": "ZMANZCXQSJIPKH-UHFFFAOYSA-N",
+   "cid": 8471,
+   "title": "Triethylamine",
+   "nameQuery": "Triethylamine",
+   "nameCid": 8471,
+   "nameInchiKey": "ZMANZCXQSJIPKH-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "trifluoroacetic-acid": {
+   "inchiKey": "DTQVDTLACAAQTR-UHFFFAOYSA-N",
+   "cid": 6422,
+   "title": "Trifluoroacetic acid",
+   "nameQuery": "Trifluoroacetic acid",
+   "nameCid": 6422,
+   "nameInchiKey": "DTQVDTLACAAQTR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "trifluoroethanol": {
+   "inchiKey": "RHQDFWAXVIIEBN-UHFFFAOYSA-N",
+   "cid": 6409,
+   "title": "2,2,2-Trifluoroethanol",
+   "nameQuery": "2,2,2-Trifluoroethanol",
+   "nameCid": 6409,
+   "nameInchiKey": "RHQDFWAXVIIEBN-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "trimethyl-phosphate": {
+   "inchiKey": "WVLBCYQITXONBZ-UHFFFAOYSA-N",
+   "cid": 10541,
+   "title": "Trimethyl Phosphate",
+   "nameQuery": "Trimethyl phosphate",
+   "nameCid": 10541,
+   "nameInchiKey": "WVLBCYQITXONBZ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "trimethylamine": {
+   "inchiKey": "GETQZCLCWQTVFV-UHFFFAOYSA-N",
+   "cid": 1146,
+   "title": "Trimethylamine",
+   "nameQuery": "Trimethylamine",
+   "nameCid": 1146,
+   "nameInchiKey": "GETQZCLCWQTVFV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "trimethylphosphine": {
+   "inchiKey": "YWWDBCBWQNCYNR-UHFFFAOYSA-N",
+   "cid": 68983,
+   "title": "Trimethylphosphine",
+   "nameQuery": "Trimethylphosphine",
+   "nameCid": 68983,
+   "nameInchiKey": "YWWDBCBWQNCYNR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "triphenylene": {
+   "inchiKey": "SLGBZMMZGDRARJ-UHFFFAOYSA-N",
+   "cid": 9170,
+   "title": "Triphenylene",
+   "nameQuery": "Triphenylene",
+   "nameCid": 9170,
+   "nameInchiKey": "SLGBZMMZGDRARJ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "triphenylmethane": {
+   "inchiKey": "AAAQKTZKLRYKHR-UHFFFAOYSA-N",
+   "cid": 10614,
+   "title": "Triphenylmethane",
+   "nameQuery": "Triphenylmethane",
+   "nameCid": 10614,
+   "nameInchiKey": "AAAQKTZKLRYKHR-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "triphenylphosphine": {
+   "inchiKey": "RIOQSEWOXXDEQQ-UHFFFAOYSA-N",
+   "cid": 11776,
+   "title": "Triphenylphosphine",
+   "nameQuery": "Triphenylphosphine",
+   "nameCid": 11776,
+   "nameInchiKey": "RIOQSEWOXXDEQQ-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "triphenylphosphine-oxide": {
+   "inchiKey": "FIQMHBFVRAXMOP-UHFFFAOYSA-N",
+   "cid": 13097,
+   "title": "Triphenylphosphine Oxide",
+   "nameQuery": "Triphenylphosphine oxide",
+   "nameCid": 13097,
+   "nameInchiKey": "FIQMHBFVRAXMOP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "uracil": {
+   "inchiKey": "ISAKRJDGNUQOIC-UHFFFAOYSA-N",
+   "cid": 1174,
+   "title": "Uracil",
+   "nameQuery": "Uracil",
+   "nameCid": 1174,
+   "nameInchiKey": "ISAKRJDGNUQOIC-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "urea": {
+   "inchiKey": "XSQUKJJJFZCRTK-UHFFFAOYSA-N",
+   "cid": 1176,
+   "title": "Urea",
+   "nameQuery": "Urea",
+   "nameCid": 1176,
+   "nameInchiKey": "XSQUKJJJFZCRTK-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "vanillin": {
+   "inchiKey": "MWOOGOJBHIARFG-UHFFFAOYSA-N",
+   "cid": 1183,
+   "title": "Vanillin",
+   "nameQuery": "Vanillin",
+   "nameCid": 1183,
+   "nameInchiKey": "MWOOGOJBHIARFG-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "vinyl-acetate": {
+   "inchiKey": "XTXRWKRVRITETP-UHFFFAOYSA-N",
+   "cid": 7904,
+   "title": "Vinyl Acetate",
+   "nameQuery": "Vinyl acetate",
+   "nameCid": 7904,
+   "nameInchiKey": "XTXRWKRVRITETP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "vinyl-chloride": {
+   "inchiKey": "BZHJMEDXRYGGRV-UHFFFAOYSA-N",
+   "cid": 6338,
+   "title": "Vinyl Chloride",
+   "nameQuery": "Vinyl chloride",
+   "nameCid": 6338,
+   "nameInchiKey": "BZHJMEDXRYGGRV-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "water": {
+   "inchiKey": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+   "cid": 962,
+   "title": "Water",
+   "nameQuery": "Water",
+   "nameCid": 962,
+   "nameInchiKey": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "z-2-butene": {
+   "inchiKey": "IAQRGUVFOMOMEM-ARJAWSKDSA-N",
+   "cid": 5287573,
+   "title": "cis-2-BUTENE",
+   "nameQuery": "cis-2-butene",
+   "nameCid": 5287573,
+   "nameInchiKey": "IAQRGUVFOMOMEM-ARJAWSKDSA-N",
+   "status": "match",
+   "accepted": true
+  },
+  "zingerone": {
+   "inchiKey": "OJYLAHXKWMRDGS-UHFFFAOYSA-N",
+   "cid": 31211,
+   "title": "Zingerone",
+   "nameQuery": "Zingerone",
+   "nameCid": 31211,
+   "nameInchiKey": "OJYLAHXKWMRDGS-UHFFFAOYSA-N",
+   "status": "match",
+   "accepted": true
+  }
+ }
+}

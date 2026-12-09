@@ -1,0 +1,29 @@
+{
+  "description": "Cross-language canonical snapshot hash fixture (moleq-snapshot-v1). H2 at an illustrative test geometry, not an equilibrium value.",
+  "nuclei": [
+    {
+      "atomId": "a1",
+      "atomicNumber": 1,
+      "cartPos": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "atomId": "a2",
+      "atomicNumber": 1,
+      "cartPos": [
+        0,
+        0,
+        0.74
+      ]
+    }
+  ],
+  "electronicState": {
+    "charge": 0,
+    "multiplicity": 1
+  },
+  "encoding": "moleq-snapshot-v1\nunit:angstrom\ncharge:0\nmultiplicity:1\na1|1|0000000000000000|0000000000000000|0000000000000000\na2|1|0000000000000000|0000000000000000|3fe7ae147ae147ae",
+  "sha256": "6c94058f0ce674c9939a59e84d189aec2cb4677d90e53028cffce24adbf0b0e9"
+}

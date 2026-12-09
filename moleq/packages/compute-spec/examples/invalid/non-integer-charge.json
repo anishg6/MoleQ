@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "operation": "orbitals.generate",
+  "snapshot": {
+    "moleculeId": "mol-1",
+    "moleculeRevision": 3,
+    "conformerId": "conf-1",
+    "geometryUnit": "angstrom",
+    "nuclei": [
+      {
+        "atomId": "a1",
+        "atomicNumber": 1,
+        "cartPos": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "atomId": "a2",
+        "atomicNumber": 1,
+        "cartPos": [
+          0,
+          0,
+          0.74
+        ]
+      }
+    ],
+    "electronicState": {
+      "charge": 0.5,
+      "multiplicity": 1
+    },
+    "inputHash": "6c94058f0ce674c9939a59e84d189aec2cb4677d90e53028cffce24adbf0b0e9"
+  },
+  "method": {
+    "reference": "RHF",
+    "basis": "sto-3g",
+    "scfTolerance": 1e-9,
+    "maxCycles": 100
+  }
+}

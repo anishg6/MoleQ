@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/scf-result.schema.json",
+  "title": "MoleQ RHF result v1 (only converged results are published)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "kind", "id", "snapshot", "method", "inputHash", "converged", "energies", "nElectrons", "nAO", "nMO", "basis", "orbitals", "homoIndex", "lumoIndex", "diagnostics", "artifacts", "provenance"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "const": "scf" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "snapshot": { "$ref": "common.schema.json#/$defs/snapshot" },
+    "method": { "$ref": "request.schema.json#/$defs/orbitalsGenerate/properties/method" },
+    "inputHash": { "$ref": "common.schema.json#/$defs/sha256" },
+    "converged": { "const": true },
+    "iterations": { "type": ["integer", "null"] },
+    "energies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit", "total", "electronic", "nuclearRepulsion"],
+      "properties": {
+        "unit": { "const": "hartree" },
+        "total": { "type": "number" },
+        "electronic": { "type": "number" },
+        "nuclearRepulsion": { "type": "number" }
+      }
+    },
+    "nElectrons": { "type": "integer", "minimum": 0 },
+    "nAO": { "type": "integer", "minimum": 1 },
+    "nMO": { "type": "integer", "minimum": 1 },
+    "basis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "cartesian", "aoLabels"],
+      "properties": {
+        "name": { "type": "string" },
+        "cartesian": { "type": "boolean" },
+        "aoLabels": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "orbitals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "spatialIndex", "energy", "occupation", "character"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "spatialIndex": { "type": "integer", "minimum": 0 },
+          "energy": { "type": "number" },
+          "occupation": { "enum": [0, 2] },
+          "symmetryLabel": { "type": "string" },
+          "character": {
+            "description": "Top Mulliken AO gross populations of the MO (approximate, basis-dependent).",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["ao", "weight"],
+              "properties": { "ao": { "type": "string" }, "weight": { "type": "number" } }
+            }
+          }
+        }
+      }
+    },
+    "homoIndex": { "type": "integer" },
+    "lumoIndex": { "type": ["integer", "null"] },
+    "diagnostics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["orthonormalityResidual", "warnings"],
+      "properties": {
+        "orthonormalityResidual": { "type": "number" },
+        "warnings": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["moCoefficients", "overlap", "moEnergies"],
+      "properties": {
+        "moCoefficients": { "$ref": "common.schema.json#/$defs/artifactRef" },
+        "overlap": { "$ref": "common.schema.json#/$defs/artifactRef" },
+        "moEnergies": { "$ref": "common.schema.json#/$defs/artifactRef" }
+      }
+    },
+    "provenance": { "$ref": "common.schema.json#/$defs/provenance" }
+  }
+}

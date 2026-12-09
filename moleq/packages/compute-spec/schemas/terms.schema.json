@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/terms.schema.json",
+  "title": "MoleQ operator term lists v1",
+  "$defs": {
+    "fermionicTerm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["operators", "coefficient"],
+      "properties": {
+        "operators": {
+          "description": "Left-to-right product; [] is the identity. Creation operators first (ascending modes), then annihilation (descending modes). Mode 2p = alpha, 2p+1 = beta of active orbital p.",
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["mode", "action"],
+            "properties": { "mode": { "type": "integer", "minimum": 0 }, "action": { "enum": ["create", "annihilate"] } }
+          }
+        },
+        "coefficient": { "$ref": "common.schema.json#/$defs/complex" }
+      }
+    },
+    "pauliTerm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["factors", "coefficient"],
+      "properties": {
+        "factors": {
+          "description": "Sparse factors sorted by ascending qubit; [] is the identity.",
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["qubit", "pauli"],
+            "properties": { "qubit": { "type": "integer", "minimum": 0 }, "pauli": { "enum": ["X", "Y", "Z"] } }
+          }
+        },
+        "coefficient": { "$ref": "common.schema.json#/$defs/complex" }
+      }
+    },
+    "termPage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["representation", "total", "terms"],
+      "properties": {
+        "representation": { "enum": ["fermionic", "pauli"] },
+        "total": { "type": "integer", "minimum": 0 },
+        "terms": { "type": "array" }
+      }
+    }
+  }
+}

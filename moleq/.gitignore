@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+.DS_Store
+# Python
+services/api/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Local runtime data: artifacts, user projects, logs
+.moleq-data/
+services/api/.moleq-data/
+apps/web/test-results/
+apps/web/playwright-report/
+.env
+.env.*

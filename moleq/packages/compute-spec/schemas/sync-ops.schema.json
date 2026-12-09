@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/sync-ops.schema.json",
+  "title": "MoleQ synchronous operation requests v1 (orbitals.field, orbitals.samples, orbitals.localized, orbitals.heatmap, orbitals.density, chemistry.completeHydrogens)",
+  "$defs": {
+    "orbitalsField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "operation",
+        "scfResultId",
+        "orbitalId",
+        "spacing"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "operation": {
+          "const": "orbitals.field"
+        },
+        "scfResultId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "orbitalId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "isovalue": {
+          "type": "number",
+          "minimum": 0.005,
+          "maximum": 0.5,
+          "description": "bohr^-3/2"
+        },
+        "spacing": {
+          "type": "number",
+          "minimum": 0.08,
+          "maximum": 0.5,
+          "description": "angstrom"
+        },
+        "enclosedFraction": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 0.95,
+          "description": "fraction of |psi|^2 inside the surface"
+        }
+      },
+      "description": "± isosurfaces of one orbital, at a fixed isovalue or at the isovalue that encloses a fraction of |psi|^2 (give exactly one).",
+      "oneOf": [
+        {
+          "required": [
+            "isovalue"
+          ]
+        },
+        {
+          "required": [
+            "enclosedFraction"
+          ]
+        }
+      ]
+    },
+    "orbitalsSamples": {
+      "description": "Random points distributed as |psi|^2 for one orbital of an SCF result (response: orbital-samples.schema.json).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "operation",
+        "scfResultId",
+        "orbitalId",
+        "count",
+        "seed",
+        "spacing"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "operation": {
+          "const": "orbitals.samples"
+        },
+        "scfResultId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "orbitalId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 100000,
+          "description": "number of points"
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "description": "PCG64 seed; equal inputs give identical points"
+        },
+        "spacing": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 0.5,
+          "description": "requested grid cell edge in angstrom; the service may coarsen it to stay within its grid limit and reports the value used"
+        }
+      }
+    },
+    "orbitalsLocalized": {
+      "description": "Localized bonding picture of an SCF result: intrinsic bond orbitals classified as sigma/pi bonds, lone pairs and cores, with isosurfaces (response: localized-orbitals.schema.json).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "operation",
+        "scfResultId",
+        "representation",
+        "enclosedFraction",
+        "spacing",
+        "includeCore"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "operation": {
+          "const": "orbitals.localized"
+        },
+        "scfResultId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "representation": {
+          "enum": [
+            "bonds",
+            "hybrids"
+          ],
+          "description": "whole bond orbitals, or each bond split into its atomic hybrids"
+        },
+        "enclosedFraction": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 0.95,
+          "description": "fraction of each orbital's |psi|^2 inside its surface"
+        },
+        "spacing": {
+          "type": "number",
+          "minimum": 0.08,
+          "maximum": 0.3,
+          "description": "requested display grid spacing in angstrom; may be coarsened (reported)"
+        },
+        "includeCore": {
+          "type": "boolean",
+          "description": "also draw core (1s) orbitals"
+        }
+      }
+    },
+    "completeHydrogens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "operation",
+        "atoms",
+        "bonds",
+        "geometryUnit"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "operation": {
+          "const": "chemistry.completeHydrogens"
+        },
+        "geometryUnit": {
+          "const": "angstrom"
+        },
+        "atoms": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "atomicNumber",
+              "position"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "atomicNumber": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 118
+              },
+              "formalCharge": {
+                "type": "integer",
+                "minimum": -4,
+                "maximum": 4
+              },
+              "position": {
+                "$ref": "common.schema.json#/$defs/vec3"
+              }
+            }
+          }
+        },
+        "bonds": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "atomA",
+              "atomB",
+              "order"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "atomA": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "atomB": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "order": {
+                "enum": [
+                  "single",
+                  "double",
+                  "triple",
+                  "aromatic"
+                ]
+              }
+            }
+          }
+        },
+        "targetAtomIds": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      }
+    },
+    "orbitalsHeatmap": {
+      "description": "Volume heatmap of an SCF result: |psi|^2 of its localized occupied orbitals summed per type (sigma, pi, lone pair, core), each orbital's own volume and the type composition of every canonical orbital (response: orbital-heatmap.schema.json).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "operation",
+        "scfResultId",
+        "spacing"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "operation": {
+          "const": "orbitals.heatmap"
+        },
+        "scfResultId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "spacing": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 0.4,
+          "description": "requested grid spacing in angstrom; may be coarsened (reported)"
+        }
+      }
+    },
+    "orbitalsDensity": {
+      "description": "|psi|^2 of one canonical orbital as a volume split by the sign of psi (response: orbital-density.schema.json).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "operation",
+        "scfResultId",
+        "orbitalId",
+        "spacing"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "operation": {
+          "const": "orbitals.density"
+        },
+        "scfResultId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "orbitalId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "spacing": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 0.4,
+          "description": "requested grid spacing in angstrom; may be coarsened (reported)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+/* Semantic design tokens — docs/design-system.md (dark theme). Molecular colors are separate from status colors. */
+:root {
+  --color-canvas: #0b101b;
+  --color-panel: #141b2d;
+  --color-elevated: #202a3d;
+  --color-border: #344158;
+  --color-border-subtle: #252f44;
+  --color-text: #e8edf5;
+  --color-text-muted: #a1aec2;
+  --color-primary: #8b7cf6;
+  --color-primary-hover: #a397f8;
+  --color-primary-text: #0b101b;
+  --color-success: #54d6b0;
+  --color-warning: #f4b860;
+  --color-error: #f07078;
+  --color-info: #7cb7f6;
+  --color-focus: #c4bbff;
+
+  /* Orbital heatmap: one hue per localized orbital type (σ amber, π violet, lone pair n teal, core slate); σ*, π* and
+     empty orbitals reuse the hue, hatched. Each hue is the middle of a heat ramp (dark = low |ψ|², light = high, log
+     scale). Canonical orbitals: red where ψ ≥ 0, blue where ψ < 0 (textbook; the sign is arbitrary, legend always
+     shown). Mirrored, with the full ramps, in features/orbitals/heatmapData.ts (RAMPS, TYPE_INFO). */
+  --color-orbital-sigma: #f59e0b;
+  --color-orbital-pi: #b385fb;
+  --color-orbital-lone-pair: #1fc293;
+  --color-orbital-core: #8a97ad;
+  --color-phase-positive: #ef4b4b;
+  --color-phase-negative: #3b82f6;
+  /* Active-space role colors (always paired with text labels) */
+  --color-role-active: #8b7cf6;
+  --color-role-frozen: #7cb7f6;
+  --color-role-excluded: #6b778c;
+  /* Measurement overlays in the viewport (bond angles); distinct from status and orbital-phase colors */
+  --color-measure: #ecd27a;
+  /* Crystal-lattice cell outlines in the viewport (unselected); selected lattices use the primary color. Mirrored in viewColors.ts. */
+  --color-lattice-outline: #7d8db0;
+  /* 3D view: molecular axes (x, y, z). Mirrored in features/viewer/viewColors.ts. */
+  --color-axis-x: #f07078;
+  --color-axis-y: #54d6b0;
+  --color-axis-z: #7cb7f6;
+
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-md: 13px;
+  --text-lg: 15px;
+  --text-xl: 18px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --shadow-elevated: 0 6px 24px rgb(0 0 0 / 0.35);
+  --focus-ring: 0 0 0 2px var(--color-canvas), 0 0 0 4px var(--color-focus);
+
+  --topbar-h: 44px;
+  --statusbar-h: 28px;
+  --toolbar-w: 52px;
+  --sidebar-w: 340px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

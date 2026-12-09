@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/orbital-samples.schema.json",
+  "title": "MoleQ orbital point samples v1 (response to orbitals.samples)",
+  "description": "Points drawn at random from |psi|^2 of one molecular orbital. Positions in angstrom in the snapshot frame. Phase is the sign of psi at each point; the overall sign of an orbital is arbitrary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "scfResultId",
+    "orbitalId",
+    "spatialIndex",
+    "energy",
+    "occupation",
+    "count",
+    "seed",
+    "geometryUnit",
+    "points",
+    "phase",
+    "grid",
+    "probabilityInBox",
+    "method",
+    "provenance",
+    "note"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "kind": {
+      "const": "orbital-samples"
+    },
+    "scfResultId": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "orbitalId": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "spatialIndex": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "energy": {
+      "type": "number",
+      "description": "orbital energy in hartree"
+    },
+    "occupation": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 100000
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2147483647
+    },
+    "geometryUnit": {
+      "const": "angstrom"
+    },
+    "points": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 300000,
+      "description": "flat x0, y0, z0, x1, ... in angstrom; length 3 x count"
+    },
+    "phase": {
+      "type": "array",
+      "items": {
+        "enum": [
+          -1,
+          1
+        ]
+      },
+      "maxItems": 100000,
+      "description": "sign of psi at each point; length count"
+    },
+    "grid": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "spacing",
+        "requestedSpacing",
+        "shape",
+        "padding",
+        "unit"
+      ],
+      "properties": {
+        "origin": {
+          "$ref": "common.schema.json#/$defs/vec3",
+          "description": "corner of the first cell"
+        },
+        "spacing": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "cell edge used"
+        },
+        "requestedSpacing": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0,
+          "description": "box margin around the nuclei"
+        },
+        "unit": {
+          "const": "angstrom"
+        }
+      }
+    },
+    "probabilityInBox": {
+      "type": "number",
+      "minimum": 0,
+      "description": "integral of |psi|^2 over the grid box (midpoint rule); close to 1 when the box holds the orbital and the grid resolves it"
+    },
+    "method": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "engine",
+        "engineVersion",
+        "rng"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "note": {
+      "type": "string"
+    }
+  }
+}

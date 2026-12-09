@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/job.schema.json",
+  "title": "MoleQ job envelope v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "operation", "status", "inputHash", "createdAt", "updatedAt", "stage"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "operation": { "enum": ["orbitals.generate", "hamiltonian.generate"] },
+    "status": { "enum": ["queued", "running", "succeeded", "failed", "nonconverged", "cancelling", "cancelled"] },
+    "inputHash": { "$ref": "common.schema.json#/$defs/sha256" },
+    "createdAt": { "type": "string" },
+    "updatedAt": { "type": "string" },
+    "stage": { "type": "string" },
+    "resultId": { "$ref": "common.schema.json#/$defs/id" },
+    "error": { "$ref": "common.schema.json#/$defs/error" },
+    "diagnostics": { "type": "array", "items": { "type": "string" } }
+  },
+  "allOf": [
+    { "if": { "properties": { "status": { "const": "succeeded" } } }, "then": { "required": ["resultId"] } },
+    { "if": { "properties": { "status": { "enum": ["failed", "nonconverged", "cancelled"] } } }, "then": { "required": ["error"], "not": { "required": ["resultId"] } } }
+  ]
+}

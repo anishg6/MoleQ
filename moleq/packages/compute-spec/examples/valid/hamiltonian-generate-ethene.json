@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "operation": "hamiltonian.generate",
+  "scfResultId": "scf-0123456789ab",
+  "activeSpace": {
+    "activeOrbitalIds": [
+      "scf-0123456789ab/mo6",
+      "scf-0123456789ab/mo7",
+      "scf-0123456789ab/mo8",
+      "scf-0123456789ab/mo9"
+    ],
+    "frozenOccupiedIds": [
+      "scf-0123456789ab/mo0",
+      "scf-0123456789ab/mo1",
+      "scf-0123456789ab/mo2",
+      "scf-0123456789ab/mo3",
+      "scf-0123456789ab/mo4",
+      "scf-0123456789ab/mo5"
+    ],
+    "excludedVirtualIds": [
+      "scf-0123456789ab/mo10",
+      "scf-0123456789ab/mo11",
+      "scf-0123456789ab/mo12",
+      "scf-0123456789ab/mo13"
+    ]
+  },
+  "conventionVersion": "moleq-hamiltonian-v1",
+  "mapping": "jordan-wigner",
+  "coefficientThreshold": 1e-12
+}

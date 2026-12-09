@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/orbital-density.schema.json",
+  "title": "MoleQ orbital density v1 (response to orbitals.density)",
+  "description": "|psi|^2 (bohr^-3) of one canonical orbital on a grid in the snapshot frame (angstrom), split by the sign of psi (a phase convention).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "scfResultId",
+    "orbitalId",
+    "spatialIndex",
+    "energy",
+    "occupation",
+    "quantity",
+    "densityUnit",
+    "geometryUnit",
+    "encoding",
+    "levels",
+    "grid",
+    "volume",
+    "probabilityInBox",
+    "probabilityAbove",
+    "diagnostics",
+    "provenance",
+    "note"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "kind": {
+      "const": "orbital-density"
+    },
+    "scfResultId": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "orbitalId": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "spatialIndex": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "energy": {
+      "type": "number"
+    },
+    "occupation": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "quantity": {
+      "const": "|psi|^2"
+    },
+    "densityUnit": {
+      "const": "bohr^-3"
+    },
+    "geometryUnit": {
+      "const": "angstrom"
+    },
+    "encoding": {
+      "$ref": "orbital-heatmap.schema.json#/$defs/encoding"
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 1,
+      "description": "log10 of the |psi|^2 levels (bohr^-3) at which probabilities are reported"
+    },
+    "grid": {
+      "$ref": "orbital-heatmap.schema.json#/$defs/grid"
+    },
+    "volume": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channels",
+        "offset",
+        "shape",
+        "data"
+      ],
+      "properties": {
+        "channels": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "psi-positive",
+              "psi-negative"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "description": "What each interleaved channel of the volume holds, in order."
+        },
+        "offset": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "data": {
+          "type": "string",
+          "description": "base64, 2 bytes per voxel"
+        }
+      }
+    },
+    "probabilityInBox": {
+      "type": "number",
+      "minimum": 0
+    },
+    "probabilityAbove": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0
+      },
+      "description": "probability with |psi|^2 >= each level (decoded values, as drawn); a midpoint-rule grid integral, so it can exceed 1 slightly"
+    },
+    "diagnostics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "warnings"
+      ],
+      "properties": {
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "$ref": "orbital-heatmap.schema.json#/$defs/provenance"
+    },
+    "note": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/hamiltonian-result.schema.json",
+  "title": "MoleQ active-space Hamiltonian result v1 (summary; terms are artifacts)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "kind", "id", "scfResultId", "snapshotInputHash", "scfInputHash", "inputHash", "activeSpace", "conventionVersion", "units", "spinOrbitalOrdering", "nSpinOrbitals", "nQubits", "mapping", "constantEnergy", "coefficientThreshold", "fermionic", "pauli", "diagnostics", "artifacts", "provenance"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "const": "hamiltonian" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "scfResultId": { "$ref": "common.schema.json#/$defs/id" },
+    "snapshotInputHash": { "$ref": "common.schema.json#/$defs/sha256" },
+    "scfInputHash": { "$ref": "common.schema.json#/$defs/sha256" },
+    "inputHash": { "$ref": "common.schema.json#/$defs/sha256" },
+    "activeSpace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["activeOrbitalIds", "frozenOccupiedIds", "excludedVirtualIds", "activeAlphaElectrons", "activeBetaElectrons", "label"],
+      "properties": {
+        "activeOrbitalIds": { "type": "array", "items": { "type": "string" } },
+        "frozenOccupiedIds": { "type": "array", "items": { "type": "string" } },
+        "excludedVirtualIds": { "type": "array", "items": { "type": "string" } },
+        "activeAlphaElectrons": { "type": "integer", "minimum": 0 },
+        "activeBetaElectrons": { "type": "integer", "minimum": 0 },
+        "label": { "type": "string" }
+      }
+    },
+    "conventionVersion": { "const": "moleq-hamiltonian-v1" },
+    "units": { "const": "hartree" },
+    "spinOrbitalOrdering": { "const": "interleaved-alpha-beta" },
+    "nSpinOrbitals": { "type": "integer", "minimum": 2 },
+    "nQubits": { "type": "integer", "minimum": 2 },
+    "mapping": { "const": "jordan-wigner" },
+    "constantEnergy": { "type": "number", "description": "E_core (incl. nuclear repulsion) in the fermionic operator; included once as the identity term." },
+    "coefficientThreshold": { "type": "number", "minimum": 0 },
+    "fermionic": { "$ref": "#/$defs/termStats" },
+    "pauli": {
+      "allOf": [{ "$ref": "#/$defs/termStats" }],
+      "properties": { "maxImaginaryResidual": { "type": "number" } },
+      "required": ["maxImaginaryResidual"]
+    },
+    "diagnostics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hermiticityResidual", "referenceDeterminantEnergy", "scfTotalEnergy", "casciEnergy", "sectorGroundEnergy", "fermionPauliMatrixResidual", "validation", "notes"],
+      "properties": {
+        "hermiticityResidual": { "type": "number" },
+        "referenceDeterminantEnergy": { "type": "number", "description": "<HF|H|HF> in the active space; equals the RHF total energy for a canonical frozen/active partition." },
+        "scfTotalEnergy": { "type": "number" },
+        "casciEnergy": { "type": "number", "description": "PySCF CASCI total energy for the same partition (independent oracle)." },
+        "sectorGroundEnergy": { "type": ["number", "null"], "description": "Lowest eigenvalue of the exported JW Hamiltonian in the (N_alpha, N_beta) sector; null if the sector is too large." },
+        "fermionPauliMatrixResidual": { "type": ["number", "null"] },
+        "validation": { "enum": ["passed", "failed", "partial"] },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["h1Effective", "eriChemists", "fermionicTerms", "pauliTerms"],
+      "properties": {
+        "h1Effective": { "$ref": "common.schema.json#/$defs/artifactRef" },
+        "eriChemists": { "$ref": "common.schema.json#/$defs/artifactRef" },
+        "fermionicTerms": { "$ref": "common.schema.json#/$defs/artifactRef" },
+        "pauliTerms": { "$ref": "common.schema.json#/$defs/artifactRef" }
+      }
+    },
+    "provenance": { "$ref": "common.schema.json#/$defs/provenance" }
+  },
+  "$defs": {
+    "termStats": {
+      "type": "object",
+      "required": ["termCount", "droppedCount", "droppedCoefficientL1", "identityCoefficient"],
+      "properties": {
+        "termCount": { "type": "integer", "minimum": 0 },
+        "droppedCount": { "type": "integer", "minimum": 0 },
+        "droppedCoefficientL1": { "type": "number", "minimum": 0 },
+        "identityCoefficient": { "type": "number" },
+        "maxImaginaryResidual": { "type": "number" }
+      }
+    }
+  }
+}

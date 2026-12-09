@@ -1,0 +1,231 @@
+{
+  "provenance": {
+    "source": "RDKit periodic table (GetRcovalent, GetRvdw, GetAtomicWeight, GetDefaultValence, GetValenceList); allowedValences for formal charge q are the valence list of the isoelectronic element Z - q",
+    "software": "RDKit",
+    "sourceVersion": "2025.09.3"
+  },
+  "units": {
+    "covalentRadius": "angstrom",
+    "vdwRadius": "angstrom",
+    "atomicWeight": "u"
+  },
+  "elements": [
+    {
+      "atomicNumber": 1,
+      "symbol": "H",
+      "name": "Hydrogen",
+      "covalentRadius": 0.31,
+      "vdwRadius": 1.2,
+      "atomicWeight": 1.008,
+      "typicalValence": 1,
+      "allowedValences": {
+        "-1": [
+          0
+        ],
+        "0": [
+          1
+        ],
+        "1": [
+          0
+        ]
+      }
+    },
+    {
+      "atomicNumber": 6,
+      "symbol": "C",
+      "name": "Carbon",
+      "covalentRadius": 0.76,
+      "vdwRadius": 1.7,
+      "atomicWeight": 12.011,
+      "typicalValence": 4,
+      "allowedValences": {
+        "-1": [
+          3
+        ],
+        "0": [
+          4
+        ],
+        "1": [
+          3
+        ]
+      }
+    },
+    {
+      "atomicNumber": 7,
+      "symbol": "N",
+      "name": "Nitrogen",
+      "covalentRadius": 0.71,
+      "vdwRadius": 1.6,
+      "atomicWeight": 14.007,
+      "typicalValence": 3,
+      "allowedValences": {
+        "-1": [
+          2
+        ],
+        "0": [
+          3
+        ],
+        "1": [
+          4
+        ]
+      }
+    },
+    {
+      "atomicNumber": 8,
+      "symbol": "O",
+      "name": "Oxygen",
+      "covalentRadius": 0.66,
+      "vdwRadius": 1.55,
+      "atomicWeight": 15.999,
+      "typicalValence": 2,
+      "allowedValences": {
+        "-1": [
+          1
+        ],
+        "0": [
+          2
+        ],
+        "1": [
+          3
+        ]
+      }
+    },
+    {
+      "atomicNumber": 9,
+      "symbol": "F",
+      "name": "Fluorine",
+      "covalentRadius": 0.57,
+      "vdwRadius": 1.5,
+      "atomicWeight": 18.998,
+      "typicalValence": 1,
+      "allowedValences": {
+        "-1": [
+          0
+        ],
+        "0": [
+          1
+        ],
+        "1": [
+          2
+        ]
+      }
+    },
+    {
+      "atomicNumber": 15,
+      "symbol": "P",
+      "name": "Phosphorus",
+      "covalentRadius": 1.07,
+      "vdwRadius": 1.95,
+      "atomicWeight": 30.974,
+      "typicalValence": 3,
+      "allowedValences": {
+        "-1": [
+          2,
+          4,
+          6
+        ],
+        "0": [
+          3,
+          5
+        ],
+        "1": [
+          4
+        ]
+      }
+    },
+    {
+      "atomicNumber": 16,
+      "symbol": "S",
+      "name": "Sulfur",
+      "covalentRadius": 1.05,
+      "vdwRadius": 1.8,
+      "atomicWeight": 32.067,
+      "typicalValence": 2,
+      "allowedValences": {
+        "-1": [
+          1
+        ],
+        "0": [
+          2,
+          4,
+          6
+        ],
+        "1": [
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "atomicNumber": 17,
+      "symbol": "Cl",
+      "name": "Chlorine",
+      "covalentRadius": 1.02,
+      "vdwRadius": 1.8,
+      "atomicWeight": 35.453,
+      "typicalValence": 1,
+      "allowedValences": {
+        "-1": [
+          0
+        ],
+        "0": [
+          1
+        ],
+        "1": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "atomicNumber": 35,
+      "symbol": "Br",
+      "name": "Bromine",
+      "covalentRadius": 1.2,
+      "vdwRadius": 1.9,
+      "atomicWeight": 79.904,
+      "typicalValence": 1,
+      "allowedValences": {
+        "-1": [
+          0
+        ],
+        "0": [
+          1
+        ],
+        "1": [
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "atomicNumber": 53,
+      "symbol": "I",
+      "name": "Iodine",
+      "covalentRadius": 1.39,
+      "vdwRadius": 2.1,
+      "atomicWeight": 126.904,
+      "typicalValence": 1,
+      "allowedValences": {
+        "-1": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "0": [
+          1,
+          3,
+          5
+        ],
+        "1": [
+          2,
+          4,
+          6
+        ]
+      }
+    }
+  ]
+}

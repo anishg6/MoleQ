@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/request.schema.json",
+  "title": "MoleQ job request v1 (discriminated by operation)",
+  "type": "object",
+  "required": ["schemaVersion", "operation"],
+  "properties": { "schemaVersion": { "const": 1 }, "operation": { "enum": ["orbitals.generate", "hamiltonian.generate"] } },
+  "oneOf": [
+    { "$ref": "#/$defs/orbitalsGenerate" },
+    { "$ref": "#/$defs/hamiltonianGenerate" }
+  ],
+  "$defs": {
+    "orbitalsGenerate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "operation", "snapshot", "method"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "operation": { "const": "orbitals.generate" },
+        "snapshot": { "$ref": "common.schema.json#/$defs/snapshot" },
+        "method": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["reference", "basis", "scfTolerance", "maxCycles"],
+          "properties": {
+            "reference": { "const": "RHF" },
+            "basis": { "enum": ["sto-3g"] },
+            "scfTolerance": { "type": "number", "minimum": 1e-12, "maximum": 1e-5 },
+            "maxCycles": { "type": "integer", "minimum": 1, "maximum": 500 }
+          }
+        },
+        "resources": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "threads": { "type": "integer", "minimum": 1, "maximum": 8 },
+            "memoryMiB": { "type": "integer", "minimum": 256, "maximum": 8192 }
+          }
+        }
+      }
+    },
+    "hamiltonianGenerate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "operation", "scfResultId", "activeSpace", "conventionVersion", "mapping", "coefficientThreshold"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "operation": { "const": "hamiltonian.generate" },
+        "scfResultId": { "$ref": "common.schema.json#/$defs/id" },
+        "activeSpace": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["activeOrbitalIds", "frozenOccupiedIds", "excludedVirtualIds"],
+          "properties": {
+            "activeOrbitalIds": { "type": "array", "minItems": 1, "maxItems": 64, "items": { "$ref": "common.schema.json#/$defs/id" } },
+            "frozenOccupiedIds": { "type": "array", "maxItems": 512, "items": { "$ref": "common.schema.json#/$defs/id" } },
+            "excludedVirtualIds": { "type": "array", "maxItems": 2048, "items": { "$ref": "common.schema.json#/$defs/id" } }
+          }
+        },
+        "conventionVersion": { "const": "moleq-hamiltonian-v1" },
+        "mapping": { "const": "jordan-wigner" },
+        "coefficientThreshold": { "type": "number", "minimum": 0, "maximum": 1e-3 }
+      }
+    }
+  }
+}

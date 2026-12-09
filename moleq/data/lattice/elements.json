@@ -1,0 +1,838 @@
+{
+ "provenance": {
+  "source": "RDKit periodic table (GetElementSymbol, GetElementName, GetRvdw, GetRcovalent, GetAtomicWeight)",
+  "software": "RDKit",
+  "sourceVersion": "2025.09.3"
+ },
+ "units": {
+  "covalentRadius": "angstrom",
+  "vdwRadius": "angstrom",
+  "atomicWeight": "u"
+ },
+ "elements": [
+  {
+   "z": 1,
+   "symbol": "H",
+   "name": "Hydrogen",
+   "vdwRadius": 1.2,
+   "covalentRadius": 0.31,
+   "atomicWeight": 1.008
+  },
+  {
+   "z": 2,
+   "symbol": "He",
+   "name": "Helium",
+   "vdwRadius": 1.4,
+   "covalentRadius": 0.28,
+   "atomicWeight": 4.003
+  },
+  {
+   "z": 3,
+   "symbol": "Li",
+   "name": "Lithium",
+   "vdwRadius": 2.2,
+   "covalentRadius": 1.28,
+   "atomicWeight": 6.941
+  },
+  {
+   "z": 4,
+   "symbol": "Be",
+   "name": "Beryllium",
+   "vdwRadius": 1.9,
+   "covalentRadius": 0.96,
+   "atomicWeight": 9.012
+  },
+  {
+   "z": 5,
+   "symbol": "B",
+   "name": "Boron",
+   "vdwRadius": 1.8,
+   "covalentRadius": 0.84,
+   "atomicWeight": 10.812
+  },
+  {
+   "z": 6,
+   "symbol": "C",
+   "name": "Carbon",
+   "vdwRadius": 1.7,
+   "covalentRadius": 0.76,
+   "atomicWeight": 12.011
+  },
+  {
+   "z": 7,
+   "symbol": "N",
+   "name": "Nitrogen",
+   "vdwRadius": 1.6,
+   "covalentRadius": 0.71,
+   "atomicWeight": 14.007
+  },
+  {
+   "z": 8,
+   "symbol": "O",
+   "name": "Oxygen",
+   "vdwRadius": 1.55,
+   "covalentRadius": 0.66,
+   "atomicWeight": 15.999
+  },
+  {
+   "z": 9,
+   "symbol": "F",
+   "name": "Fluorine",
+   "vdwRadius": 1.5,
+   "covalentRadius": 0.57,
+   "atomicWeight": 18.998
+  },
+  {
+   "z": 10,
+   "symbol": "Ne",
+   "name": "Neon",
+   "vdwRadius": 1.54,
+   "covalentRadius": 0.58,
+   "atomicWeight": 20.18
+  },
+  {
+   "z": 11,
+   "symbol": "Na",
+   "name": "Sodium",
+   "vdwRadius": 2.4,
+   "covalentRadius": 1.66,
+   "atomicWeight": 22.99
+  },
+  {
+   "z": 12,
+   "symbol": "Mg",
+   "name": "Magnesium",
+   "vdwRadius": 2.2,
+   "covalentRadius": 1.41,
+   "atomicWeight": 24.305
+  },
+  {
+   "z": 13,
+   "symbol": "Al",
+   "name": "Aluminium",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.21,
+   "atomicWeight": 26.982
+  },
+  {
+   "z": 14,
+   "symbol": "Si",
+   "name": "Silicon",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.11,
+   "atomicWeight": 28.086
+  },
+  {
+   "z": 15,
+   "symbol": "P",
+   "name": "Phosphorus",
+   "vdwRadius": 1.95,
+   "covalentRadius": 1.07,
+   "atomicWeight": 30.974
+  },
+  {
+   "z": 16,
+   "symbol": "S",
+   "name": "Sulfur",
+   "vdwRadius": 1.8,
+   "covalentRadius": 1.05,
+   "atomicWeight": 32.067
+  },
+  {
+   "z": 17,
+   "symbol": "Cl",
+   "name": "Chlorine",
+   "vdwRadius": 1.8,
+   "covalentRadius": 1.02,
+   "atomicWeight": 35.453
+  },
+  {
+   "z": 18,
+   "symbol": "Ar",
+   "name": "Argon",
+   "vdwRadius": 1.88,
+   "covalentRadius": 1.06,
+   "atomicWeight": 39.948
+  },
+  {
+   "z": 19,
+   "symbol": "K",
+   "name": "Potassium",
+   "vdwRadius": 2.8,
+   "covalentRadius": 2.03,
+   "atomicWeight": 39.098
+  },
+  {
+   "z": 20,
+   "symbol": "Ca",
+   "name": "Calcium",
+   "vdwRadius": 2.4,
+   "covalentRadius": 1.76,
+   "atomicWeight": 40.078
+  },
+  {
+   "z": 21,
+   "symbol": "Sc",
+   "name": "Scandium",
+   "vdwRadius": 2.3,
+   "covalentRadius": 1.7,
+   "atomicWeight": 44.956
+  },
+  {
+   "z": 22,
+   "symbol": "Ti",
+   "name": "Titanium",
+   "vdwRadius": 2.15,
+   "covalentRadius": 1.6,
+   "atomicWeight": 47.867
+  },
+  {
+   "z": 23,
+   "symbol": "V",
+   "name": "Vanadium",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.52,
+   "atomicWeight": 50.944
+  },
+  {
+   "z": 24,
+   "symbol": "Cr",
+   "name": "Chromium",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.39,
+   "atomicWeight": 51.996
+  },
+  {
+   "z": 25,
+   "symbol": "Mn",
+   "name": "Manganese",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.39,
+   "atomicWeight": 54.938
+  },
+  {
+   "z": 26,
+   "symbol": "Fe",
+   "name": "Iron",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.32,
+   "atomicWeight": 55.845
+  },
+  {
+   "z": 27,
+   "symbol": "Co",
+   "name": "Cobalt",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.26,
+   "atomicWeight": 58.933
+  },
+  {
+   "z": 28,
+   "symbol": "Ni",
+   "name": "Nickel",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.24,
+   "atomicWeight": 58.693
+  },
+  {
+   "z": 29,
+   "symbol": "Cu",
+   "name": "Copper",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.32,
+   "atomicWeight": 63.546
+  },
+  {
+   "z": 30,
+   "symbol": "Zn",
+   "name": "Zinc",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.22,
+   "atomicWeight": 65.39
+  },
+  {
+   "z": 31,
+   "symbol": "Ga",
+   "name": "Gallium",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.22,
+   "atomicWeight": 69.723
+  },
+  {
+   "z": 32,
+   "symbol": "Ge",
+   "name": "Germanium",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.2,
+   "atomicWeight": 72.61
+  },
+  {
+   "z": 33,
+   "symbol": "As",
+   "name": "Arsenic",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.19,
+   "atomicWeight": 74.922
+  },
+  {
+   "z": 34,
+   "symbol": "Se",
+   "name": "Selenium",
+   "vdwRadius": 1.9,
+   "covalentRadius": 1.2,
+   "atomicWeight": 78.96
+  },
+  {
+   "z": 35,
+   "symbol": "Br",
+   "name": "Bromine",
+   "vdwRadius": 1.9,
+   "covalentRadius": 1.2,
+   "atomicWeight": 79.904
+  },
+  {
+   "z": 36,
+   "symbol": "Kr",
+   "name": "Krypton",
+   "vdwRadius": 2.02,
+   "covalentRadius": 1.16,
+   "atomicWeight": 83.8
+  },
+  {
+   "z": 37,
+   "symbol": "Rb",
+   "name": "Rubidium",
+   "vdwRadius": 2.9,
+   "covalentRadius": 2.2,
+   "atomicWeight": 85.468
+  },
+  {
+   "z": 38,
+   "symbol": "Sr",
+   "name": "Strontium",
+   "vdwRadius": 2.55,
+   "covalentRadius": 1.95,
+   "atomicWeight": 87.62
+  },
+  {
+   "z": 39,
+   "symbol": "Y",
+   "name": "Yttrium",
+   "vdwRadius": 2.4,
+   "covalentRadius": 1.9,
+   "atomicWeight": 88.906
+  },
+  {
+   "z": 40,
+   "symbol": "Zr",
+   "name": "Zirconium",
+   "vdwRadius": 2.3,
+   "covalentRadius": 1.75,
+   "atomicWeight": 91.224
+  },
+  {
+   "z": 41,
+   "symbol": "Nb",
+   "name": "Niobium",
+   "vdwRadius": 2.15,
+   "covalentRadius": 1.64,
+   "atomicWeight": 92.906
+  },
+  {
+   "z": 42,
+   "symbol": "Mo",
+   "name": "Molybdenum",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.54,
+   "atomicWeight": 95.94
+  },
+  {
+   "z": 43,
+   "symbol": "Tc",
+   "name": "Technetium",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.47,
+   "atomicWeight": 98.0
+  },
+  {
+   "z": 44,
+   "symbol": "Ru",
+   "name": "Ruthenium",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.46,
+   "atomicWeight": 101.07
+  },
+  {
+   "z": 45,
+   "symbol": "Rh",
+   "name": "Rhodium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.42,
+   "atomicWeight": 102.906
+  },
+  {
+   "z": 46,
+   "symbol": "Pd",
+   "name": "Palladium",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.39,
+   "atomicWeight": 106.42
+  },
+  {
+   "z": 47,
+   "symbol": "Ag",
+   "name": "Silver",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.45,
+   "atomicWeight": 107.868
+  },
+  {
+   "z": 48,
+   "symbol": "Cd",
+   "name": "Cadmium",
+   "vdwRadius": 2.2,
+   "covalentRadius": 1.44,
+   "atomicWeight": 112.412
+  },
+  {
+   "z": 49,
+   "symbol": "In",
+   "name": "Indium",
+   "vdwRadius": 2.2,
+   "covalentRadius": 1.42,
+   "atomicWeight": 114.818
+  },
+  {
+   "z": 50,
+   "symbol": "Sn",
+   "name": "Tin",
+   "vdwRadius": 2.25,
+   "covalentRadius": 1.39,
+   "atomicWeight": 118.711
+  },
+  {
+   "z": 51,
+   "symbol": "Sb",
+   "name": "Antimony",
+   "vdwRadius": 2.2,
+   "covalentRadius": 1.39,
+   "atomicWeight": 121.76
+  },
+  {
+   "z": 52,
+   "symbol": "Te",
+   "name": "Tellurium",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.38,
+   "atomicWeight": 127.6
+  },
+  {
+   "z": 53,
+   "symbol": "I",
+   "name": "Iodine",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.39,
+   "atomicWeight": 126.904
+  },
+  {
+   "z": 54,
+   "symbol": "Xe",
+   "name": "Xenon",
+   "vdwRadius": 2.16,
+   "covalentRadius": 1.4,
+   "atomicWeight": 131.29
+  },
+  {
+   "z": 55,
+   "symbol": "Cs",
+   "name": "Caesium",
+   "vdwRadius": 3.0,
+   "covalentRadius": 2.44,
+   "atomicWeight": 132.905
+  },
+  {
+   "z": 56,
+   "symbol": "Ba",
+   "name": "Barium",
+   "vdwRadius": 2.7,
+   "covalentRadius": 2.15,
+   "atomicWeight": 137.328
+  },
+  {
+   "z": 57,
+   "symbol": "La",
+   "name": "Lanthanum",
+   "vdwRadius": 2.5,
+   "covalentRadius": 2.07,
+   "atomicWeight": 138.906
+  },
+  {
+   "z": 58,
+   "symbol": "Ce",
+   "name": "Cerium",
+   "vdwRadius": 2.48,
+   "covalentRadius": 2.04,
+   "atomicWeight": 140.116
+  },
+  {
+   "z": 59,
+   "symbol": "Pr",
+   "name": "Praseodymium",
+   "vdwRadius": 2.47,
+   "covalentRadius": 2.03,
+   "atomicWeight": 140.908
+  },
+  {
+   "z": 60,
+   "symbol": "Nd",
+   "name": "Neodymium",
+   "vdwRadius": 2.45,
+   "covalentRadius": 2.01,
+   "atomicWeight": 144.24
+  },
+  {
+   "z": 61,
+   "symbol": "Pm",
+   "name": "Promethium",
+   "vdwRadius": 2.43,
+   "covalentRadius": 1.99,
+   "atomicWeight": 145.0
+  },
+  {
+   "z": 62,
+   "symbol": "Sm",
+   "name": "Samarium",
+   "vdwRadius": 2.42,
+   "covalentRadius": 1.98,
+   "atomicWeight": 150.36
+  },
+  {
+   "z": 63,
+   "symbol": "Eu",
+   "name": "Europium",
+   "vdwRadius": 2.4,
+   "covalentRadius": 1.98,
+   "atomicWeight": 151.964
+  },
+  {
+   "z": 64,
+   "symbol": "Gd",
+   "name": "Gadolinium",
+   "vdwRadius": 2.38,
+   "covalentRadius": 1.96,
+   "atomicWeight": 157.25
+  },
+  {
+   "z": 65,
+   "symbol": "Tb",
+   "name": "Terbium",
+   "vdwRadius": 2.37,
+   "covalentRadius": 1.94,
+   "atomicWeight": 158.925
+  },
+  {
+   "z": 66,
+   "symbol": "Dy",
+   "name": "Dysprosium",
+   "vdwRadius": 2.35,
+   "covalentRadius": 1.92,
+   "atomicWeight": 162.5
+  },
+  {
+   "z": 67,
+   "symbol": "Ho",
+   "name": "Holmium",
+   "vdwRadius": 2.33,
+   "covalentRadius": 1.92,
+   "atomicWeight": 164.93
+  },
+  {
+   "z": 68,
+   "symbol": "Er",
+   "name": "Erbium",
+   "vdwRadius": 2.32,
+   "covalentRadius": 1.89,
+   "atomicWeight": 167.26
+  },
+  {
+   "z": 69,
+   "symbol": "Tm",
+   "name": "Thulium",
+   "vdwRadius": 2.3,
+   "covalentRadius": 1.9,
+   "atomicWeight": 168.934
+  },
+  {
+   "z": 70,
+   "symbol": "Yb",
+   "name": "Ytterbium",
+   "vdwRadius": 2.28,
+   "covalentRadius": 1.87,
+   "atomicWeight": 173.04
+  },
+  {
+   "z": 71,
+   "symbol": "Lu",
+   "name": "Lutetium",
+   "vdwRadius": 2.27,
+   "covalentRadius": 1.87,
+   "atomicWeight": 174.967
+  },
+  {
+   "z": 72,
+   "symbol": "Hf",
+   "name": "Hafnium",
+   "vdwRadius": 2.25,
+   "covalentRadius": 1.75,
+   "atomicWeight": 178.49
+  },
+  {
+   "z": 73,
+   "symbol": "Ta",
+   "name": "Tantalum",
+   "vdwRadius": 2.2,
+   "covalentRadius": 1.7,
+   "atomicWeight": 180.948
+  },
+  {
+   "z": 74,
+   "symbol": "W",
+   "name": "Tungsten",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.62,
+   "atomicWeight": 183.84
+  },
+  {
+   "z": 75,
+   "symbol": "Re",
+   "name": "Rhenium",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.51,
+   "atomicWeight": 186.207
+  },
+  {
+   "z": 76,
+   "symbol": "Os",
+   "name": "Osmium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.44,
+   "atomicWeight": 190.23
+  },
+  {
+   "z": 77,
+   "symbol": "Ir",
+   "name": "Iridium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.41,
+   "atomicWeight": 192.217
+  },
+  {
+   "z": 78,
+   "symbol": "Pt",
+   "name": "Platinum",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.36,
+   "atomicWeight": 195.078
+  },
+  {
+   "z": 79,
+   "symbol": "Au",
+   "name": "Gold",
+   "vdwRadius": 2.1,
+   "covalentRadius": 1.36,
+   "atomicWeight": 196.967
+  },
+  {
+   "z": 80,
+   "symbol": "Hg",
+   "name": "Mercury",
+   "vdwRadius": 2.05,
+   "covalentRadius": 1.32,
+   "atomicWeight": 200.59
+  },
+  {
+   "z": 81,
+   "symbol": "Tl",
+   "name": "Thallium",
+   "vdwRadius": 2.2,
+   "covalentRadius": 1.45,
+   "atomicWeight": 204.383
+  },
+  {
+   "z": 82,
+   "symbol": "Pb",
+   "name": "Lead",
+   "vdwRadius": 2.3,
+   "covalentRadius": 1.46,
+   "atomicWeight": 207.2
+  },
+  {
+   "z": 83,
+   "symbol": "Bi",
+   "name": "Bismuth",
+   "vdwRadius": 2.3,
+   "covalentRadius": 1.48,
+   "atomicWeight": 208.98
+  },
+  {
+   "z": 84,
+   "symbol": "Po",
+   "name": "Polonium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.4,
+   "atomicWeight": 209.0
+  },
+  {
+   "z": 85,
+   "symbol": "At",
+   "name": "Astatine",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.5,
+   "atomicWeight": 210.0
+  },
+  {
+   "z": 86,
+   "symbol": "Rn",
+   "name": "Radon",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.5,
+   "atomicWeight": 222.0
+  },
+  {
+   "z": 87,
+   "symbol": "Fr",
+   "name": "Francium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 2.6,
+   "atomicWeight": 223.0
+  },
+  {
+   "z": 88,
+   "symbol": "Ra",
+   "name": "Radium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 2.2,
+   "atomicWeight": 226.0
+  },
+  {
+   "z": 89,
+   "symbol": "Ac",
+   "name": "Actinium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 2.15,
+   "atomicWeight": 227.0
+  },
+  {
+   "z": 90,
+   "symbol": "Th",
+   "name": "Thorium",
+   "vdwRadius": 2.4,
+   "covalentRadius": 2.06,
+   "atomicWeight": 232.038
+  },
+  {
+   "z": 91,
+   "symbol": "Pa",
+   "name": "Protactinium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 2.0,
+   "atomicWeight": 231.036
+  },
+  {
+   "z": 92,
+   "symbol": "U",
+   "name": "Uranium",
+   "vdwRadius": 2.3,
+   "covalentRadius": 1.96,
+   "atomicWeight": 238.029
+  },
+  {
+   "z": 93,
+   "symbol": "Np",
+   "name": "Neptunium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 237.0
+  },
+  {
+   "z": 94,
+   "symbol": "Pu",
+   "name": "Plutonium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.87,
+   "atomicWeight": 244.0
+  },
+  {
+   "z": 95,
+   "symbol": "Am",
+   "name": "Americium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.8,
+   "atomicWeight": 243.0
+  },
+  {
+   "z": 96,
+   "symbol": "Cm",
+   "name": "Curium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.69,
+   "atomicWeight": 247.0
+  },
+  {
+   "z": 97,
+   "symbol": "Bk",
+   "name": "Berkelium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 247.0
+  },
+  {
+   "z": 98,
+   "symbol": "Cf",
+   "name": "Californium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 251.0
+  },
+  {
+   "z": 99,
+   "symbol": "Es",
+   "name": "Einsteinium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 252.0
+  },
+  {
+   "z": 100,
+   "symbol": "Fm",
+   "name": "Fermium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 257.0
+  },
+  {
+   "z": 101,
+   "symbol": "Md",
+   "name": "Mendelevium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 258.0
+  },
+  {
+   "z": 102,
+   "symbol": "No",
+   "name": "Nobelium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 259.0
+  },
+  {
+   "z": 103,
+   "symbol": "Lr",
+   "name": "Lawrencium",
+   "vdwRadius": 2.0,
+   "covalentRadius": 1.9,
+   "atomicWeight": 262.0
+  }
+ ]
+}

@@ -1,0 +1,1856 @@
+{
+  "libraryVersion": 1,
+  "entries": [
+    {
+      "id": "hydrogen",
+      "version": 1,
+      "name": "Hydrogen",
+      "kind": "wholeMolecule",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-hydrogen",
+        "revision": 0,
+        "nextSerial": 4,
+        "name": "Hydrogen",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b3",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              0.354,
+              0.0,
+              0.0
+            ],
+            "a2": [
+              -0.354,
+              0.0,
+              0.0
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES [H][H]; ETKDGv3+UFF; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES [H][H]; ETKDGv3+UFF; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "diatomic",
+        "H2"
+      ]
+    },
+    {
+      "id": "methane",
+      "version": 1,
+      "name": "Methane",
+      "kind": "wholeMolecule",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-methane",
+        "revision": 0,
+        "nextSerial": 10,
+        "name": "Methane",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a5",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b6",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b7",
+              "atomA": "a1",
+              "atomB": "a3",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b8",
+              "atomA": "a1",
+              "atomB": "a4",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b9",
+              "atomA": "a1",
+              "atomB": "a5",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              -1.3000149827674997e-07,
+              3.0029839553013474e-08,
+              -1.6337036192243704e-08
+            ],
+            "a2": [
+              -0.628915821725922,
+              0.15168505853557726,
+              0.8799750532230799
+            ],
+            "a3": [
+              -0.4279662481023833,
+              -0.7894933853734158,
+              -0.6216467877635238
+            ],
+            "a4": [
+              0.05234124894000829,
+              0.9275192627404397,
+              -0.57434110718233
+            ],
+            "a5": [
+              1.004540950889791,
+              -0.2897109659324419,
+              0.3160128580598128
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES C; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES C; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "alkane",
+        "CH4"
+      ]
+    },
+    {
+      "id": "ethane",
+      "version": 1,
+      "name": "Ethane",
+      "kind": "wholeMolecule",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-ethane",
+        "revision": 0,
+        "nextSerial": 16,
+        "name": "Ethane",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a5",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a6",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a7",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a8",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b9",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b10",
+              "atomA": "a1",
+              "atomB": "a3",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b11",
+              "atomA": "a1",
+              "atomB": "a4",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b12",
+              "atomA": "a1",
+              "atomB": "a5",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b13",
+              "atomA": "a2",
+              "atomB": "a6",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b14",
+              "atomA": "a2",
+              "atomB": "a7",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b15",
+              "atomA": "a2",
+              "atomB": "a8",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              -0.7442688283726746,
+              -0.11231168891977804,
+              -0.07092038120180846
+            ],
+            "a2": [
+              0.7442691516578699,
+              0.11231151342622195,
+              0.07091978888346956
+            ],
+            "a3": [
+              -0.9483017625108169,
+              -1.1309696521759875,
+              -0.41403204156004525
+            ],
+            "a4": [
+              -1.248454160081087,
+              0.035421094545457964,
+              0.8887634573261257
+            ],
+            "a5": [
+              -1.1712290507284115,
+              0.5873135646755119,
+              -0.7956615155317431
+            ],
+            "a6": [
+              1.2484546588777254,
+              -0.0354232880397308,
+              -0.8887632405450148
+            ],
+            "a7": [
+              1.1712284992787034,
+              -0.5873117849539684,
+              0.7956635505469476
+            ],
+            "a8": [
+              0.9483014918787165,
+              1.1309702414422664,
+              0.41403038208206494
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES CC; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES CC; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "alkane",
+        "C2H6"
+      ]
+    },
+    {
+      "id": "ethene",
+      "version": 1,
+      "name": "Ethene",
+      "kind": "wholeMolecule",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-ethene",
+        "revision": 0,
+        "nextSerial": 12,
+        "name": "Ethene",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a5",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a6",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b7",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "double",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b8",
+              "atomA": "a1",
+              "atomB": "a3",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b9",
+              "atomA": "a1",
+              "atomB": "a4",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b10",
+              "atomA": "a2",
+              "atomB": "a5",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b11",
+              "atomA": "a2",
+              "atomB": "a6",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              0.5549125996158132,
+              0.3225424743810287,
+              0.18471690705168373
+            ],
+            "a2": [
+              -0.5549127667862552,
+              -0.322541766622795,
+              -0.18471714118043436
+            ],
+            "a3": [
+              0.5526267194949475,
+              1.0002170614092414,
+              1.0326819444930169
+            ],
+            "a4": [
+              1.4875487663567668,
+              0.18563273600330543,
+              -0.3535559123570459
+            ],
+            "a5": [
+              -1.4875499270293553,
+              -0.18563266339336282,
+              0.3535550488505656
+            ],
+            "a6": [
+              -0.5526253916524431,
+              -1.0002178417762335,
+              -1.0326808468583053
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES C=C; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES C=C; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "alkene",
+        "ethylene",
+        "C2H4"
+      ]
+    },
+    {
+      "id": "acetylene",
+      "version": 1,
+      "name": "Acetylene",
+      "kind": "wholeMolecule",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-acetylene",
+        "revision": 0,
+        "nextSerial": 8,
+        "name": "Acetylene",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b5",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "triple",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b6",
+              "atomA": "a1",
+              "atomB": "a3",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b7",
+              "atomA": "a2",
+              "atomB": "a4",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              -0.5872541765573208,
+              0.6171082870159313,
+              -0.002660577411529183
+            ],
+            "a2": [
+              0.5872541755968838,
+              0.3696660466293752,
+              0.002660578833707389
+            ],
+            "a3": [
+              -1.630154698912571,
+              0.836823721845774,
+              -0.007385492689015602
+            ],
+            "a4": [
+              1.6301546998730017,
+              0.149950534689898,
+              0.007385491266839027
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES C#C; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES C#C; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "alkyne",
+        "ethyne",
+        "C2H2"
+      ]
+    },
+    {
+      "id": "benzene",
+      "version": 1,
+      "name": "Benzene",
+      "kind": "wholeMolecule",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-benzene",
+        "revision": 0,
+        "nextSerial": 25,
+        "name": "Benzene",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a5",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a6",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a7",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a8",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a9",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a10",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a11",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a12",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b13",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b14",
+              "atomA": "a2",
+              "atomB": "a3",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b15",
+              "atomA": "a3",
+              "atomB": "a4",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b16",
+              "atomA": "a4",
+              "atomB": "a5",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b17",
+              "atomA": "a5",
+              "atomB": "a6",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b18",
+              "atomA": "a6",
+              "atomB": "a1",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b19",
+              "atomA": "a1",
+              "atomB": "a7",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b20",
+              "atomA": "a2",
+              "atomB": "a8",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b21",
+              "atomA": "a3",
+              "atomB": "a9",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b22",
+              "atomA": "a4",
+              "atomB": "a10",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b23",
+              "atomA": "a5",
+              "atomB": "a11",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b24",
+              "atomA": "a6",
+              "atomB": "a12",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              0.38801625508495263,
+              1.339698853461173,
+              -0.01377486881149215
+            ],
+            "a2": [
+              1.3542719754495984,
+              0.33389168283666426,
+              0.0017539916903753655
+            ],
+            "a3": [
+              0.9662557171415378,
+              -1.0058071354307105,
+              0.015530944603648568
+            ],
+            "a4": [
+              -0.3880162381248068,
+              -1.339698871878596,
+              0.013772040646425518
+            ],
+            "a5": [
+              -1.3542719690198297,
+              -0.33389170594274,
+              -0.0017560788755657808
+            ],
+            "a6": [
+              -0.9662557372865311,
+              1.0058071945448197,
+              -0.015526162110350667
+            ],
+            "a7": [
+              0.6903255996791721,
+              2.3834785081886696,
+              -0.024508700255258104
+            ],
+            "a8": [
+              2.409405803526906,
+              0.5940317244081068,
+              0.003119215990338736
+            ],
+            "a9": [
+              1.7190801752288558,
+              -1.789446681515157,
+              0.027634541596261726
+            ],
+            "a10": [
+              -0.6903255838002866,
+              -2.3834785731436217,
+              0.02450014972168729
+            ],
+            "a11": [
+              -2.409405767219887,
+              -0.5940318631789845,
+              -0.0031254725930542743
+            ],
+            "a12": [
+              -1.7190802306596837,
+              1.7894468676504007,
+              -0.027619601603015572
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES c1ccccc1; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES c1ccccc1; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "aromatic",
+        "arene",
+        "C6H6"
+      ]
+    },
+    {
+      "id": "methyl",
+      "version": 1,
+      "name": "Methyl",
+      "kind": "attachableFragment",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-methyl",
+        "revision": 0,
+        "nextSerial": 10,
+        "name": "Methyl",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a5",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b6",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b7",
+              "atomA": "a1",
+              "atomB": "a3",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b8",
+              "atomA": "a1",
+              "atomB": "a4",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b9",
+              "atomA": "a1",
+              "atomB": "a5",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              -1.3000149827674997e-07,
+              3.0029839553013474e-08,
+              -1.6337036192243704e-08
+            ],
+            "a2": [
+              -0.628915821725922,
+              0.15168505853557726,
+              0.8799750532230799
+            ],
+            "a3": [
+              -0.4279662481023833,
+              -0.7894933853734158,
+              -0.6216467877635238
+            ],
+            "a4": [
+              0.05234124894000829,
+              0.9275192627404397,
+              -0.57434110718233
+            ],
+            "a5": [
+              1.004540950889791,
+              -0.2897109659324419,
+              0.3160128580598128
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES C; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [
+        {
+          "id": "site-1",
+          "anchorAtomId": "a1",
+          "leavingAtomIds": [
+            "a2"
+          ],
+          "allowedBondOrders": [
+            "single"
+          ]
+        }
+      ],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES C; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "alkyl",
+        "CH3",
+        "-CH3"
+      ]
+    },
+    {
+      "id": "vinyl",
+      "version": 1,
+      "name": "Vinyl",
+      "kind": "attachableFragment",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-vinyl",
+        "revision": 0,
+        "nextSerial": 12,
+        "name": "Vinyl",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a5",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a6",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b7",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "double",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b8",
+              "atomA": "a1",
+              "atomB": "a3",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b9",
+              "atomA": "a1",
+              "atomB": "a4",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b10",
+              "atomA": "a2",
+              "atomB": "a5",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b11",
+              "atomA": "a2",
+              "atomB": "a6",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              0.5549125996158132,
+              0.3225424743810287,
+              0.18471690705168373
+            ],
+            "a2": [
+              -0.5549127667862552,
+              -0.322541766622795,
+              -0.18471714118043436
+            ],
+            "a3": [
+              0.5526267194949475,
+              1.0002170614092414,
+              1.0326819444930169
+            ],
+            "a4": [
+              1.4875487663567668,
+              0.18563273600330543,
+              -0.3535559123570459
+            ],
+            "a5": [
+              -1.4875499270293553,
+              -0.18563266339336282,
+              0.3535550488505656
+            ],
+            "a6": [
+              -0.5526253916524431,
+              -1.0002178417762335,
+              -1.0326808468583053
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES C=C; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [
+        {
+          "id": "site-1",
+          "anchorAtomId": "a1",
+          "leavingAtomIds": [
+            "a3"
+          ],
+          "allowedBondOrders": [
+            "single"
+          ]
+        }
+      ],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES C=C; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "alkenyl",
+        "ethenyl",
+        "-CH=CH2"
+      ]
+    },
+    {
+      "id": "ethynyl",
+      "version": 1,
+      "name": "Ethynyl",
+      "kind": "attachableFragment",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-ethynyl",
+        "revision": 0,
+        "nextSerial": 8,
+        "name": "Ethynyl",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b5",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "triple",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b6",
+              "atomA": "a1",
+              "atomB": "a3",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b7",
+              "atomA": "a2",
+              "atomB": "a4",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              -0.5872541765573208,
+              0.6171082870159313,
+              -0.002660577411529183
+            ],
+            "a2": [
+              0.5872541755968838,
+              0.3696660466293752,
+              0.002660578833707389
+            ],
+            "a3": [
+              -1.630154698912571,
+              0.836823721845774,
+              -0.007385492689015602
+            ],
+            "a4": [
+              1.6301546998730017,
+              0.149950534689898,
+              0.007385491266839027
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES C#C; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [
+        {
+          "id": "site-1",
+          "anchorAtomId": "a1",
+          "leavingAtomIds": [
+            "a3"
+          ],
+          "allowedBondOrders": [
+            "single"
+          ]
+        }
+      ],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES C#C; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "alkynyl",
+        "-C\u2261CH"
+      ]
+    },
+    {
+      "id": "phenyl",
+      "version": 1,
+      "name": "Phenyl",
+      "kind": "attachableFragment",
+      "template": {
+        "schemaVersion": 1,
+        "id": "lib-phenyl",
+        "revision": 0,
+        "nextSerial": 25,
+        "name": "Phenyl",
+        "graph": {
+          "revision": 0,
+          "atoms": [
+            {
+              "id": "a1",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a2",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a3",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a4",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a5",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a6",
+              "atomicNumber": 6,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a7",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a8",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a9",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a10",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a11",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "a12",
+              "atomicNumber": 1,
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ],
+          "bonds": [
+            {
+              "id": "b13",
+              "atomA": "a1",
+              "atomB": "a2",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b14",
+              "atomA": "a2",
+              "atomB": "a3",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b15",
+              "atomA": "a3",
+              "atomB": "a4",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b16",
+              "atomA": "a4",
+              "atomB": "a5",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b17",
+              "atomA": "a5",
+              "atomB": "a6",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b18",
+              "atomA": "a6",
+              "atomB": "a1",
+              "order": "aromatic",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b19",
+              "atomA": "a1",
+              "atomB": "a7",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b20",
+              "atomA": "a2",
+              "atomB": "a8",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b21",
+              "atomA": "a3",
+              "atomB": "a9",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b22",
+              "atomA": "a4",
+              "atomB": "a10",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b23",
+              "atomA": "a5",
+              "atomB": "a11",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            },
+            {
+              "id": "b24",
+              "atomA": "a6",
+              "atomB": "a12",
+              "order": "single",
+              "provenance": {
+                "origin": "generated"
+              }
+            }
+          ]
+        },
+        "conformer": {
+          "id": "conf-1",
+          "graphRevision": 0,
+          "geometryRevision": 0,
+          "unit": "angstrom",
+          "cartPosByAtomId": {
+            "a1": [
+              0.38801625508495263,
+              1.339698853461173,
+              -0.01377486881149215
+            ],
+            "a2": [
+              1.3542719754495984,
+              0.33389168283666426,
+              0.0017539916903753655
+            ],
+            "a3": [
+              0.9662557171415378,
+              -1.0058071354307105,
+              0.015530944603648568
+            ],
+            "a4": [
+              -0.3880162381248068,
+              -1.339698871878596,
+              0.013772040646425518
+            ],
+            "a5": [
+              -1.3542719690198297,
+              -0.33389170594274,
+              -0.0017560788755657808
+            ],
+            "a6": [
+              -0.9662557372865311,
+              1.0058071945448197,
+              -0.015526162110350667
+            ],
+            "a7": [
+              0.6903255996791721,
+              2.3834785081886696,
+              -0.024508700255258104
+            ],
+            "a8": [
+              2.409405803526906,
+              0.5940317244081068,
+              0.003119215990338736
+            ],
+            "a9": [
+              1.7190801752288558,
+              -1.789446681515157,
+              0.027634541596261726
+            ],
+            "a10": [
+              -0.6903255838002866,
+              -2.3834785731436217,
+              0.02450014972168729
+            ],
+            "a11": [
+              -2.409405767219887,
+              -0.5940318631789845,
+              -0.0031254725930542743
+            ],
+            "a12": [
+              -1.7190802306596837,
+              1.7894468676504007,
+              -0.027619601603015572
+            ]
+          },
+          "provenance": {
+            "origin": "generated",
+            "source": "SMILES c1ccccc1; ETKDGv3+MMFF94; AddHs",
+            "software": "RDKit",
+            "sourceVersion": "2025.09.3",
+            "seed": 20251207,
+            "license": "Generated data (RDKit BSD-3-Clause tool output)"
+          }
+        },
+        "electronicState": {
+          "charge": 0,
+          "multiplicity": 1
+        }
+      },
+      "attachmentSites": [
+        {
+          "id": "site-1",
+          "anchorAtomId": "a1",
+          "leavingAtomIds": [
+            "a7"
+          ],
+          "allowedBondOrders": [
+            "single"
+          ]
+        }
+      ],
+      "provenance": {
+        "origin": "generated",
+        "source": "SMILES c1ccccc1; ETKDGv3+MMFF94; AddHs",
+        "software": "RDKit",
+        "sourceVersion": "2025.09.3",
+        "seed": 20251207,
+        "license": "Generated data (RDKit BSD-3-Clause tool output)"
+      },
+      "tags": [
+        "aryl",
+        "-C6H5"
+      ]
+    }
+  ]
+}

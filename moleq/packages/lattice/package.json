@@ -1,0 +1,10 @@
+{
+  "name": "@moleq/lattice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Crystal-lattice templates and generators (Bravais lattices, prototypes, tilings, 2D materials, twisted moiré multilayers, nanotubes, ribbons, slabs, COD materials). Loaded lazily by the app.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p tsconfig.json" },
+  "dependencies": { "@moleq/kernel": "workspace:*" }
+}

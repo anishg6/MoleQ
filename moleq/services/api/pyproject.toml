@@ -1,0 +1,9 @@
+[project]
+name = "moleq-api"
+version = "0.1.0"
+description = "MoleQ local compute service: RHF (PySCF), active-space Hamiltonians, Jordan–Wigner, RDKit chemistry."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

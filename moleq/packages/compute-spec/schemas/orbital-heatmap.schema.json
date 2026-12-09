@@ -1,0 +1,738 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://moleq.local/schemas/v1/orbital-heatmap.schema.json",
+  "title": "MoleQ orbital heatmap v1 (response to orbitals.heatmap)",
+  "description": "|psi|^2 (bohr^-3) of the localized occupied orbitals (intrinsic bond orbitals) of one SCF result on a grid in the snapshot frame (angstrom): four channels summing the orbitals of each type (sigma, pi, lone pair, core; the electron density is twice their sum), each orbital's own volume, probability diagnostics, and the type composition of every canonical orbital.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "scfResultId",
+    "quantity",
+    "densityUnit",
+    "geometryUnit",
+    "encoding",
+    "levels",
+    "grid",
+    "channels",
+    "volume",
+    "nOccupied",
+    "counts",
+    "orbitals",
+    "canonical",
+    "virtualTypes",
+    "method",
+    "diagnostics",
+    "provenance",
+    "note"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "kind": {
+      "const": "orbital-heatmap"
+    },
+    "scfResultId": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "quantity": {
+      "const": "|psi|^2"
+    },
+    "densityUnit": {
+      "const": "bohr^-3"
+    },
+    "geometryUnit": {
+      "const": "angstrom"
+    },
+    "encoding": {
+      "$ref": "#/$defs/encoding"
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 1,
+      "description": "log10 of the |psi|^2 levels (bohr^-3) at which probabilities are reported"
+    },
+    "grid": {
+      "$ref": "#/$defs/grid"
+    },
+    "channels": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/channel"
+      },
+      "description": "in volume channel order"
+    },
+    "volume": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channels",
+        "offset",
+        "shape",
+        "data"
+      ],
+      "properties": {
+        "channels": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "core",
+              "lone-pair",
+              "sigma",
+              "pi"
+            ]
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "description": "What each interleaved channel of the volume holds, in order."
+        },
+        "offset": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "description": "first grid point of the stored box (x, y, z)"
+        },
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "description": "points of the stored box (x, y, z); voxels outside it are 0"
+        },
+        "data": {
+          "type": "string",
+          "description": "base64, 4 bytes per voxel"
+        }
+      }
+    },
+    "nOccupied": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "core",
+        "lone-pair",
+        "sigma",
+        "pi"
+      ],
+      "properties": {
+        "core": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lone-pair": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sigma": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pi": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "orbitals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/orbital"
+      }
+    },
+    "canonical": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/canonical"
+      }
+    },
+    "virtualTypes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "available",
+        "counts",
+        "spanResidual",
+        "localizationGradient"
+      ],
+      "properties": {
+        "available": {
+          "type": "boolean",
+          "description": "false when the IAOs do not span the virtual space (types unknown)"
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sigma-star",
+            "pi-star",
+            "empty"
+          ],
+          "properties": {
+            "sigma-star": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pi-star": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "empty": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "spanResidual": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number",
+              "minimum": 0
+            }
+          ]
+        },
+        "localizationGradient": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number",
+              "minimum": 0
+            }
+          ]
+        }
+      }
+    },
+    "method": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "exponent",
+        "iaoReferenceBasis",
+        "implementation",
+        "reference",
+        "classification"
+      ],
+      "properties": {
+        "name": {
+          "const": "IBO"
+        },
+        "exponent": {
+          "enum": [
+            2,
+            4
+          ]
+        },
+        "iaoReferenceBasis": {
+          "type": "string"
+        },
+        "implementation": {
+          "type": "string"
+        },
+        "reference": {
+          "type": "string"
+        },
+        "classification": {
+          "type": "string"
+        }
+      }
+    },
+    "diagnostics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "densityResidual",
+        "orthonormalityResidual",
+        "iaoSpanResidual",
+        "localizationGradient",
+        "coreSeparation",
+        "compositionResidual",
+        "warnings"
+      ],
+      "properties": {
+        "densityResidual": {
+          "type": "number",
+          "minimum": 0
+        },
+        "orthonormalityResidual": {
+          "type": "number",
+          "minimum": 0
+        },
+        "iaoSpanResidual": {
+          "type": "number",
+          "minimum": 0
+        },
+        "localizationGradient": {
+          "type": "number",
+          "minimum": 0
+        },
+        "coreSeparation": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001,
+          "description": "smallest singular value of a core-IAO block (1: core shells fully occupied)"
+        },
+        "compositionResidual": {
+          "type": "number",
+          "minimum": 0,
+          "description": "max |sum of type weights - 1| over canonical orbitals"
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "encoding": {
+      "description": "Byte 0: below 10^log10Min. b = 1..255: log10 |psi|^2 = log10Min + (b - 1)/254 * (log10Max - log10Min). Voxel index i + nx*(j + ny*k); channels interleaved per voxel.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "log10Min",
+        "log10Max",
+        "layout",
+        "transport",
+        "description"
+      ],
+      "properties": {
+        "kind": {
+          "const": "log10-uint8"
+        },
+        "log10Min": {
+          "type": "number"
+        },
+        "log10Max": {
+          "type": "number"
+        },
+        "layout": {
+          "const": "x-fastest"
+        },
+        "transport": {
+          "const": "base64"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+    "grid": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "spacing",
+        "requestedSpacing",
+        "shape",
+        "padding",
+        "unit",
+        "pointLayout"
+      ],
+      "properties": {
+        "origin": {
+          "$ref": "common.schema.json#/$defs/vec3",
+          "description": "position of grid point (0, 0, 0), angstrom"
+        },
+        "spacing": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "requestedSpacing": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "description": "points along x, y, z"
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0
+        },
+        "unit": {
+          "const": "angstrom"
+        },
+        "pointLayout": {
+          "const": "x-fastest"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "engine",
+        "engineVersion",
+        "numpy",
+        "adapterVersion",
+        "heatmapVersion"
+      ],
+      "properties": {
+        "engine": {
+          "const": "pyscf"
+        },
+        "engineVersion": {
+          "type": "string"
+        },
+        "numpy": {
+          "type": "string"
+        },
+        "adapterVersion": {
+          "type": "string"
+        },
+        "heatmapVersion": {
+          "type": "string"
+        }
+      }
+    },
+    "hybrid": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "atomId",
+        "weight",
+        "sCharacter",
+        "pCharacter",
+        "label"
+      ],
+      "properties": {
+        "atomId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001
+        },
+        "sCharacter": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001
+        },
+        "pCharacter": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001
+        },
+        "label": {
+          "type": "string",
+          "description": "s, p, or sp<n> with n = p/s"
+        }
+      }
+    },
+    "channel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "symbol",
+        "count",
+        "integral",
+        "probabilityAbove"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "core",
+            "lone-pair",
+            "sigma",
+            "pi"
+          ]
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "integral": {
+          "type": "number",
+          "minimum": 0,
+          "description": "sum of |psi|^2 h^3 over the grid (close to count when resolved)"
+        },
+        "probabilityAbove": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          },
+          "description": "fraction of the channel's orbitals' probability with channel value >= each level; a midpoint-rule grid integral, so it can exceed 1 slightly"
+        }
+      }
+    },
+    "orbital": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "index",
+        "type",
+        "symbol",
+        "channel",
+        "label",
+        "centers",
+        "populations",
+        "twoCenterFraction",
+        "perpendicularPFraction",
+        "planeNormal",
+        "centroid",
+        "labelPosition",
+        "hybrids",
+        "volume",
+        "probabilityInBox",
+        "probabilityAbove"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "type": {
+          "enum": [
+            "core",
+            "lone-pair",
+            "sigma",
+            "pi"
+          ]
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "channel": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "label": {
+          "type": "string"
+        },
+        "centers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "description": "atoms with IAO population >= 0.1, largest first"
+        },
+        "populations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "atomId",
+              "population"
+            ],
+            "properties": {
+              "atomId": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "population": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.000001
+              }
+            }
+          }
+        },
+        "twoCenterFraction": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.000001
+        },
+        "perpendicularPFraction": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.000001
+            }
+          ]
+        },
+        "planeNormal": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "common.schema.json#/$defs/vec3"
+            }
+          ],
+          "description": "pi orbitals: unit p direction (the +psi side)"
+        },
+        "centroid": {
+          "$ref": "common.schema.json#/$defs/vec3",
+          "description": "<psi|r|psi>, angstrom"
+        },
+        "labelPosition": {
+          "$ref": "common.schema.json#/$defs/vec3"
+        },
+        "hybrids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hybrid"
+          }
+        },
+        "volume": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "offset",
+            "shape",
+            "data"
+          ],
+          "properties": {
+            "offset": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 3,
+              "maxItems": 3,
+              "description": "first grid point of the stored box (x, y, z)"
+            },
+            "shape": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 3,
+              "maxItems": 3,
+              "description": "points of the stored box (x, y, z); empty when the orbital is below the encoding floor everywhere"
+            },
+            "data": {
+              "type": "string",
+              "description": "base64, 1 byte per voxel"
+            }
+          }
+        },
+        "probabilityInBox": {
+          "type": "number",
+          "minimum": 0,
+          "description": "sum of |psi|^2 h^3 over the grid"
+        },
+        "probabilityAbove": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          },
+          "description": "probability with |psi|^2 >= each level (decoded values, as drawn); a midpoint-rule grid integral, so it can exceed 1 slightly"
+        }
+      }
+    },
+    "canonical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "orbitalId",
+        "spatialIndex",
+        "occupation",
+        "energy",
+        "composition",
+        "label"
+      ],
+      "properties": {
+        "orbitalId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "spatialIndex": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "occupation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "energy": {
+          "type": "number"
+        },
+        "composition": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "weight"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "core",
+                  "lone-pair",
+                  "sigma",
+                  "pi",
+                  "sigma-star",
+                  "pi-star",
+                  "empty",
+                  "unknown"
+                ]
+              },
+              "weight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.000001
+              }
+            }
+          },
+          "description": "weight of each localized type, sum |<L_i|phi>|^2 over the type (>= 0.01, largest first)"
+        },
+        "label": {
+          "type": "string",
+          "description": "symbols of the types with weight >= 0.2, e.g. 'σ + n', 'π*'"
+        }
+      }
+    }
+  }
+}

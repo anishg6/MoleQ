@@ -1,0 +1,10 @@
+{
+  "name": "@moleq/api-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed client for the local MoleQ compute service with runtime contract validation.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p tsconfig.json" },
+  "dependencies": { "@moleq/compute-spec": "workspace:*" }
+}
